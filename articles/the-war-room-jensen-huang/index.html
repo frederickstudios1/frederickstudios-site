@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The War Room: Jensen Huang and the Fight Over NVIDIA&#x27;s Future | Frederick Studios</title>
+<meta name="description" content="He ran NVIDIA for 33 years. He was out in seven days. Four days later, the fight to bring him back had begun. In April 1993, three engineers sat in a booth at a Denny's and sketched a chip company. This is the story of how its only CEO fell, and the campaign to bring him back.">
+<link rel="canonical" href="https://frederickstudios.com/articles/the-war-room-jensen-huang/">
+<meta property="og:title" content="The War Room: Jensen Huang and the Fight Over NVIDIA&#x27;s Future | Frederick Studios">
+<meta property="og:description" content="He ran NVIDIA for 33 years. He was out in seven days. Four days later, the fight to bring him back had begun. In April 1993, three engineers sat in a booth at a Denny's and sketched a chip company. This is the story of how its only CEO fell, and the campaign to bring him back.">
+<meta property="og:url" content="https://frederickstudios.com/articles/the-war-room-jensen-huang/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://frederickstudios.com/assets/the-war-room-jensen-huang-hero.webp">
+<meta property="og:site_name" content="Frederick Studios">
+<link rel="icon" href="/assets/fs-logo.png">
+<link rel="alternate" type="application/rss+xml" title="Frederick Studios: Articles" href="/articles/feed.xml">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/subpages.css">
+<!-- Microsoft Clarity: Frederick Studios (yw73r7dhcw) -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+  c[a]=c[l]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yw73r7dhcw");
+</script>
+<!-- Google Analytics 4: Frederick Studios (G-CQXZ5K1S6W) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CQXZ5K1S6W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // Internal traffic (Brad, Nov 2): ?fs_internal=1 flags this browser
+  // durably (first-party cookie); flagged browsers send
+  // traffic_type=internal with every hit so GA4's internal-traffic
+  // filter excludes them. ?fs_internal=0 clears the flag.
+  var fsInternal = false, fsDebug = false;
+  try {
+    var fsQ = new URLSearchParams(location.search);
+    if (fsQ.get('fs_internal') === '1') document.cookie = 'fs_internal=1; max-age=31536000; path=/; SameSite=Lax';
+    if (fsQ.get('fs_internal') === '0') document.cookie = 'fs_internal=; max-age=0; path=/; SameSite=Lax';
+    fsInternal = /(?:^|;\s*)fs_internal=1(?:;|$)/.test(document.cookie);
+    fsDebug = fsQ.get('fs_debug') === '1';
+  } catch (e) {}
+  var fsCfg = fsInternal ? { traffic_type: 'internal' } : {};
+  if (fsDebug) { fsCfg.debug_mode = true; gtag('set', { debug_mode: true }); }
+  gtag('config', 'G-CQXZ5K1S6W', fsCfg);
+  if (fsInternal) gtag('set', { traffic_type: 'internal' });
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The War Room: Jensen Huang and the Fight Over NVIDIA's Future",
+  "description": "He ran NVIDIA for 33 years. He was out in seven days. Four days later, the fight to bring him back had begun. In April 1993, three engineers sat in a booth at a Denny's and sketched a chip company. This is the story of how its only CEO fell, and the campaign to bring him back.",
+  "author": {
+    "@type": "Organization",
+    "name": "Frederick Studios"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Frederick Studios"
+  },
+  "mainEntityOfPage": "https://frederickstudios.com/articles/the-war-room-jensen-huang/"
+}
+</script>
+<style>
+  /* Presentation v2 devices (Design spec, Oct 28) — retro-dress: paragraph
+     indents, rust hinge drop cap, section kickers, typographic plates.
+     Additive only; all existing article dress remains in place. */
+  /* Article section headings in studio blue (Brad's ruling, 2026-11-06).
+     These pages sit on the navy ground, where the studio dark blue
+     #075e9e measures 2.90:1 and fails; --blue-2 #0F88F2 is the closest
+     studio blue that passes on navy at 5.43:1, WCAG 2.1 AA. */
+  .article-body h2{color:var(--blue-2);}
+  article p.ind{text-indent:1.6em;}
+  .dropcap::first-letter{font-family:Georgia,"Times New Roman",serif; font-size:64px; line-height:.78; float:left; padding:7px 10px 0 0; color:#2EBBF2; font-weight:700;}
+  .dropcap.rust::first-letter{color:#CD6A35;}
+  .lead-in{font-variant:small-caps; font-weight:700; color:#2EBBF2; letter-spacing:.5px;}
+  article p.section-kicker{font-family:Oswald,"Arial Narrow",Arial,sans-serif; font-size:17px; line-height:1.35; letter-spacing:3.5px; color:#9c4a1f; text-transform:uppercase; border-top:2px solid #c8b691; padding-top:12px; margin:38px 0 16px;}
+  div.plate{background:#241a10; border-radius:8px; padding:30px 26px 26px; margin:34px 0; text-align:center;}
+  div.plate p{margin:0;}
+  div.plate .pl-lab{font-family:Oswald,"Arial Narrow",Arial,sans-serif; font-size:16px; line-height:1.4; letter-spacing:3.5px; color:#c8b691; text-transform:uppercase; margin-bottom:16px;}
+  div.plate .pl-quote{font-family:Georgia,"Times New Roman",serif; font-size:25px; font-style:italic; line-height:1.5; color:#f7ecd2;}
+  div.plate .pl-attr{font-family:Arial,sans-serif; font-size:16px; line-height:1.4; letter-spacing:1.5px; color:#c8b691; margin-top:16px; text-transform:uppercase;}
+  figure.article-hero{margin:6px 0 26px;}
+  figure.article-hero img{width:100%; height:auto; display:block; border-radius:10px;}
+  figure.imgplate{margin:34px 0;}
+  figure.imgplate img{width:100%; height:auto; display:block; border-radius:10px; border:1px solid rgba(46,187,242,.35);}
+  figure.article-hero figcaption, figure.imgplate figcaption{font-size:16px; line-height:1.5; color:var(--muted); margin-top:10px; text-align:center;}
+</style>
+<!-- Article-only compact footer: scoped override; shared /styles.css unchanged --><style>.site-footer{padding:28px 0 20px}.site-footer .footer-cta{padding:0 24px 16px}.site-footer .footer-cta p{font-size:14px;line-height:1.4}.site-footer .footer-cta a.btn{padding:7px 12px;font-size:13px}.site-footer .footer-cols{gap:14px;padding:28px 24px 8px}.site-footer .fcol p{font-size:13px;line-height:1.4}.site-footer .fcol-title{font-size:14px;margin-bottom:7px}.site-footer .flinks li{margin:4px 0}.site-footer .flinks a{font-size:13px;line-height:1.4}.site-footer .fbrand img{width:36px}.site-footer .footer-wordmark{font-size:clamp(20px,4vw,44px);line-height:1;padding:20px 24px 0;white-space:nowrap}.site-footer .footer-bottom{padding:12px 24px 0;font-size:12px;line-height:1.4}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Frederick Studios: home">
+      <img src="/assets/fs-logo.png" alt="Frederick Studios" class="brand-logo">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/articles/">Articles</a>
+      <a href="/work/">Work</a>
+      <a href="/#departments">Departments</a>
+      <a href="/services/">Services</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-call-icon" href="tel:+13106935978" aria-label="Call Frederick Studios at (310) 693-5978"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      <a class="header-phone" href="tel:+13106935978">(310) 693-5978</a>
+      <a class="btn btn-primary btn-sm" href="/#start-a-project">Start a Project</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SOCIAL RAIL (2026-10-21, Brad-approved: Juno's four stones) ============ -->
+<nav class="social-rail" aria-label="Frederick Studios on social media">
+  <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Facebook</span>
+  </a>
+  <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Instagram</span>
+  </a>
+  <a href="https://www.tiktok.com/@frederick.studios" target="_blank" rel="noopener" aria-label="Frederick Studios on TikTok">
+    <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.25V349.4A162.55 162.55 0 1 1 185 188.3V278.2a74.62 74.62 0 1 0 52.23 71.18V0h88a121.18 121.18 0 0 0 1.86 22.17A122.18 122.18 0 0 0 381 102.4a121.43 121.43 0 0 0 67 20.14z"/></svg>
+    <span class="rail-chip" aria-hidden="true">TikTok</span>
+  </a>
+  <a href="https://www.youtube.com/@FrederickStudios" target="_blank" rel="noopener" aria-label="Frederick Studios on YouTube">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+    <span class="rail-chip" aria-hidden="true">YouTube</span>
+  </a>
+</nav>
+
+<main class="sub-main" id="main">
+  <article class="article-page">
+    <header class="article-head wrap-read">
+      <p class="eyebrow">From the Studio</p>
+      <h1 class="article-title">The War Room: Jensen Huang and the Fight Over NVIDIA&#x27;s Future</h1>
+      <p class="article-dek">He ran NVIDIA for 33 years. He was out in seven days. Four days later, the fight to bring him back had begun.</p>
+      <p class="byline">By Frederick Studios</p>
+    </header>
+
+    <div class="article-body wrap-read">
+      <figure class="article-hero"><img src="/assets/the-war-room-jensen-huang-hero.webp" alt="Editorial artwork for The War Room: Jensen Huang and the fight over NVIDIA's future, the plaza return" width="1920" height="1280">
+      <figcaption>The plaza return. Frederick Studios, November 16, 2026.</figcaption></figure>
+
+      <p class="byline"><em>Frederick Studios, November 16, 2026</em></p>
+      <p class="dropcap"><span class="lead-in">In April 1993, three engineers sat in a booth at a Denny's on Berryessa Road in East San Jose and sketched a chip company:</span> Jensen Huang, Chris Malachowsky, and Curtis Priem. NVIDIA was incorporated on April 5, 1993. As a teenager in Oregon, Huang had worked graveyard shifts at a Denny's, as dishwasher, busboy, and waiter.</p>
+      <p class="ind">He became CEO on day one, at thirty years old, and for 33 years and 7 months he never stopped. NVIDIA had exactly one chief executive, and the longest single run at the top of a major technology company in the modern era ended last week, in seven days, over a letter, a report, and a board meeting held after dark.</p>
+      <p class="ind">Four days later, the campaign to bring him back existed in public: an investor letter, a petition past 150,000 names, a reported war room, and a Treasury secretary demanding the opposite. The question is no longer why Jensen Huang left. It is whether NVIDIA can keep him out.</p>
+      <h2>Thirty days from going out of business</h2>
+      <p>Huang's authority was never just the title. It was earned at the moments when being wrong meant closing the doors.</p>
+      <p class="ind">The first chip, the NV1, failed: it bet on quadrilaterals while the industry standardized on triangles and Microsoft's DirectX. Then came the moment that made his reputation. NVIDIA was under contract to build Sega's next console chip, and Huang concluded it could not meet Sega's needs. He flew to Japan to tell Sega's president, Shoichiro Irimajiri, exactly that. Irimajiri instead persuaded Sega to invest $5 million in NVIDIA anyway. Huang has called that money the lifeline. He cut his staff from about 100 people to about 40 and bet the company on one conventional, DirectX-compatible chip: the RIVA 128, shipped in August 1997, sold about a million units in four months, with about one month of payroll left in the bank, by his retelling. His line from those years became the company motto: "Our company is thirty days from going out of business."</p>
+      <p class="ind">Then came the bet that built the modern company: CUDA, launched in 2006, opening the graphics chip to general-purpose computing at a reported cost in the hundreds of millions. It built the developer ecosystem the entire AI industry now runs on. The milestones followed: $1 trillion in 2023, the first company ever to $4 trillion in July 2025, and the first to $5 trillion on October 29, 2025.</p>
+      <p class="ind">The black leather jacket became a corporate logo in human form. And succession? In 33 years, NVIDIA never publicly named a successor or a formal succession plan. At CES in January 2026, asked how long he would remain CEO, Huang said: "The secret for being CEO for this long is 1) don't get fired and 2) don't get bored. How long? For as long as I deserve it." As reported from his Lex Fridman podcast appearance this year, he said he never believed in succession planning and hoped to die at his desk. Four weeks later, he was out.</p>
+      <h2>Seven days in November</h2>
+      <p>The week started with an intelligence story, not a product failure or a bad number.</p>
+      <p class="ind">On October 29, The New York Times reported that U.S. intelligence officials had assessed that Alice Huang, a former executive at Megaspeed, a Singapore-based NVIDIA customer, was gathering information for Beijing and had been recruited by China's Ministry of State Security, and that Jensen Huang had a personal relationship with her. The two are not related.</p>
+      <p class="ind">On Sunday, November 8, Huang answered in a published letter: "I was unfaithful to my wife. There is no excuse for what I did. I am deeply sorry." The same day, NVIDIA's board announced an independent investigation into reports that Huang "has been the target of a foreign intelligence effort." The board said it had "no reason to believe that either national security or NVIDIA secrets were compromised," and it expressed confidence in Huang.</p>
+      <p class="ind">On Tuesday, the independent directors were reported to have retained Wachtell, Lipton, Rosen and Katz and former acting U.S. Attorney Joon H. Kim to run the inquiry. On Wednesday, November 11, the Times reported a second relationship: Huang and Kimberly Powell, NVIDIA's vice president of healthcare, a direct report of his, citing five former employees. Huang has not publicly confirmed that report. After the close, The Wall Street Journal reported the board was preparing to remove him. The board met that night and accepted his resignation as president, chief executive officer, and director, effective immediately.</p>
+      <p class="ind">NVIDIA's press release and its Form 8-K filing with the SEC say he resigned. Neither document gives a reason. What the record supports, and what this piece will say, is that Jensen Huang resigned under board pressure, with the board, by the Journal's reporting, prepared to remove him if he had not.</p>
+      <p class="ind">On Thursday, NVIDIA announced the transition. Colette Kress, the chief financial officer, became interim CEO while keeping the CFO job. Harvey C. Jones became the company's first-ever Chair of the Board.</p>
+      <p class="ind">The market said plenty. NVIDIA had closed at a record $239.24 on October 6. By the November 11 close it was $173.73. On November 12 it opened at $151.01, down 13.1 percent, and recovered to close at $166.19. Friday's close was $162.85. For the week of November 9 to 13, the stock fell 12.8 percent while the S&amp;P 500 rose 2.5 percent and rivals AMD and Broadcom rose 18.9 and 18.2 percent.</p>
+      <p class="ind">Before the exit, Dan Ives had called Huang "irreplaceable" and estimated a departure could take the stock down 25 to 30 percent. The worst of the actual first trade was 13 to 14 percent down, half of it back by the close. The market was frightened. It was not, yet, convinced the company was broken.</p>
+      <h2>What the secrets question actually is</h2>
+      <p>Here is what is alleged, all of it reported, none of it adjudicated, because the loudest version of this story is not the supported one.</p>
+      <p class="ind">First, the intelligence allegation. U.S. intelligence officials assessed that Alice Huang was recruited by China's Ministry of State Security to collect information about America's AI chips, and that Jensen Huang was the target of a foreign intelligence effort. Note the direction: as reported, he was the target, not an accused agent.</p>
+      <p class="ind">Second, the export-control thread. Megaspeed, a Singapore cloud company, bought a reported $4.8 billion or more of NVIDIA hardware over two years. It is under U.S. investigation, first by the Commerce Department and then, by reporting, by the Justice Department, over whether its NVIDIA chips were diverted to China in breach of export rules. Megaspeed denies illegal exports and says six months of on-site inspections by U.S. export-control officials, Malaysia's trade ministry, and NVIDIA found no violations. No charges against Megaspeed or Alice Huang have been announced.</p>
+      <p class="ind">Third, the candor thread. Reuters reported on November 13, citing sources and internal correspondence, that in October Huang told general counsel Tim Teter and other leaders that his interactions with Alice Huang were standard customer dealings. Georgetown's Jason Schloetzer told Fortune: "Boards remove CEOs over candor issues. What did he tell the directors, and when?"</p>
+      <p class="ind">Now what is established. Huang admitted marital infidelity, in writing, on November 8, and pledged full cooperation with the investigation. He has not admitted espionage or disclosing confidential information, and no public evidence establishes either. The board's November 8 position, quoted above, is preliminary, not a final finding: the investigation is ongoing, with no published findings and no timeline. NVIDIA previously described Megaspeed as a regional cloud customer that received ordinary commercial information. Huang has not been charged by any country.</p>
+      <p class="ind">The candor question is already in a courtroom: a proposed securities class action, Kistenmacher v. NVIDIA, filed November 9 in federal court in California, alleges NVIDIA's Megaspeed statements were materially false and misleading because they omitted the relationship. It is an allegation, untested, no class certified, no wrongdoing admitted or found.</p>
+      <h2>Four days</h2>
+      <p class="dropcap rust"><span class="lead-in">The return campaign took four days to form, in three parts the weekend's coverage kept blurring into one.</span></p>
+      <p class="ind">The first part is a letter from money. On Friday, November 13, Brad Gerstner of Altimeter Capital and Gavin Baker of Atreides Management published an open letter. It does not demand Huang back. It asks the directors to "pursue a slow, measured, and deliberate process regarding the future leadership of Nvidia that leaves all options on the table, including the potential return of Jensen Huang." It says Kress will capably lead in the meantime and concedes the final call is the board's. The proportion matters: in their most recent filings, dated June 30, the two funds held about 10.7 million NVIDIA shares between them, roughly four-hundredths of one percent of the shares outstanding. The letter's weight is not votes; it is reputation, aimed at ten directors, in public.</p>
+      <p class="ind">The second part is a petition, and a petition is a list of names, not a measurement. The "Stand with Jensen" campaign, run by organizers unaffiliated with NVIDIA or Huang, by their own account, asks the board to reinstate him while the investigation establishes the facts. Its counter passed 150,000 on Sunday, with organizers claiming more than 160,000 by Sunday's end. Elon Musk signed, and said so on X on Friday: "A petition is underway to reinstate Jensen and I'm signing it too." The site says thousands of signers are current employees and tens of thousands are shareholders, and in the same breath that every affiliation is self-reported and unverified. Fake entries appeared, including "Tim Cruise, Hollywood actor" and "Xi Jingping," and the organizers said on Saturday they were working to remove them.</p>
+      <p class="ind">Inside the company, the genuine signal is quieter: Wired reported an internal forum post by a longtime engineer, written before the resignation, urging the board to weigh employee views; it drew more than 1,600 comments, several calling for Huang's return. A comment count, not a headcount. The weekend also produced a forged letter claiming senior executives had demanded the board's resignation and Huang's return. Bryan Catanzaro, listed as a signatory, answered on X: "This letter is obviously fake, and even if it were real I would not sign it." He backed the board and Kress in the same breath.</p>
+      <p class="ind">The third part is the man himself. On Sunday, November 15, the Financial Times reported, citing people familiar with the matter, that Huang has discussed a return with close confidants. One ally told the paper that a "war room" of Silicon Valley executives is being assembled to lobby the board and seek White House backing, and that the effort has Huang's support. NVIDIA and a spokesperson for Huang declined to comment. Nothing in the reporting says the board has engaged or moved. Its only word on the search, on November 13: still selecting a search firm, no candidate formally engaged. The FT also reported that the board has approached Arm's chief executive, Rene Haas, as a possible successor. Reuters could not verify that report.</p>
+      <p class="ind">The pushback came the same weekend. On Sunday, Treasury Secretary Scott Bessent told Fox News the board should "go outside the company" for its next leader: "they need a dramatic shakeup." His subject was compliance culture: "I want to keep coming back to what was the culture at Nvidia, and were they pressing these seemingly illicit sales to goose their revenues and their earnings?" Bessent wants answers from the board and its outside counsel within ten days. Those are questions, not findings; no agency has announced a charge. And Ives told Newsweek on Sunday: "Despite pressure from major shareholders we see no chance Jensen comes back to Nvidia as CEO."</p>
+      <h2>The door, and the gates in front of it</h2>
+      <p>He did not just walk out. Getting back in is work, and the work has a shape.</p>
+      <p class="ind">The mechanics are simple. Under NVIDIA's bylaws, a majority of the directors in office can remove or appoint an officer at any time, with or without cause. A return as CEO needs six of the ten directors. There is only a board vote. The board seat is a separate door, and Huang closed it behind him: he resigned as a director too, and getting it back takes appointment by the board or election by shareholders, with the next annual meeting in 2027. His remaining leverage is his stake, about 3.58 percent of the company (870.6 million shares), nowhere near control, plus performance. The interim structure keeps the door open: Kress is explicitly interim, double-hatted as CFO, and the board has set no search timetable. The day a permanent CEO is named, the six-month scenario effectively dies.</p>
+      <p class="ind">In front of any vote stand four gates: the investigation's findings, clean or narrow; the Justice Department's Megaspeed track, with no charge touching Huang personally; his congressional appearances in early December, without a defining bad moment; and the test of running the company without him, starting with the third-quarter earnings call on Tuesday, November 17. If Kress steadies the stock and the roadmap, the board's incentive to reopen a scandal shrinks; if execution wobbles, it grows.</p>
+      <p class="ind">History does not argue for fast. Jobs was pushed out of Apple in 1985 in a power struggle, and he did not come back because the board missed him: Apple, near bankruptcy, bought his company, NeXT, in December 1996 for about $429 million, and Jobs with it. Eleven to twelve years, out and back. Huang has no NeXT to sell NVIDIA. The closer modern template is Sam Altman at OpenAI in November 2023, removed over candor, in his board's words "not consistently candid in his communications," and reinstated five days later after 745 of roughly 770 employees threatened to quit. But even that return required the board itself to be replaced. The other founder returns took years, not months.</p>
+      <p class="ind">The counterweight is just as clear. Chief executives who left under conduct clouds, Kalanick at Uber, Schnatter at Papa John's, and the relationship-scandal CEOs at Intel, McDonald's, BP, and Nestlé, never returned. Not one. Every successful comeback on the record followed a business failure by the successors, not a vindication of the founder.</p>
+      <p class="ind">So a return by roughly May 2027 is mechanically possible. It would also be the fastest founder restoration of this scale on record, and it requires two things at once: the investigation clears him, and the interim period disappoints. The campaign compressed the asking into four days. It did not move a single gate.</p>
+      <h2>The prediction</h2>
+      <p>What follows is a prediction, named and owned as one.</p>
+      <p class="ind">Shane Sharnock, a friend of this studio, predicts that Jensen Huang will be back at the helm of NVIDIA within about six months, by roughly May 2027. His reasoning: run the company without him, and the board and the market will learn what he was worth. It is a prediction, not reporting, with no sources behind it other than the man making it.</p>
+      <p class="ind">Brad Frederick, chairman of Frederick Studios, agrees in full. That agreement is the publisher's view, labeled here as exactly that: opinion, not a conclusion the reporting above compels. The record argues both ways.</p>
+      <p class="ind">Three dates will test it: the investigation's findings, Huang's congressional appearances requested for December 1 and December 3, and the earnings calls starting Tuesday, November 17. Those three tests will prove the prediction or kill it, in public.</p>
+      <p class="ind">The company began in a Denny's booth, built by a man who spent 33 years refusing to accept the end of the story. Now the fight is a board vote, four gates in front of it, and a campaign that formed in four days.</p>
+      <p class="ind">You cannot get rid of Jensen. The question is whether NVIDIA's board will let him back in.</p>
+      <p class="ind"><em>Reporting in this piece is drawn from NVIDIA's press release and SEC filings, the company's published statements, a federal court filing in the Northern District of California, and reporting by The New York Times, The Wall Street Journal, Reuters, the Financial Times, CNBC, Bloomberg, Business Insider, TechCrunch, Wired, Newsweek, and the AP, as graded in this studio's research files. Where a fact is reported rather than confirmed, the piece says so in line.</em></p>
+      <p>Solutions, not problems. Proof, not promises.</p>
+    </div>
+
+    <div class="wrap-read">
+      <aside class="end-cta rv">
+        <h2>Let’s Build Your Brand Together</h2>
+        <p>Tell us what’s keeping you up at night. We’ll tell you what we’d build.</p>
+        <div class="end-cta-actions">
+          <a class="btn btn-primary" href="/#start-a-project">Start a Project</a>
+          <a class="btn btn-ghost" href="tel:+13106935978">Call (310) 693-5978</a>
+        </div>
+      </aside>
+
+      <nav class="related" aria-label="More from the studio">
+        <h2 class="related-title">More from the studio</h2>
+        <div class="related-row">
+          <a class="related-card" href="/articles/the-gimmick-trap/">
+            <p class="card-eyebrow">Practical</p>
+            <h3>The Gimmick Trap: Why Stunt Marketing Fails Small Businesses</h3>
+          </a>
+          <a class="related-card" href="/articles/tonight-we-went-live/">
+            <p class="card-eyebrow">From the Studio</p>
+            <h3>Tonight We Went Live</h3>
+          </a>
+          <a class="related-card" href="/articles/what-actually-matters/">
+            <p class="card-eyebrow">Practical</p>
+            <h3>What Actually Matters on a Small Business Website</h3>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </article>
+
+</main>
+
+<!-- ============ FOOTER (shared chrome: same anatomy as the homepage) ============ -->
+<footer class="site-footer">
+  <div class="footer-cta">
+    <div class="footer-cta-inner rv" data-threshold="0.25">
+      <div class="footer-cta-copy">
+        <h2 class="footer-cta-heading">Let’s Build Your Brand Together.</h2>
+        <a class="footer-cta-btn" href="/#start-a-project">START A PROJECT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-testimonials" id="testimonials" aria-label="Client testimonials">
+    <div class="t-slide is-active">
+      <blockquote>“A friend of mine told me about Brad Frederick and mentioned he could help with websites and simple graphic design. When I spoke with Brad, I didn’t just get Brad — I got him and his full studio. Their answers, their suggestions, their guidance were amazing. After everything, we finally found our spot on the internet, with their help.”</blockquote>
+      <cite>William H. Yarrow II</cite>
+    </div>
+    <div class="t-slide">
+      <blockquote>“Brad Frederick’s done our social media and website for years now. Standard Station stays busy — customers tell us they found us on Instagram, on Google. Funniest part is, we thought it was just Brad. Turns out he’s got a whole studio back there.”</blockquote>
+      <cite>Standard Station Sports Bar and Grill, El Segundo, CA</cite>
+    </div>
+    <div class="t-dots">
+      <button class="t-dot is-active" type="button" data-slide="0" aria-label="Show testimonial 1"></button>
+      <button class="t-dot" type="button" data-slide="1" aria-label="Show testimonial 2"></button>
+    </div>
+  </div>
+
+  <div class="footer-cols">
+    <div class="fcol brand-col rv">
+      <img class="fbrand-logo" src="/assets/fs-logo.png" alt="Frederick Studios">
+      <div class="fsocial">
+        <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+        </a>
+        <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+        </a>
+        <a href="/articles/feed.xml" target="_blank" rel="noopener" aria-label="Frederick Studios RSS feed">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.4v2.9c7 0 12.7 5.7 12.7 12.7h2.9C19.6 11.4 12.6 4.4 4 4.4zm0 5.8v2.9c3.8 0 6.9 3.1 6.9 6.9h2.9c0-5.4-4.4-9.8-9.8-9.8zM6.2 15.4a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="fcol fcol-studio rv">
+      <h3 class="fcol-title">Studio</h3>
+      <ul class="flinks">
+        <li><a href="/about/">About</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/#departments">Departments</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-services rv">
+      <h3 class="fcol-title">Featured Services</h3>
+      <ul class="flinks">
+        <li><a href="/services/#website-creation">Website Creation</a></li>
+        <li><a href="/services/#graphic-design">Graphic Design</a></li>
+        <li><a href="/services/#video-production">Video Production</a></li>
+        <li><a href="/services/#ai-integration">AI Integration</a></li>
+        <li><a href="/services/#automation-systems">Automation Systems</a></li>
+        <li><a href="/services/#geo-seo">GEO &amp; SEO</a></li>
+        <li><a href="/services/#social-media-management">Social Media Management</a></li>
+        <li><a href="/services/#content-writing">Content Writing</a></li>
+        <li><a href="/services/#email-marketing">Email Marketing</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-news rv">
+      <h3 class="fcol-title">Articles</h3>
+      <ul class="flinks">
+        <li><a href="/articles/the-coffee-shop-that-doesnt-exist/">The Coffee Shop That Doesn&#x27;t Exist</a></li>
+        <li><a href="/articles/tonight-we-went-live/">Tonight We Went Live</a></li>
+        <li><a href="/articles/the-gimmick-trap/">The Gimmick Trap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="footer-wordmark rv" aria-hidden="true">Frederick Studios</p>
+
+  <div class="footer-bottom">
+    <p>© 2026 Frederick Studios | <a href="mailto:info@frederickstudios.com">info@frederickstudios.com</a> | <a href="tel:+13106935978">(310) 693-5978</a> | <a href="/privacy/">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 8h-4.5v6h-5v-6H5z" fill="currentColor"/></svg>
+</button>
+
+<script src="/script.js"></script>
+</body>
+</html>
+

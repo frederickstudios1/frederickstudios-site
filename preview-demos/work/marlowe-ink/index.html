@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Study: Marlowe Ink — Booking From the Customer's Chair</title>
+<meta name="description" content="Marlowe Ink is a Frederick Studios concept demo: a fictional one-chair tattoo studio whose customers book by request — the work, the prices, the deposit policy, and a live calendar — with no account, no app, and no DMs. This is the customer side of the counter, shown whole.">
+<link rel="canonical" href="https://frederickstudios.com/work/marlowe-ink/">
+<meta property="og:title" content="Case Study: Marlowe Ink — Booking From the Customer's Chair">
+<meta property="og:description" content="A fictional one-chair tattoo studio that books by request: portfolio, prices, deposit policy, a live calendar, and a written confirmation — no account, no app, no DMs. The customer side of the counter, shown whole.">
+<meta property="og:url" content="https://frederickstudios.com/work/marlowe-ink/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://frederickstudios.com/work/marlowe-ink/assets/demo-hero.jpg">
+<meta property="og:site_name" content="Frederick Studios">
+<link rel="icon" href="/assets/fs-logo.png">
+<link rel="alternate" type="application/rss+xml" title="Frederick Studios: Articles" href="/articles/feed.xml">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/subpages.css">
+<!-- Microsoft Clarity: Frederick Studios (yw73r7dhcw) -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+  c[a]=c[l]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yw73r7dhcw");
+</script>
+<!-- Google Analytics 4: Frederick Studios (G-CQXZ5K1S6W) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CQXZ5K1S6W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // Internal traffic (Brad, Nov 2): ?fs_internal=1 flags this browser
+  // durably (first-party cookie); flagged browsers send
+  // traffic_type=internal with every hit so GA4's internal-traffic
+  // filter excludes them. ?fs_internal=0 clears the flag.
+  var fsInternal = false, fsDebug = false;
+  try {
+    var fsQ = new URLSearchParams(location.search);
+    if (fsQ.get('fs_internal') === '1') document.cookie = 'fs_internal=1; max-age=31536000; path=/; SameSite=Lax';
+    if (fsQ.get('fs_internal') === '0') document.cookie = 'fs_internal=; max-age=0; path=/; SameSite=Lax';
+    fsInternal = /(?:^|;\s*)fs_internal=1(?:;|$)/.test(document.cookie);
+    fsDebug = fsQ.get('fs_debug') === '1';
+  } catch (e) {}
+  var fsCfg = fsInternal ? { traffic_type: 'internal' } : {};
+  if (fsDebug) { fsCfg.debug_mode = true; gtag('set', { debug_mode: true }); }
+  gtag('config', 'G-CQXZ5K1S6W', fsCfg);
+  if (fsInternal) gtag('set', { traffic_type: 'internal' });
+</script>
+<style>.social-rail{display:none!important}.story-band-img{filter:brightness(.55) saturate(.9)}.story-band-scrim{background:linear-gradient(180deg, rgba(7,11,26,.72), rgba(7,11,26,.60) 45%, rgba(7,11,26,.94))}</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Frederick Studios: home">
+      <img src="/assets/fs-logo.png" alt="Frederick Studios" class="brand-logo">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/articles/">Articles</a>
+      <a href="/work/">Work</a>
+      <a href="/#departments">Departments</a>
+      <a href="/services/">Services</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-call-icon" href="tel:+13106935978" aria-label="Call Frederick Studios at (310) 693-5978"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      <a class="header-phone" href="tel:+13106935978">(310) 693-5978</a>
+      <a class="btn btn-primary btn-sm" href="/#start-a-project">Start a Project</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SOCIAL RAIL (2026-10-21, Brad-approved: Juno's four stones) ============ -->
+<nav class="social-rail" aria-label="Frederick Studios on social media">
+  <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Facebook</span>
+  </a>
+  <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Instagram</span>
+  </a>
+  <a href="https://www.tiktok.com/@frederick.studios" target="_blank" rel="noopener" aria-label="Frederick Studios on TikTok">
+    <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.25V349.4A162.55 162.55 0 1 1 185 188.3V278.2a74.62 74.62 0 1 0 52.23 71.18V0h88a121.18 121.18 0 0 0 1.86 22.17A122.18 122.18 0 0 0 381 102.4a121.43 121.43 0 0 0 67 20.14z"/></svg>
+    <span class="rail-chip" aria-hidden="true">TikTok</span>
+  </a>
+  <a href="https://www.youtube.com/@FrederickStudios" target="_blank" rel="noopener" aria-label="Frederick Studios on YouTube">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+    <span class="rail-chip" aria-hidden="true">YouTube</span>
+  </a>
+</nav>
+
+<main class="sub-main"><article class="story-page ss-story"><header class="story-band"><img class="story-band-img" src="assets/demo-hero.jpg" alt="The Marlowe Ink demo homepage — “Tattoos by request. No DMs, no app, no account.” — with its Fictional Demo badge showing at the top"><div class="story-band-scrim" aria-hidden="true"></div><div class="story-band-copy"><p class="eyebrow">Frederick Studios · Featured Demo</p><h1 class="story-title">Marlowe Ink: Booking From the Customer's Chair</h1><p class="story-dek">Marlowe Ink is a concept demo built to answer one question: what does booking feel like from the customer's side of the counter? It is a fictional one-chair tattoo studio run by a fictional artist, June Marlowe. Everything her customers touch — the work, the prices, the policy, the calendar, the confirmation — is what a real client's customers would get.</p></div></header><div class="article-body wrap-read"><h2>The problem it imagines</h2><p>A one-chair tattoo artist books the way most one-chair artists book: through direct messages. The thread for Tuesday's client is buried under flash questions, price shoppers, and a friend sending memes. The deposit policy gets pasted into chats one more time. Somebody no-shows, and a full day of chair time — the whole business, for that day — evaporates.</p><p>Meanwhile the customer can't see any of it. Not the prices, not the open days, not the policy. Every question costs a message, and every message costs the artist time she could be tattooing. So the demo gives the shop a front door that does the asking and answering itself.</p><h2>The shop</h2><p>Marlowe Ink is a private studio in the South Bay: one chair, one artist, tattoos by request, Tuesday to Saturday. The page leads with the work — and says plainly, right under it, that placeholder art stands where real photos of healed work go, and only there. No stock, no one else's portfolio.</p><p>Then the things customers actually ask, answered before they have to ask: services and prices in the open, the basics (where, when, who, how payment works), and the deposit policy written in plain language — $75 holds your spot, it comes off the price, it is not refundable, it moves once with 72 hours' notice. The same policy the artist used to paste into DMs, now standing where everyone can read it before they book.</p><figure class="ss-still rv"><div class="fig-media"><img src="assets/demo-work.jpg" alt="The work section of the Marlowe Ink demo — recent pieces with placement and session notes, and the placeholder-art note underneath"></div><figcaption>The work, with the demo's own note about placeholder art.</figcaption></figure><h2>The booking flow</h2><p>Three steps, and the page says so: send a request, the artist confirms your time, pay the deposit to hold it. The request form takes two minutes — the idea, reference photos if you have them, a first and second choice of time. No account, no password, nothing to download.</p><p>The calendar is the part worth slowing down for. A customer picking a time sees June's real availability shape — days marked Full, Off, or open, with the open slots listed — and never anything about anyone else's appointment. You see open and taken times only, never what an appointment is. And because June confirms every request herself, a pick is honestly labeled as the time you are asking for, not a done deal.</p><figure class="ss-still rv"><div class="fig-media"><img src="assets/demo-request.jpg" alt="The request form in the Marlowe Ink demo — name, phone, email, the piece, reference photos, the calendar picker, and the deposit-policy agreement checkbox"></div><figcaption>The request form: the calendar picker and the policy agreement are part of the form, not fine print after it.</figcaption></figure><h2>The customer's side of the counter</h2><p>Most booking systems end at “submit.” This one keeps going, because the customer still has two questions: did it land, and where do I stand? The moment the request is sent, the deposit step appears with the whole request summarized — the piece, the time asked for, a reference number. One step left, and the page says exactly what the deposit does: it is what holds the spot.</p><p>After the deposit, the confirmation. It shows the booking's status in plain words — request received, deposit paid, held for June's confirmation — with the reference number, the policy as agreed and the time it was agreed to, and what happens next: the confirmation text, the same record in email, photo ID on the day, the address arriving with the confirmation. It even says the quiet part out loud: this page sends a confirmation, not reminders, so put it in your calendar.</p><p>That confirmation is the customer's portal — their own window into their booking. No login to remember, no app to install, and everything in writing. This is the side of the counter a small shop usually never gets to show off, and it is the side that decides whether a stranger trusts the shop with a deposit.</p><div class="grid-2"><figure class="ss-still rv"><div class="fig-media"><img src="assets/demo-deposit.jpg" alt="State two of three in the demo — the deposit step, showing the request summary and reference number"></div><figcaption>State 2 of 3 — the deposit step, with the request summarized.</figcaption></figure><figure class="ss-still rv"><div class="fig-media"><img src="assets/demo-confirmed.jpg" alt="State three of three in the demo — the confirmation: request received, deposit paid, request 1053, the policy as agreed, and what happens next"></div><figcaption>State 3 of 3 — the confirmation, from a test run of the demo. The deposit step is simulated; no real payment moves.</figcaption></figure></div><h2>What it demonstrates</h2><p>• <strong>Booking with no account</strong> — a request, a deposit, a confirmation. The customer never creates a password to give a shop money.<br>
+• <strong>Policy before payment</strong> — the deposit terms stand in the open on the page, and agreeing to them is recorded with the request, timestamp and all.<br>
+• <strong>A calendar that respects privacy</strong> — availability without exposure: open and taken, never who or what.<br>
+• <strong>Prices in the open</strong> — nobody has to send a message to learn what a piece costs.<br>
+• <strong>Honest labeling</strong> — the demo badges itself fictional on its own homepage, and its footer says no real bookings or payments happen there. Nothing about it pretends.</p><h2>One honest note to close</h2><p>Marlowe Ink is a concept demo for a fictional business, built by Frederick Studios so the work can be judged in the open instead of described in a pitch. June Marlowe is not a client. She is the stand-in we built so you could watch a customer's whole journey, from first look to written confirmation, the way your customers would live it.</p><p>The demo is live and open. Walk it yourself: <a href="https://demo.frederickstudios.tech" target="_blank" rel="noopener">demo.frederickstudios.tech</a>. Send June a request. She won't mind — and the confirmation you'll get is the whole argument.</p><p>Proof, not promises. Now you've seen the proof run.</p></div><div class="wrap-read"><aside class="end-cta rv"><h2>Let’s Build Your Brand Together</h2>
+        <p>Your shop could hand its customers this same front door. Tell us what's keeping you up at night.</p>
+        <div class="end-cta-actions">
+          <a class="btn btn-primary" href="/#start-a-project">Start a project</a>
+          <a class="btn btn-ghost" href="https://frederickstudios.substack.com" target="_blank" rel="noopener">Join us on Substack</a>
+        </div></aside></div></article></main>
+
+<!-- ============ FOOTER (shared chrome: same anatomy as the homepage) ============ -->
+<footer class="site-footer">
+  <div class="footer-cta">
+    <div class="footer-cta-inner rv" data-threshold="0.25">
+      <div class="footer-cta-copy">
+        <h2 class="footer-cta-heading">Let’s Build Your Brand Together.</h2>
+        <a class="footer-cta-btn" href="/#start-a-project">START A PROJECT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-testimonials" id="testimonials" aria-label="Client testimonials">
+    <div class="t-slide is-active">
+      <blockquote>“A friend of mine told me about Brad Frederick and mentioned he could help with websites and simple graphic design. When I spoke with Brad, I didn’t just get Brad — I got him and his full studio. Their answers, their suggestions, their guidance were amazing. After everything, we finally found our spot on the internet, with their help.”</blockquote>
+      <cite>William H. Yarrow II</cite>
+    </div>
+    <div class="t-slide">
+      <blockquote>“Brad Frederick’s done our social media and website for years now. Standard Station stays busy — customers tell us they found us on Instagram, on Google. Funniest part is, we thought it was just Brad. Turns out he’s got a whole studio back there.”</blockquote>
+      <cite>Standard Station Sports Bar and Grill, El Segundo, CA</cite>
+    </div>
+    <div class="t-dots">
+      <button class="t-dot is-active" type="button" data-slide="0" aria-label="Show testimonial 1"></button>
+      <button class="t-dot" type="button" data-slide="1" aria-label="Show testimonial 2"></button>
+    </div>
+  </div>
+
+  <div class="footer-cols">
+    <div class="fcol brand-col rv">
+      <img class="fbrand-logo" src="/assets/fs-logo.png" alt="Frederick Studios">
+      <div class="fsocial">
+        <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+        </a>
+        <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+        </a>
+        <a href="/articles/feed.xml" target="_blank" rel="noopener" aria-label="Frederick Studios RSS feed">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.4v2.9c7 0 12.7 5.7 12.7 12.7h2.9C19.6 11.4 12.6 4.4 4 4.4zm0 5.8v2.9c3.8 0 6.9 3.1 6.9 6.9h2.9c0-5.4-4.4-9.8-9.8-9.8zM6.2 15.4a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="fcol fcol-studio rv">
+      <h3 class="fcol-title">Studio</h3>
+      <ul class="flinks">
+        <li><a href="/about/">About</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/#departments">Departments</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-services rv">
+      <h3 class="fcol-title">Featured Services</h3>
+      <ul class="flinks">
+        <li><a href="/services/#website-creation">Website Creation</a></li>
+        <li><a href="/services/#graphic-design">Graphic Design</a></li>
+        <li><a href="/services/#video-production">Video Production</a></li>
+        <li><a href="/services/#ai-integration">AI Integration</a></li>
+        <li><a href="/services/#automation-systems">Automation Systems</a></li>
+        <li><a href="/services/#geo-seo">GEO &amp; SEO</a></li>
+        <li><a href="/services/#social-media-management">Social Media Management</a></li>
+        <li><a href="/services/#content-writing">Content Writing</a></li>
+        <li><a href="/services/#email-marketing">Email Marketing</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-news rv">
+      <h3 class="fcol-title">Articles</h3>
+      <ul class="flinks">
+        <li><a href="/articles/the-coffee-shop-that-doesnt-exist/">The Coffee Shop That Doesn&#x27;t Exist</a></li>
+        <li><a href="/articles/tonight-we-went-live/">Tonight We Went Live</a></li>
+        <li><a href="/articles/the-gimmick-trap/">The Gimmick Trap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="footer-wordmark rv" aria-hidden="true">Frederick Studios</p>
+
+  <div class="footer-bottom">
+    <p>© 2026 Frederick Studios | <a href="mailto:info@frederickstudios.com">info@frederickstudios.com</a> | <a href="tel:+13106935978">(310) 693-5978</a> | <a href="/privacy/">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 8h-4.5v6h-5v-6H5z" fill="currentColor"/></svg>
+</button>
+
+<script src="/script.js"></script>
+</body>
+</html>

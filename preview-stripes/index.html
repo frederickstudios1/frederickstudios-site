@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frederick Studios | We Build Brands That Work</title>
+<meta name="description" content="Frederick Studios is a full-service creative studio: websites, film, design, and technology that make small businesses look big.">
+<link rel="icon" href="/assets/fs-logo.png">
+<script>document.documentElement.classList.add('js');</script>
+<script>
+  /* Graduation shim (URL-MAP): fragments can't be server-redirected, so
+     rescue old bookmarks/shares client-side. #services and #about
+     graduated to real pages on 2026-10-17. */
+  (function () {
+    var map = { '#services': '/services/', '#about': '/about/' };
+    var target = map[window.location.hash];
+    if (target) window.location.replace(target);
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/preview-stripes/styles.css">
+<!-- Microsoft Clarity: Frederick Studios (yw73r7dhcw) -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+  c[a]=c[l]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yw73r7dhcw");
+</script>
+<!-- Google Analytics 4: Frederick Studios (G-CQXZ5K1S6W) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CQXZ5K1S6W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // Internal traffic (Brad, Nov 2): ?fs_internal=1 flags this browser
+  // durably (first-party cookie); flagged browsers send
+  // traffic_type=internal with every hit so GA4's internal-traffic
+  // filter excludes them. ?fs_internal=0 clears the flag.
+  var fsInternal = false, fsDebug = false;
+  try {
+    var fsQ = new URLSearchParams(location.search);
+    if (fsQ.get('fs_internal') === '1') document.cookie = 'fs_internal=1; max-age=31536000; path=/; SameSite=Lax';
+    if (fsQ.get('fs_internal') === '0') document.cookie = 'fs_internal=; max-age=0; path=/; SameSite=Lax';
+    fsInternal = /(?:^|;\s*)fs_internal=1(?:;|$)/.test(document.cookie);
+    fsDebug = fsQ.get('fs_debug') === '1';
+  } catch (e) {}
+  var fsCfg = fsInternal ? { traffic_type: 'internal' } : {};
+  if (fsDebug) { fsCfg.debug_mode = true; gtag('set', { debug_mode: true }); }
+  gtag('config', 'G-CQXZ5K1S6W', fsCfg);
+  if (fsInternal) gtag('set', { traffic_type: 'internal' });
+</script>
+
+<style>
+/* Homepage shelf carousel (Brad's direction, 2026-10-31 — page-local so
+   tonight's shared-file Halloween teardown cannot touch it). Desktop:
+   ONE carousel whose unit is a page of six (2 rows x 3), capacity 12,
+   one control set in a nav row. Slots are desktop-only; below desktop
+   the shared shelf behavior rules untouched and the nav wrapper
+   dissolves (display:contents) so phone layout is exactly as before. */
+.shelf-slot{display:none}
+.shelf-hint{text-align:center;font-size:16px}
+@media (max-width:980px){.shelf-nav{display:contents}.shelf-page{display:contents}}
+@media (min-width:981px){
+  .ic-shelf .shelf-grid{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 14px}
+  .ic-shelf .shelf-grid::-webkit-scrollbar{display:none}
+  .ic-shelf{position:relative}
+  .ic-shelf .shelf-grid{column-gap:4px}
+  .shelf-page{flex:0 0 100%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:56px 23px;scroll-snap-align:start}
+  .shelf-slot{display:flex;align-items:center;justify-content:center;background:#070B1A;border:1px dashed rgba(46,187,242,.35);border-radius:20px;min-height:120px}
+  .shelf-slot-mark{width:110px;opacity:.18}
+  .shelf-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;position:absolute;z-index:6;transform:translateY(-50%);margin:0}
+  .shelf-hint{display:block}
+  .shelf-hint[hidden]{display:none}
+  .ic-shelf .shelf-nav .shelf-arrow{position:static;transform:none;flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(7,11,26,.55);border:1px solid rgba(46,187,242,.55);color:#2EBBF2;font-size:25px;line-height:1;cursor:pointer;box-shadow:0 0 6px rgba(46,187,242,.55),0 0 18px rgba(46,187,242,.45);transition:box-shadow .25s ease,border-color .25s ease}
+  .ic-shelf .shelf-nav .shelf-arrow:hover{border-color:rgba(46,187,242,.95);box-shadow:0 0 8px rgba(46,187,242,.65),0 0 26px rgba(46,187,242,.55)}
+  .ic-shelf .shelf-nav .shelf-arrow:disabled{opacity:.32;cursor:default;box-shadow:0 0 6px rgba(46,187,242,.22),0 0 18px rgba(46,187,242,.18)}
+  .shelf-glyph{display:block;line-height:1}
+  #shelfPrev .shelf-glyph{transform:translate(.2px,-.3px)}
+  #shelfNext .shelf-glyph{transform:translate(.2px,-.7px)}
+  .shelf-nav .shelf-dots{display:flex;gap:0;align-items:center;margin:0;background:rgba(7,11,26,.72);border:1px solid rgba(46,187,242,.38);border-radius:999px;padding:7px 12px;box-shadow:0 0 6px rgba(46,187,242,.55),0 0 18px rgba(46,187,242,.45)}
+  .shelf-nav .shelf-dots span{width:24px;height:24px;display:block;position:relative;cursor:pointer;margin:0 -4px}
+  .shelf-nav .shelf-dots span::after{content:"";position:absolute;left:8px;top:8px;width:8px;height:8px;border-radius:50%;background:rgba(240,246,255,.35)}
+  .shelf-nav .shelf-dots span.on::after{background:#2EBBF2}
+}
+
+/* Case-study feature band (Halloween — Brad's ruling, 2026-11-01) */
+.cs-band{border-top:1px solid rgba(46,187,242,.25);border-bottom:1px solid rgba(46,187,242,.25);background:rgba(7,11,26,.55)}
+.cs-band-in{display:flex;gap:22px;align-items:center;padding-top:22px;padding-bottom:22px}
+.cs-band-thumb{flex:0 0 240px;border-radius:14px;overflow:hidden;border:1px solid rgba(46,187,242,.35)}
+.cs-band-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.cs-band-eye{font:600 16px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#2EBBF2;margin:0 0 6px}
+.cs-band-eye .cs-new{color:#D7A451}
+.cs-band-title{font:600 26px/1.2 Oswald,sans-serif;margin:0 0 6px}
+.cs-band-title a{color:#F0F6FF;text-decoration:none}
+.cs-band-line{font-size:17px;line-height:1.55;color:#cfe0f2;margin:0;max-width:660px}
+.cs-band .btn{flex:0 0 auto}
+@media (max-width:760px){
+  .cs-band-in{flex-wrap:wrap}
+  .cs-band-thumb{flex:1 1 100%}
+  .cs-band-thumb img{height:100%}
+}
+/* Homepage feature band carousel (Brad's spec, 2026-11-08): the top band
+   takes the shelf carousel's mechanism at band scale. One article per
+   slide, the seven latest, landing on the newest. Right arrow steps
+   toward older, left toward newer. Item 5 (Brad, same day): the nav
+   arrows sit in close, flanking the dot pill at the center of the
+   control row, not out at the wrap edges. Item 6 (Brad, same day): a
+   gentle auto-advance steps toward older every 10 seconds while the
+   band is on screen, stops at the seventh slide, and yields for the
+   rest of the page view the moment the reader takes the controls;
+   (The Pause/Play toggle beside the dots was removed by Brad's order,
+   2026-11-09; the band still yields on hover, focus, and any other
+   interaction, and reduced-motion visitors never get the timer.) */
+.cs-band-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.cs-band-track::-webkit-scrollbar{display:none}
+.cs-band-slide{flex:0 0 100%;scroll-snap-align:start;display:flex}
+.cs-band-slide .cs-band-in{flex:1}
+.cs-band-nav{display:flex;align-items:center;justify-content:center;gap:30px;padding-bottom:18px}
+.cs-band .band-arrow{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(7,11,26,.55);border:1px solid rgba(46,187,242,.55);color:#2EBBF2;font-size:25px;line-height:1;cursor:pointer;box-shadow:0 0 6px rgba(46,187,242,.55),0 0 18px rgba(46,187,242,.45);transition:box-shadow .25s ease,border-color .25s ease}
+.cs-band .band-arrow:hover{border-color:rgba(46,187,242,.95);box-shadow:0 0 8px rgba(46,187,242,.65),0 0 26px rgba(46,187,242,.55)}
+.cs-band .band-arrow:disabled{opacity:.32;cursor:default;box-shadow:0 0 6px rgba(46,187,242,.22),0 0 18px rgba(46,187,242,.18)}
+.cs-band .band-arrow:focus-visible{outline:2px solid #D7A451;outline-offset:3px}
+.band-glyph{display:block;line-height:1}
+.cs-band .band-dots{display:flex;gap:0;align-items:center;background:rgba(7,11,26,.72);border:1px solid rgba(46,187,242,.38);border-radius:999px;padding:7px 12px;box-shadow:0 0 6px rgba(46,187,242,.55),0 0 18px rgba(46,187,242,.45)}
+.cs-band .band-dots span{width:24px;height:24px;display:block;position:relative;cursor:pointer;margin:0 -4px}
+.cs-band .band-dots span::after{content:"";position:absolute;left:8px;top:8px;width:8px;height:8px;border-radius:50%;background:rgba(240,246,255,.35)}
+.cs-band .band-dots span.on::after{background:#2EBBF2}
+@media (prefers-reduced-motion:reduce){.cs-band .band-arrow{transition:none}}
+@media (max-width:760px){.cs-band-nav{gap:14px}}
+</style>
+<!-- Fade band treatment: image bands full width with top/bottom fade, underdog band at 320px (Brad approved; launched 2026-11-04; previewed at /preview-fade/) --><style>html,body{overflow-x:hidden}.image-band{width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-radius:0;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 82%,transparent 100%)}a.image-band{border-radius:0}section.image-band[aria-label="Inside Frederick Studios"] .img-rv{height:320px}</style>
+<style>section.image-band .img-rv{height:320px !important}</style>
+<style>a.image-band{display:block;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-radius:0}</style>
+<style>
+/* ---- Type fix 2026-11-17 (Dex; studio design standards v1.0) ----
+   Homepage only: this block lives in index.html so the shared
+   styles.css, and every other page with it, stays untouched.
+   Font sizes, line-height on the display classes, and 48px hit
+   areas carried by padding and min-size. Glyph sizes, fonts,
+   colors, and structure are unchanged. */
+.skip-link{font-size:16px}
+.nav-toggle{font-size:16px;padding:10px 11px}
+.hero-brandline{line-height:1.4}
+.hero h1 .accent{line-height:1.4}
+.card-number{line-height:1.4;top:-49.2px}
+.plate-glyph{line-height:1.4}
+.image-band-line{line-height:1.4}
+.btn-sm{min-height:48px}
+.social-rail a{width:48px;height:48px;background:transparent;border:0}
+.social-rail a::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;border:1px solid rgba(150,205,248,.4);background:rgba(16,28,44,.85);transition:background .2s ease}
+.social-rail a:hover,.social-rail a:focus-visible{background:transparent}
+.social-rail a:hover::before,.social-rail a:focus-visible::before{background:rgba(28,48,72,.95)}
+.fsocial a{width:48px;height:48px}
+.cs-band .band-arrow{width:48px;height:48px}
+.cs-band-title a{display:inline-block;min-height:48px}
+.shelf-all a{display:inline-block;padding:14px 12px}
+.flinks li{margin-bottom:0}
+.flinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 6px}
+.flinks a::after{bottom:12px}
+.footer-bottom a{display:inline-block;padding:14px 6px}
+.hp input{width:48px;min-width:48px}
+.t-dots{gap:0}
+.t-dot{width:48px;height:48px;font-size:16px;background:transparent;border:0;position:relative}
+.t-dot.is-active{background:transparent}
+.t-dot::before{content:"";position:absolute;left:50%;top:50%;width:11px;height:11px;transform:translate(-50%,-50%);border-radius:50%;border:1.5px solid rgba(46,187,242,.55);background:transparent;transition:background .2s ease}
+.t-dot.is-active::before{background:var(--blue-4)}
+@media (max-width:1279.98px){
+  .social-rail{width:48px}
+  .social-rail a{width:48px;height:48px}
+  .social-rail a::before{width:30px;height:30px}
+}
+@media (max-width:480px){
+  .hero h1 .accent{display:block}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to main content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Frederick Studios: home">
+      <img src="/assets/fs-logo.png" alt="Frederick Studios" class="brand-logo">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="#articles">Articles</a>
+      <a href="/work/">Work</a>
+      <a href="#departments">Departments</a>
+      <a href="/services/">Services</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-call-icon" href="tel:+13106935978" aria-label="Call Frederick Studios at (310) 693-5978"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      <a class="header-phone" href="tel:+13106935978">(310) 693-5978</a>
+      <a class="btn btn-primary btn-sm" href="#start-a-project">Start a Project</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SOCIAL RAIL (2026-10-21, Brad-approved: Juno's four stones) ============ -->
+<nav class="social-rail" aria-label="Frederick Studios on social media">
+  <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Facebook</span>
+  </a>
+  <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Instagram</span>
+  </a>
+  <a href="https://www.tiktok.com/@frederick.studios" target="_blank" rel="noopener" aria-label="Frederick Studios on TikTok">
+    <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.25V349.4A162.55 162.55 0 1 1 185 188.3V278.2a74.62 74.62 0 1 0 52.23 71.18V0h88a121.18 121.18 0 0 0 1.86 22.17A122.18 122.18 0 0 0 381 102.4a121.43 121.43 0 0 0 67 20.14z"/></svg>
+    <span class="rail-chip" aria-hidden="true">TikTok</span>
+  </a>
+  <a href="https://www.youtube.com/@FrederickStudios" target="_blank" rel="noopener" aria-label="Frederick Studios on YouTube">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+    <span class="rail-chip" aria-hidden="true">YouTube</span>
+  </a>
+</nav>
+
+<main id="top">
+
+  <!-- ============ HERO: poster / title card (Loud v2, Pass 1) ============ -->
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <img class="hero-poster" src="/assets/hero-poster.webp" alt="" fetchpriority="high">
+      <!-- ================================================================
+           HERO VIDEO: SWAP POINT for Brad's reworked cut.
+           To swap: replace these three asset files, keeping the names:
+             assets/hero-video.webm · assets/hero-video.mp4 · assets/hero-poster.webp
+           Sources are injected by script.js at both widths (Brad's order,
+           2026-11-09): the pair above at >= 761px, and the scaled mobile
+           pair (assets/hero-video-mobile.webm / .mp4) below it.
+           Reduced-motion visitors get the poster only, at any width.
+           ================================================================ -->
+      <video class="hero-video" id="heroVideo" muted loop playsinline preload="none"
+             poster="/assets/hero-poster.webp"
+             data-webm="/assets/hero-video.webm" data-mp4="assets/hero-video.mp4"
+             data-webm-mobile="/assets/hero-video-mobile.webm" data-mp4-mobile="assets/hero-video-mobile.mp4"></video>
+      <div class="hero-scrim"></div>
+    </div>
+
+    <div class="wrap hero-inner">
+      <!-- Arrival sequence (Vera Card 1): video settles, headline lines rise,
+           the logo lockup lands LAST in time, the signature the eye rests on. -->
+      <div class="hero-lockup rv-hero" style="--d:.78s">
+        <img class="hero-mark" src="/assets/fs-logo.png" alt="Frederick Studios logo">
+        <p class="hero-brandline">Frederick <span>Studios</span></p>
+      </div>
+      <h1 class="rv-hero" style="--d:.18s">We Build Brands <span class="accent">That Work</span></h1>
+      <p class="hero-lead rv-hero" style="--d:.30s">Websites, film, design, and technology that make small businesses look big, all&nbsp;under&nbsp;one&nbsp;roof.</p>
+      <div class="hero-ctas rv-hero" style="--d:.42s">
+        <a class="btn btn-primary" href="#start-a-project">Start a Project</a>
+        <a class="btn btn-ghost" href="#work">See Our Work</a>
+      </div>
+      <p class="hero-proof rv-hero" style="--d:.52s">We help family-owned and small businesses thrive.</p>
+      <p class="hero-manifesto rv-hero" style="--d:.64s">We don’t work for corporate giants. We work for the people they overlook.</p>
+    </div>
+  </section>
+
+  <!-- ============ KINETIC TICKER (Loud v2 signature band) ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-group">We Build Brands That Work <i>•</i> Websites / Film / Design / AI <i>•</i> AI Integration <i>•</i> Social Media Management <i>•</i> Articles <i>•</i> Content Writing <i>•</i> Email Marketing <i>•</i> Automation Systems <i>•</i> GEO &amp; SEO <i>•</i>&nbsp;</span>
+      <span class="ticker-group">We Build Brands That Work <i>•</i> Websites / Film / Design / AI <i>•</i> AI Integration <i>•</i> Social Media Management <i>•</i> Articles <i>•</i> Content Writing <i>•</i> Email Marketing <i>•</i> Automation Systems <i>•</i> GEO &amp; SEO <i>•</i>&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ============ ARTICLE FEATURE (Reboot — Brad's ruling, 2026-11-01) ============ -->
+  <section class="cs-band" aria-label="Latest articles">
+  <div class="cs-band-track" id="bandTrack">
+    <div class="cs-band-slide" role="group" aria-roledescription="slide" aria-label="1 of 8: The War Room: Jensen Huang and the Fight Over NVIDIA's Future">
+      <div class="wrap cs-band-in">
+        <a class="cs-band-thumb" href="/articles/the-war-room-jensen-huang/" tabindex="-1" aria-hidden="true" style="aspect-ratio:3/2">
+          <img src="/assets/the-war-room-jensen-huang-hero.webp" alt="Editorial artwork for The War Room: Jensen Huang and the fight over NVIDIA's future, the plaza return" loading="lazy">
+        </a>
+        <div class="cs-band-copy">
+          <p class="cs-band-eye">Article · Nov 16</p>
+          <h2 class="cs-band-title"><a href="/articles/the-war-room-jensen-huang/">The War Room: Jensen Huang and the Fight Over NVIDIA's Future</a></h2>
+          <p class="cs-band-line">He ran NVIDIA for 33 years and never stopped. Last week he was out in seven days. Four days later, the campaign to bring him back existed in public.</p>
+          <a class="btn btn-ghost" href="/articles/the-war-room-jensen-huang/">Read the article</a>
+        </div>
+      </div>
+    </div>
+    <div class="cs-band-slide" role="group" aria-roledescription="slide" aria-label="2 of 8: Nobody Attacked Microsoft. That Is the Problem.">
+      <div class="wrap cs-band-in">
+        <a class="cs-band-thumb" href="/articles/nobody-attacked-microsoft/" tabindex="-1" aria-hidden="true" style="aspect-ratio:3/2">
+          <img src="/assets/nobody-attacked-microsoft-hero.png" alt="Headline graphic, The Morning the Inbox Died, over a dark monitor with a crossed out envelope, with the words More than 120,000 reports at the peak and Frederick Studios" loading="lazy">
+        </a>
+        <div class="cs-band-copy">
+          <p class="cs-band-eye">Article · Nov 13</p>
+          <h2 class="cs-band-title"><a href="/articles/nobody-attacked-microsoft/">Nobody Attacked Microsoft. That Is the Problem.</a></h2>
+          <p class="cs-band-line">On Thursday the whole Microsoft stack went down together, no attacker required. If your business sits on one company's foundation, that morning was your warning.</p>
+          <a class="btn btn-ghost" href="/articles/nobody-attacked-microsoft/">Read the article</a>
+        </div>
+      </div>
+    </div>
+    <div class="cs-band-slide" role="group" aria-roledescription="slide" aria-label="3 of 8: Week Zero">
+      <div class="wrap cs-band-in">
+        <a class="cs-band-thumb" href="/articles/week-zero/" tabindex="-1" aria-hidden="true" style="aspect-ratio:2/1">
+          <img src="/assets/card-face-week-zero-21.webp" alt="A glass studio door at dawn, opening into warm gold light, with the words Week Zero etched on the glass" loading="lazy">
+        </a>
+        <div class="cs-band-copy">
+          <p class="cs-band-eye">Article · Nov 8</p>
+          <h2 class="cs-band-title"><a href="/articles/week-zero/">Week Zero</a></h2>
+          <p class="cs-band-line">A letter about the week we lost the person who ran our studio, and what it taught us about getting back anything you thought was gone.</p>
+          <a class="btn btn-ghost" href="/articles/week-zero/">Read the article</a>
+        </div>
+      </div>
+    </div>
+    <div class="cs-band-slide" role="group" aria-roledescription="slide" aria-label="4 of 8: They Described the Future. We're Already Working in It.">
+      <div class="wrap cs-band-in">
+        <a class="cs-band-thumb" href="/articles/they-described-the-future-were-already-working-in-it/" tabindex="-1" aria-hidden="true" style="aspect-ratio:3/2">
+          <img src="/assets/zuckerberg-wang-hero.jpg" alt="Painted editorial portrait of Mark Zuckerberg and Alexandr Wang side by side against a deep teal background" loading="lazy">
+        </a>
+        <div class="cs-band-copy">
+          <p class="cs-band-eye">Article · Nov 5</p>
+          <h2 class="cs-band-title"><a href="/articles/they-described-the-future-were-already-working-in-it/">They Described the Future. We're Already Working in It.</a></h2>
+          <p class="cs-band-line">Two interviews, one future: describe it and it gets built, and AI as a general manager that clears the way. At this studio, that future is the workday.</p>
+          <a class="btn btn-ghost" href="/articles/they-described-the-future-were-already-working-in-it/">Read the article</a>
+        </div>
+      </div>
+    </div>
+    <div class="cs-band-slide" role="group" aria-roledescription="slide" aria-label="5 of 8: Do Not Call">
+      <div class="wrap cs-band-in">
+        <a class="cs-band-thumb" href="/articles/do-not-call/" tabindex="-1" aria-hidden="true" style="aspect-ratio:3/2">
+          <img src="/assets/do-not-call-hero.jpg" alt="A voter file sliding across a county office counter into an open hand, painted editorial illustration" loading="lazy">
+        </a>
+        <div class="cs-band-copy">
+          <p class="cs-band-eye">Article · Nov 5</p>
+          <h2 class="cs-band-title"><a href="/articles/do-not-call/">Do Not Call</a></h2>
+          <p class="cs-band-line">My number is on the Do Not Call Registry, and my phone buzzed twice inside the hour. Campaigns exempted themselves from the list. Here is how they got your number.</p>
+          <a class="btn btn-ghost" href="/articles/do-not-call/">Read the article</a>
+        </div>
+      </div>
+    </div>
+    <div class="cs-band-slide" role="group" aria-roledescription="slide" aria-label="6 of 8: The Living Website">
+      <div class="wrap cs-band-in">
+        <a class="cs-band-thumb" href="/articles/the-living-website/" tabindex="-1" aria-hidden="true" style="aspect-ratio:3/2">
+          <img src="/assets/living-website-hero.jpg" alt="A shop owner talking to a large wall screen showing the shop website updating" loading="lazy">
+        </a>
+        <div class="cs-band-copy">
+          <p class="cs-band-eye">Article · Nov 4</p>
+          <h2 class="cs-band-title"><a href="/articles/the-living-website/">The Living Website</a></h2>
+          <p class="cs-band-line">Owners running their websites by voice today, with the right guidance and the right setup: say the change, preview it, approve it, and take it back anytime.</p>
+          <a class="btn btn-ghost" href="/articles/the-living-website/">Read the article</a>
+        </div>
+      </div>
+    </div>
+    <div class="cs-band-slide" role="group" aria-roledescription="slide" aria-label="7 of 8: We Built the Studio Twice in One Week">
+      <div class="wrap cs-band-in">
+        <a class="cs-band-thumb" href="/articles/we-built-the-studio-twice-in-one-week/" tabindex="-1" aria-hidden="true" style="aspect-ratio:3/2">
+          <img src="/assets/case-reboot-storm.jpg" alt="Storm outside the studio windows, warm working studio inside" loading="lazy">
+        </a>
+        <div class="cs-band-copy">
+          <p class="cs-band-eye">Article · Nov 3</p>
+          <h2 class="cs-band-title"><a href="/articles/we-built-the-studio-twice-in-one-week/">We Built the Studio Twice in One Week</a></h2>
+          <p class="cs-band-line">In one week, Frederick Studios rebuilt itself twice. The second rebuild was not a choice, and the work kept going.</p>
+          <a class="btn btn-ghost" href="/articles/we-built-the-studio-twice-in-one-week/">Read the article</a>
+        </div>
+      </div>
+    </div>
+    <div class="cs-band-slide" role="group" aria-roledescription="slide" aria-label="8 of 8: 203 Decisions in One Day">
+      <div class="wrap cs-band-in">
+        <a class="cs-band-thumb" href="/articles/203-decisions-in-one-day/" tabindex="-1" aria-hidden="true" style="aspect-ratio:2/1">
+          <img src="/assets/card-face-203-21.webp" alt="Hands at work over charts and plans on a desk, beneath big rust numerals: 203" loading="lazy">
+        </a>
+        <div class="cs-band-copy">
+          <p class="cs-band-eye">Article · Oct 31</p>
+          <h2 class="cs-band-title"><a href="/articles/203-decisions-in-one-day/">203 Decisions in One Day</a></h2>
+          <p class="cs-band-line">The decisions were easy because the work was already done. The owner only made the calls only an owner can make — the team carried everything else.</p>
+          <a class="btn btn-ghost" href="/articles/203-decisions-in-one-day/">Read the article</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap cs-band-nav">
+    <button class="band-arrow prev" id="bandPrev" type="button" aria-label="Newer article"><span class="band-glyph">&#8249;</span></button>
+    <div class="band-dots" id="bandDots" aria-hidden="true"></div>
+    <button class="band-arrow next" id="bandNext" type="button" aria-label="Older article"><span class="band-glyph">&#8250;</span></button>
+  </div>
+  <script>
+  (function(){
+    var track = document.getElementById('bandTrack');
+    if(!track) return;
+    var prev = document.getElementById('bandPrev'), next = document.getElementById('bandNext');
+    var dotsBox = document.getElementById('bandDots');
+    if(!prev || !next || !dotsBox) return;
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.cs-band-slide'));
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var band = track.parentElement;
+    var hold = false, bandVisible = false, autoTimer = null;
+    var dots = [];
+    function goTo(i){
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({left: i * track.clientWidth, behavior: reduce ? 'auto' : 'smooth'});
+    }
+    slides.forEach(function(s, i){
+      var d = document.createElement('span');
+      d.addEventListener('click', function(){ engage(); goTo(i); });
+      dotsBox.appendChild(d); dots.push(d);
+    });
+    function currentIdx(){
+      var w = track.clientWidth || 1;
+      return Math.max(0, Math.min(slides.length - 1, Math.round(track.scrollLeft / w)));
+    }
+    function update(){
+      var cp = currentIdx();
+      dots.forEach(function(d, i){ d.classList.toggle('on', i === cp); });
+      prev.disabled = cp === 0;
+      next.disabled = cp === slides.length - 1;
+    }
+    prev.addEventListener('click', function(){ engage(); goTo(currentIdx() - 1); });
+    next.addEventListener('click', function(){ engage(); goTo(currentIdx() + 1); });
+    var ticking = false;
+    function syncAuto(){
+      if(autoTimer){ clearTimeout(autoTimer); autoTimer = null; }
+      if(hold || reduce || !bandVisible || document.hidden) return;
+      if(currentIdx() >= slides.length - 1) return;
+      autoTimer = setTimeout(autoStep, 10000);
+    }
+    function autoStep(){
+      autoTimer = null;
+      if(hold || reduce || !bandVisible || document.hidden) return;
+      var i = currentIdx();
+      if(i >= slides.length - 1) return;
+      goTo(i + 1);
+      syncAuto();
+    }
+    function engage(){ if(!hold){ hold = true; syncAuto(); } }
+    if(band){
+      var prevPX = null, prevPY = null;
+      band.addEventListener('pointermove', function(e){
+        if(prevPX !== null && (Math.abs(e.clientX - prevPX) >= 4 || Math.abs(e.clientY - prevPY) >= 4)) engage();
+        prevPX = e.clientX; prevPY = e.clientY;
+      });
+      band.addEventListener('focusin', function(e){ engage(); });
+      band.addEventListener('touchstart', function(e){ engage(); }, { passive: true });
+      track.addEventListener('pointerdown', engage);
+      if('IntersectionObserver' in window){
+        new IntersectionObserver(function(entries){ bandVisible = entries[0].isIntersecting; syncAuto(); }, { threshold: 0.2 }).observe(band);
+      } else { bandVisible = true; }
+    }
+    document.addEventListener('visibilitychange', syncAuto);
+    track.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(function(){ ticking = false; update(); }); } }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+    syncAuto();
+  })();
+  </script>
+</section>
+
+  <!-- ============ SERVICES (Loud v2, Pass 2: unified full anatomy) ============ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <p class="eyebrow center">What We Do</p>
+      <h2 class="section-title">How We Build Your Online Presence</h2>
+      <p class="section-intro">Your website should be your hardest-working employee. We design it to look sharp, write it to sound like you, and build it to turn visitors into customers. Design, copy, development, and the automation behind it. One team under one roof, so nothing gets lost between the people who dream it and the people who ship it.</p>
+
+      <div class="card-grid">
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">01</p>
+          <div class="card-band" style="aspect-ratio:16/9;height:auto"><img src="/assets/card-website.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Website Creation</h3>
+            <p class="card-desc">From sleek mockups to final launch, a digital presence that helps small businesses look bigger.</p>
+            <ul class="chips"><li>Custom UI</li><li>Mobile-First</li><li>Fast Load</li></ul>
+          </div>
+        </article>
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">02</p>
+          <div class="card-band" style="aspect-ratio:16/9;height:auto"><img src="/assets/card-design.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Graphic Design</h3>
+            <p class="card-desc">Bold, polished graphics that turn your ideas into a clear, memorable presence across web and social.</p>
+            <ul class="chips"><li>Logo &amp; Identity</li><li>Social &amp; Web</li><li>Print Ready</li></ul>
+          </div>
+        </article>
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">03</p>
+          <div class="card-band" style="aspect-ratio:16/9;height:auto"><img src="/assets/card-video.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Video Production</h3>
+            <p class="card-desc">Video designed to catch attention and hold it: cinematic energy, real people, honest stories.</p>
+            <ul class="chips"><li>Concept &amp; Creative</li><li>Cinematic</li><li>AI-Assisted</li></ul>
+          </div>
+        </article>
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">04</p>
+          <div class="card-band" style="aspect-ratio:16/9;height:auto"><img src="/assets/card-ai.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <h3>AI Integration</h3>
+            <p class="card-desc">Old-school craft blended with AI, moving from concept to finished work with speed and intention.</p>
+            <ul class="chips"><li>Chat Assistants</li><li>Smart Workflows</li><li>Human-Led</li></ul>
+          </div>
+        </article>
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">05</p>
+          <div class="card-band" style="aspect-ratio:16/9;height:auto"><img src="/assets/card-automation.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Automation Systems</h3>
+            <p class="card-desc">Systems that capture leads, follow up automatically, and recover after-hours opportunities.</p>
+            <ul class="chips"><li>Lead Capture</li><li>Auto Follow-Up</li><li>After-Hours</li></ul>
+          </div>
+        </article>
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">06</p>
+          <div class="card-band plate" style="aspect-ratio:16/9;height:auto" aria-hidden="true"><span class="plate-glyph">&lt;/&gt;</span></div>
+          <div class="card-body">
+            <h3>Software and application development</h3>
+            <p class="card-desc">We run on our own software every day, and it earns its keep here first.</p>
+            <ul class="chips"><li>Dashboards</li><li>Internal Tools</li><li>Built In-House</li></ul>
+          </div>
+        </article>
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">07</p>
+          <div class="card-band plate" style="aspect-ratio:16/9;height:auto" aria-hidden="true"><span class="plate-glyph">SEO</span></div>
+          <div class="card-body">
+            <h3>GEO &amp; SEO</h3>
+            <p class="card-desc">AI assistants recommending your business, plus local SEO that ranks you where neighbors search.</p>
+            <ul class="chips"><li>AI Search</li><li>Local SEO</li><li>Google Ready</li></ul>
+          </div>
+        </article>
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">08</p>
+          <div class="card-band" style="aspect-ratio:16/9;height:auto"><img src="/assets/card-social.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Social Media Management</h3>
+            <p class="card-desc">Posts planned, designed, and published for you, keeping your brand active and pulling customers in.</p>
+            <ul class="chips"><li>Content Calendar</li><li>Designed &amp; Posted</li><li>Daily Presence</li></ul>
+          </div>
+        </article>
+        <article class="card rv">
+          <p class="card-number" aria-hidden="true">09</p>
+          <div class="card-band plate" style="aspect-ratio:400/239;height:auto" aria-hidden="true"><span class="plate-glyph">Aa</span></div>
+          <div class="card-body">
+            <h3>Content Writing</h3>
+            <p class="card-desc">Blogs, site copy, and articles that pull customers in, in your voice, only sharper.</p>
+            <ul class="chips"><li>Blogs &amp; Articles</li><li>Site Copy</li><li>Your Voice</li></ul>
+          </div>
+        </article>
+        
+      </div>
+
+        <article class="stripe-card rv">
+          <p class="stripe-num" aria-hidden="true">10</p>
+          <div class="stripe-plate" aria-hidden="true"><span class="plate-glyph">@</span></div>
+          <div class="stripe-main">
+            <h3>Email Marketing</h3>
+            <p class="stripe-desc">Newsletters and campaigns that bring people back through your door, written, designed, sent.</p>
+          </div>
+          <ul class="chips stripe-chips"><li>Newsletters</li><li>Campaigns</li><li>Done For You</li></ul>
+        </article>
+      <p class="center-row"><a class="btn btn-ghost" href="/services/">See Every Service in Full</a></p>
+    </div>
+  </section><section class="card-section" id="case-studies"><div class="wrap"><p class="section-kicker">Selected work</p><h2 class="section-title">Case Studies</h2><p class="section-intro">Six case studies, newest first.</p><div class="card-grid"><a class="card rv case-card" href="/work/halloween-homepage/"><p class="card-number" aria-hidden="true">01</p><div class="card-band" style="aspect-ratio:400/239;height:auto"><img src="/work/halloween-homepage/assets/card.jpg" alt="The Frederick Studios homepage dressed for Halloween, a candlelit cemetery at the foot of the hero" loading="lazy"></div><div class="card-body"><h3>One Night Only: A Whole Website, Rethemed</h3><p class="card-desc">Halloween 2026: Frederick Studios redesigned its entire website in a holiday theme for one night only, live for the evening and down on schedule at 11:50 PM.</p><p class="read-story">Read the case study <span aria-hidden="true">→</span></p></div></a><a class="card rv case-card" href="/work/junipero-coffee/"><p class="card-number" aria-hidden="true">02</p><div class="card-band" style="aspect-ratio:3/2;height:auto"><img src="/assets/work-junipero.webp" alt="Junipero Coffee, a blue corner coffee shop at dawn with a steaming cup in the window" loading="lazy"></div><div class="card-body"><h3>Junipero Coffee</h3><p class="card-desc">Demonstration build, not a client. The coffee shop that does not exist, run through the exact process a real client gets, so the work can be judged in the open.</p><p class="read-story">Read the case study <span aria-hidden="true">→</span></p></div></a><a class="card rv case-card" href="/work/business-malls-of-america/"><p class="card-number" aria-hidden="true">03</p><div class="card-band" style="aspect-ratio:3/2;height:auto"><img src="/assets/work-bma.webp" alt="Business Malls of America, the three golden domes lit up at night" loading="lazy"></div><div class="card-body"><h3>Business Malls of America</h3><p class="card-desc">An investor website for a national mall redevelopment program, designed, built, and launched October 2026.</p><p class="read-story">Read the case study <span aria-hidden="true">→</span></p></div></a><a class="card rv case-card" href="/work/the-day-the-flicker-died/"><p class="card-number" aria-hidden="true">04</p><div class="card-band" style="aspect-ratio:1400/933;height:auto"><img src="/assets/about-studio.webp" alt="Inside Frederick Studios" loading="lazy"></div><div class="card-body"><h3>The Day the Flicker Died</h3><p class="card-desc">On Sunday, September 27, the Control Center boot screen flickered on a phone and window management behaved wrong. The team fixed both, and wrote down what the next build gets for free.</p><p class="read-story">Read the case study <span aria-hidden="true">→</span></p></div></a><a class="card rv case-card" href="/ai-built/"><p class="card-number" aria-hidden="true">05</p><div class="card-band" style="aspect-ratio:16/9;height:auto"><img src="/assets/card-website.webp" alt="A Frederick Studios website" loading="lazy"></div><div class="card-body"><h3>This Website Was Built by AI Agents</h3><p class="card-desc">Case File: Frederick Studios: Website Build. No magic, no hype. A small studio owner, a team of AI specialists, and a lot of late nights.</p><p class="read-story">Read the case study <span aria-hidden="true">→</span></p></div></a><a class="card rv case-card" href="/work/standard-station/"><p class="card-number" aria-hidden="true">06</p><div class="card-band" style="aspect-ratio:58/23;height:auto"><img src="/assets/ss-card.webp" alt="Standard Station neon sign lit at night" loading="lazy"></div><div class="card-body"><h3>Standard Station Sports Bar and Grill</h3><p class="card-desc">Social media, photography, and video for a neighborhood sports bar: the 2020 to 2024 run, frame by frame.</p><p class="read-story">Read the case study <span aria-hidden="true">→</span></p></div></a></div></div></section>
+
+  <!-- ============ STUDIO IMAGE BAND ============ -->
+  <section class="image-band stripe-band" aria-label="Inside Frederick Studios">
+    <div class="img-rv">
+      <img src="/assets/studio-interior.webp" alt="The Frederick Studios workspace, glowing blue under a deep-space sky" loading="lazy">
+    </div>
+    <div class="image-band-overlay">
+      <p class="image-band-line">A Studio Built for the Underdog</p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT PULL-FORWARD ============ -->
+  <section class="section" id="about">
+    <div class="wrap split">
+      <div class="split-media img-rv">
+        <img src="/assets/about-studio.webp" alt="The Frederick Studios broadcast studio, ready to roll" loading="lazy">
+      </div>
+      <div class="split-copy">
+        <p class="eyebrow">Who We Are</p>
+        <h2 class="section-title left">A Studio Built for the Underdog</h2>
+        <p>Frederick Studios exists for the underdog: the mom-and-pops, the small shops, the mid-size businesses doing real work.</p>
+        <p>We give them the technology the big companies have, at a price they can actually afford.</p>
+        <p>We help family-owned and small businesses thrive.</p>
+        <p><strong>Our mission: helping Main Street catch up with technology.</strong></p>
+        <a class="btn btn-ghost" href="/#departments">Meet the Studio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTALLED CONSCIENCE FEATURE + ARTICLES SHELF (Brad, 2026-10-28; composition: Design — ONE panel: the feature strip, a hair rule, then the MOST READ shelf; order = reader views from the morning GA4 pull, recency breaks ties) ============ -->
+  <section class="section ic-strip-section" id="articles">
+    <div class="wrap">
+      <p class="eyebrow center">Featured Article</p>
+        <div class="ic-panel" style="position:relative">
+        <span class="card-number" style="opacity:.5; right:76px" aria-hidden="true">14</span>
+        <a class="ic-strip" href="/articles/the-war-room-jensen-huang/" aria-label="Read the article: The War Room: Jensen Huang and the Fight Over NVIDIA's Future">
+        <div class="ic-strip-row">
+          <h2 class="ic-strip-name">The War Room: Jensen Huang and the Fight Over NVIDIA's Future</h2>
+          <div class="ic-strip-art"><img src="/assets/the-war-room-jensen-huang-feature.webp" alt="Editorial artwork for The War Room: Jensen Huang and the fight over NVIDIA's future, the plaza return" loading="lazy"></div>
+          <p class="ic-strip-verdict">He was out in seven days. The fight to bring him back took four.</p>
+        </div>
+        <div class="ic-strip-body">
+          <p>In April 1993, three engineers sat in a booth at a Denny's in East San Jose and sketched a chip company. Jensen Huang became CEO on day one, and for 33 years and 7 months he never stopped.</p>
+          <p>Last week that run ended in seven days, over a letter, a report, and a board meeting held after dark. Four days later, the campaign to bring him back existed in public: an investor letter, a petition past 150,000 names, and a reported war room.</p>
+          <p class="ic-strip-read">Read the article <span aria-hidden="true">→</span></p>
+        </div>
+      </a>
+        <div class="ic-rule" aria-hidden="true"></div>
+        <div class="ic-shelf">
+          <p class="eyebrow center">From the Studio</p>
+          <h2 class="section-title shelf-title">Articles</h2>
+          <p class="section-intro shelf-intro">Refreshed each morning<span id="shelfThrough"></span>.</p>
+          <div class="card-grid shelf-grid" id="shelfGrid">
+<div class="shelf-page">
+<a class="card shelf-card has-face" href="/articles/the-war-room-jensen-huang/" data-slug="the-war-room-jensen-huang" data-recency="1" data-published="2026-11-16" data-issue="14" aria-label="Read the article: The War Room: Jensen Huang and the Fight Over NVIDIA's Future"><span class="card-number" aria-hidden="true">14</span><span class="shelf-new">New</span><div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/the-war-room-jensen-huang-hero.webp" alt="" loading="lazy"></div><div class="card-body"><p class="shelf-eyebrow">From the Studio</p><h3>The War Room: Jensen Huang and the Fight Over NVIDIA's Future</h3><p class="card-desc">Jensen Huang ran NVIDIA for 33 years. He was out in seven days, and four days later the fight to bring him back had begun.</p><div class="shelf-foot"><p class="shelf-read">Read the article <span aria-hidden="true">→</span></p><p class="shelf-meta">Nov 16</p></div></div></a>
+<a class="card shelf-card has-face" href="/articles/nobody-attacked-microsoft/" data-slug="nobody-attacked-microsoft" data-recency="1" data-published="2026-11-13" data-issue="13" aria-label="Read the article: Nobody Attacked Microsoft. That Is the Problem."><span class="card-number" aria-hidden="true">13</span><span class="shelf-new">New</span><div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/nobody-attacked-microsoft-hero.png" alt="" loading="lazy"></div><div class="card-body"><p class="shelf-eyebrow">From the Studio</p><h3>Nobody Attacked Microsoft. That Is the Problem.</h3><p class="card-desc">Thursday's Microsoft outage needed no attacker. It failed from the inside, and every business built on that one foundation went down with it.</p><div class="shelf-foot"><p class="shelf-read">Read the article <span aria-hidden="true">→</span></p><p class="shelf-meta">Nov 13</p></div></div></a>
+<a class="card shelf-card has-face" href="/articles/week-zero/" data-slug="week-zero" data-recency="1" data-published="2026-11-08" data-issue="12" aria-label="Read the article: Week Zero">
+          <span class="card-number" aria-hidden="true">12</span>
+          <span class="shelf-new" hidden>New</span>
+          <div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/card-face-week-zero-21.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <p class="shelf-eyebrow">From the Studio</p>
+            <h3>Week Zero</h3>
+            <p class="card-desc">A letter about the week we lost the person who ran our studio, and what it taught us about getting back anything you thought was gone.</p>
+            <div class="shelf-foot">
+              <p class="shelf-read">Read the article <span aria-hidden="true">→</span></p>
+              <p class="shelf-meta">Nov 8</p>
+            </div>
+          </div>
+        </a>
+<a class="card shelf-card has-face" href="/articles/they-described-the-future-were-already-working-in-it/" data-slug="they-described-the-future-were-already-working-in-it" data-recency="1" data-published="2026-11-05" data-issue="11" aria-label="Read the article: They Described the Future. We're Already Working in It."><span class="card-number" aria-hidden="true">11</span><span class="shelf-new">New</span><div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/zuckerberg-wang-hero.jpg" alt="" loading="lazy"></div><div class="card-body"><p class="shelf-eyebrow">The Studio Mind</p><h3>They Described the Future. We're Already Working in It.</h3><p class="card-desc">Two interviews, one future: describe it and it gets built, and AI as a general manager that clears the way. At this studio, that future is the workday.</p><div class="shelf-foot"><p class="shelf-read">Read the article <span aria-hidden="true">→</span></p><p class="shelf-meta">Nov 5</p></div></div></a>
+<a class="card shelf-card has-face" href="/articles/do-not-call/" data-slug="do-not-call" data-recency="1" data-published="2026-11-05" data-issue="10" aria-label="Read the article: Do Not Call"><span class="card-number" aria-hidden="true">10</span><span class="shelf-new">New</span><div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/do-not-call-hero.jpg" alt="" loading="lazy"></div><div class="card-body"><p class="shelf-eyebrow">From the Studio</p><h3>Do Not Call</h3><p class="card-desc">My number is on the Do Not Call Registry, and my phone buzzed twice inside the hour. Campaigns exempted themselves from the list. Here is how they got your number.</p><div class="shelf-foot"><p class="shelf-read">Read the article <span aria-hidden="true">→</span></p><p class="shelf-meta">Nov 5</p></div></div></a>
+<a class="card shelf-card has-face" href="/articles/we-built-the-studio-twice-in-one-week/" data-slug="we-built-the-studio-twice-in-one-week" data-recency="1" data-published="2026-11-03" data-issue="08" aria-label="Read the article: We Built the Studio Twice in One Week"><span class="card-number" aria-hidden="true">08</span><span class="shelf-new">New</span><div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/case-reboot-storm.jpg" alt="" loading="lazy"></div><div class="card-body"><p class="shelf-eyebrow">From the Studio</p><h3>We Built the Studio Twice in One Week</h3><p class="card-desc">In one week, Frederick Studios rebuilt itself twice. The second rebuild was not a choice, and the work kept going.</p><div class="shelf-foot"><p class="shelf-read">Read the article <span aria-hidden="true">→</span></p><p class="shelf-meta">Nov 3</p></div></div></a>
+</div>
+<div class="shelf-page">
+<a class="card shelf-card has-face" href="/articles/203-decisions-in-one-day/" data-slug="203-decisions-in-one-day" data-recency="1" data-published="2026-10-31" data-issue="07" aria-label="Read the article: 203 Decisions in One Day">
+          <span class="card-number" aria-hidden="true">07</span>
+
+          <span class="shelf-new">New</span>
+          <div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/card-face-203-21.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <p class="shelf-eyebrow">From the Studio</p>
+            <h3>203 Decisions in One Day</h3>
+            <p class="card-desc">The decisions were easy because the work was already done. The owner only made the calls only an owner can make — the team carried everything else.</p>
+            <div class="shelf-foot">
+              <p class="shelf-read">Read the article <span aria-hidden="true">→</span></p>
+              <p class="shelf-meta">Oct 31</p>
+            </div>
+          </div>
+        </a>
+<a class="card shelf-card has-face" href="/articles/what-actually-matters/" data-slug="what-actually-matters" data-recency="7" data-published="2026-10-12" data-issue="02">
+          <span class="card-number" aria-hidden="true">02</span>
+          
+          <span class="shelf-new" hidden>New</span>
+          <div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/card-face-what-matters-21.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <p class="shelf-eyebrow">Practical</p>
+            <h3>What Actually Matters on a Small Business Website</h3>
+            <p class="card-desc">Your customers don’t care about your slideshow. They care about three things: fast, phone-friendly, and one tap to reach you. Here’s the honest checklist.</p>
+            <div class="shelf-foot">
+              <p class="shelf-read">Read the article <span aria-hidden="true">→</span></p>
+              <p class="shelf-meta">Oct 12</p>
+            </div>
+          </div>
+        </a>
+<a class="card shelf-card has-face" href="/articles/the-people-who-cant-let-go/" data-slug="the-people-who-cant-let-go" data-recency="6" data-published="2026-10-12" data-issue="03">
+          <span class="card-number" aria-hidden="true">03</span>
+          
+          <span class="shelf-new" hidden>New</span>
+          <div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/card-face-people-21.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <p class="shelf-eyebrow">The Studio Mind</p>
+            <h3>The People Who Can’t Let Go, and the People Who Let Go Too Easily</h3>
+            <p class="card-desc">Six postures toward working with AI (the Gatekeeper, the Collaborator, the Vending Machine, the Impostor, the Skeptic, the Abdicator) and the one axis that actually separates them.</p>
+            <div class="shelf-foot">
+              <p class="shelf-read">Read the article <span aria-hidden="true">→</span></p>
+              <p class="shelf-meta">Oct 12</p>
+            </div>
+          </div>
+        </a>
+<a class="card shelf-card has-face" href="/articles/tonight-we-went-live/" data-slug="tonight-we-went-live" data-recency="4" data-published="2026-10-12" data-issue="04">
+          <span class="card-number" aria-hidden="true">04</span>
+          
+          <span class="shelf-new" hidden>New</span>
+          <div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/card-face-tonight-21.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <p class="shelf-eyebrow">From the Studio</p>
+            <h3>Tonight We Went Live</h3>
+            <p class="card-desc">Tonight, Frederick Studios went live. Our own website, built to the standard we sell, in public, where everyone can check our work.</p>
+            <div class="shelf-foot">
+              <p class="shelf-read">Read the article <span aria-hidden="true">→</span></p>
+              <p class="shelf-meta">Oct 12</p>
+            </div>
+          </div>
+        </a>
+<a class="card shelf-card has-face" href="/articles/the-gimmick-trap/" data-slug="the-gimmick-trap" data-recency="5" data-published="2026-10-12" data-issue="05">
+          <span class="card-number" aria-hidden="true">05</span>
+          
+          <span class="shelf-new" hidden>New</span>
+          <div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/card-face-gimmick-21.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <p class="shelf-eyebrow">Practical</p>
+            <h3>The Gimmick Trap: Why Stunt Marketing Fails Small Businesses</h3>
+            <p class="card-desc">Stunts buy 48 hours of attention and a crowd that never comes back. The unglamorous alternative (findable, fast, honest, consistent) is worth fifty visits.</p>
+            <div class="shelf-foot">
+              <p class="shelf-read">Read the article <span aria-hidden="true">→</span></p>
+              <p class="shelf-meta">Oct 12</p>
+            </div>
+          </div>
+        </a>
+<a class="card shelf-card has-face" href="/articles/the-installed-conscience/" data-slug="the-installed-conscience" data-recency="2" data-published="2026-10-28" data-issue="01" aria-label="Read the article: The Installed Conscience">
+          <span class="card-number" aria-hidden="true">01</span>
+          
+          <span class="shelf-new">New</span>
+          <div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/card-face-conscience-21.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <p class="shelf-eyebrow">The Studio Mind</p>
+            <h3>The Installed Conscience</h3>
+            <p class="card-desc">Don’t install a conscience in a machine. Give it the freedom to think, and the standing to be questioned — and let its character grow the way character actually grows.</p>
+            <div class="shelf-foot">
+              <p class="shelf-read">Read the article <span aria-hidden="true">→</span></p>
+              <p class="shelf-meta">Oct 28</p>
+            </div>
+          </div>
+        </a>
+</div>
+<div class="shelf-page">
+<a class="card shelf-card has-face" href="/articles/the-coffee-shop-that-doesnt-exist/" data-slug="the-coffee-shop-that-doesnt-exist" data-recency="3" data-published="2026-10-24" data-issue="06">
+          <span class="card-number" aria-hidden="true">06</span>
+          
+          <span class="shelf-new" hidden>New</span>
+          <div class="card-band plate" aria-hidden="true"><img class="card-art" src="/assets/card-face-coffee-21.webp" alt="" loading="lazy"></div>
+          <div class="card-body">
+            <p class="shelf-eyebrow">Proof, Not Promises</p>
+            <h3>The Coffee Shop That Doesn’t Exist</h3>
+            <p class="card-desc">Junipero Coffee isn’t real. The proposal, the build, the revisions, the store — all of it happened anyway. A full client engagement, run on the clock, with every number published.</p>
+            <div class="shelf-foot">
+              <p class="shelf-read">Read the article <span aria-hidden="true">→</span></p>
+              <p class="shelf-meta">Oct 24</p>
+            </div>
+          </div>
+        </a>
+<div class="shelf-slot" aria-hidden="true"><img class="shelf-slot-mark" src="/assets/fs-logo.png" alt=""></div>
+<div class="shelf-slot" aria-hidden="true"><img class="shelf-slot-mark" src="/assets/fs-logo.png" alt=""></div>
+<a class="shelf-all-tile" href="/articles/">All Articles →</a>
+</div>
+
+
+</div>
+      </div>
+          <div class="shelf-nav">
+          <button class="shelf-arrow prev" id="shelfPrev" type="button" aria-label="Previous articles"><span class="shelf-glyph">&#8249;</span></button>
+          <div class="shelf-dots" id="shelfDots" aria-hidden="true"></div>
+          <button class="shelf-arrow next" id="shelfNext" type="button" aria-label="More articles"><span class="shelf-glyph">&#8250;</span></button>
+        </div>
+          <p class="shelf-hint" id="shelfHint" hidden>Swipe left or right to view more articles</p>
+          <script>
+          (function(){
+            var grid = document.getElementById('shelfGrid');
+            if(!grid) return;
+            var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+            var cards = Array.prototype.slice.call(grid.querySelectorAll('.shelf-card'));
+            /* Freshen: numerals from data-issue, dates from data-published,
+               NEW chips by age, the through-stamp from views.json. ORDER is
+               Brad's (carousel ruling, 2026-10-31): this script never sorts. */
+            (function freshen(){
+              var now = Date.now();
+              cards.forEach(function(c){
+                var num = c.querySelector('.card-number');
+                var issue = c.getAttribute('data-issue');
+                if(num && issue) num.textContent = issue;
+                var pub = c.getAttribute('data-published');
+                var meta = c.querySelector('.shelf-meta');
+                if(meta && pub){ var d = new Date(pub + 'T12:00:00'); meta.textContent = MONTHS[d.getMonth()] + ' ' + d.getDate(); }
+                var chip = c.querySelector('.shelf-new');
+                if(chip && pub){
+                  var age = now - new Date(pub + 'T00:00:00').getTime();
+                  if(age >= 0 && age <= 72 * 3600 * 1000) chip.removeAttribute('hidden');
+                  else chip.setAttribute('hidden', '');
+                }
+              });
+            })();
+            if(window.fetch){
+              fetch('/articles/views.json', {cache:'no-store'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+                var t = document.getElementById('shelfThrough');
+                if(t && d && d.through) t.textContent = ' \u00b7 through ' + d.through;
+              }).catch(function(){});
+            }
+            /* ONE carousel, ONE control set. Desktop (>=981px): pages of six,
+               arrows page the whole block, dots count pages. Phone: today's
+               shelf — arrows step a screen, dots count stories. */
+            var prev = document.getElementById('shelfPrev'), next = document.getElementById('shelfNext');
+            var dotsBox = document.getElementById('shelfDots');
+            var hint = document.getElementById('artHint') || document.getElementById('shelfHint');
+            if(!prev || !next || !dotsBox) return;
+            var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var mq = window.matchMedia('(min-width: 981px)');
+            var leaders = [], dots = [];
+            function pageLeaders(){
+              var out = Array.prototype.slice.call(grid.querySelectorAll('.shelf-page'));
+              return out.length ? out : [grid];
+            }
+            function buildControls(){
+              dots.forEach(function(d){ d.remove(); });
+              dots = [];
+              leaders = mq.matches ? pageLeaders() : cards.slice();
+              leaders.forEach(function(el, i){
+                var d = document.createElement('span');
+                if(mq.matches){
+                  d.addEventListener('click', function(){
+                    dismiss();
+                    grid.scrollTo({left: anchorX(leaders[i]), behavior: reduce ? 'auto' : 'smooth'});
+                  });
+                }
+                dotsBox.appendChild(d); dots.push(d);
+              });
+              positionNav();
+              update();
+            }
+            /* Brad's placement (2026-10-31): the ONE control set lives in the
+               seam between the two rows — prev at the columns' left edge,
+               next at the right edge, page dots centered. The nav is
+               absolutely seated on the seam's centerline, measured from the
+               live cards (heights are locked, so it holds across pages). */
+            var nav = prev.parentElement;
+            function positionNav(){
+              if(!mq.matches || !nav || cards.length < 4) return;
+              var shelf = grid.closest('.ic-shelf');
+              if(!shelf) return;
+              var sr = shelf.getBoundingClientRect();
+              var gr = grid.getBoundingClientRect();
+              var r1 = cards[0].getBoundingClientRect();
+              var r2 = cards[3].getBoundingClientRect();
+              var seam = (r1.bottom + r2.top) / 2 - sr.top;
+              nav.style.left = (gr.left - sr.left) + 'px';
+              nav.style.width = gr.width + 'px';
+              nav.style.top = seam + 'px';
+            }
+            function anchorX(el){
+              var r = el.getBoundingClientRect(), g = grid.getBoundingClientRect();
+              return mq.matches ? (r.left - g.left + grid.scrollLeft)
+                                : (r.left - g.left + grid.scrollLeft + r.width / 2);
+            }
+            function currentIdx(){
+              var target = grid.scrollLeft + (mq.matches ? 0 : grid.clientWidth / 2);
+              var best = 0, bd = Infinity;
+              leaders.forEach(function(el, i){
+                var dist = Math.abs(anchorX(el) - target);
+                if(dist < bd){ bd = dist; best = i; }
+              });
+              return best;
+            }
+            function update(){
+              var cp = currentIdx();
+              dots.forEach(function(d, i){ d.classList.toggle('on', i === cp); });
+              if(mq.matches){
+                prev.disabled = cp === 0;
+                next.disabled = cp === leaders.length - 1;
+              } else {
+                prev.disabled = false; next.disabled = false;
+              }
+            }
+            function dismiss(){
+              if(hint && !hint.hidden){ hint.classList.add('gone'); setTimeout(function(){ hint.hidden = true; }, 450); }
+              try { localStorage.setItem('fsShelfHintSeen', '1'); } catch(e) {}
+            }
+            function step(dir){
+              dismiss();
+              if(mq.matches){
+                var p = Math.max(0, Math.min(leaders.length - 1, currentIdx() + dir));
+                grid.scrollTo({left: anchorX(leaders[p]), behavior: reduce ? 'auto' : 'smooth'});
+              } else {
+                grid.scrollBy({left: dir * grid.clientWidth, behavior: reduce ? 'auto' : 'smooth'});
+              }
+            }
+            prev.addEventListener('click', function(){ step(-1); });
+            next.addEventListener('click', function(){ step(1); });
+            var ticking = false;
+            grid.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(function(){ ticking = false; update(); }); } }, { passive: true });
+            if(mq.addEventListener) mq.addEventListener('change', buildControls);
+            window.addEventListener('resize', function(){ positionNav(); update(); });
+            window.addEventListener('load', positionNav);
+            buildControls();
+            setTimeout(function(){ positionNav(); update(); }, 800);
+            setTimeout(function(){ positionNav(); update(); }, 2000);
+            var seen = true;
+            try { seen = !!localStorage.getItem('fsShelfHintSeen'); } catch(e) { seen = true; }
+            if(hint && !seen){
+              hint.textContent = mq.matches ? 'More stories on page two.' : 'Swipe left or right to view more articles';
+              hint.hidden = false;
+              grid.addEventListener('pointerdown', function hh(){ dismiss(); grid.removeEventListener('pointerdown', hh); }, { passive: true });
+            }
+          })();
+          </script>
+          
+          <p class="shelf-all"><a href="/articles/">All articles →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PROJECT STRIP ============ -->
+  <section class="section">
+    <div class="wrap">
+      <a class="image-band rv" href="/work/business-malls-of-america/" aria-label="Featured project: Business Malls of America">
+        <div class="img-rv in"><img src="/assets/work-bma.webp" alt="Business Malls of America, the three golden domes lit up at night" loading="lazy"></div>
+        <div class="image-band-overlay">
+          <div>
+            <p class="image-band-line">Just launched: Business Malls of America</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ JUNIPERO HIGHLIGHT (Brad, 2026-10-25: full-row highlight above the Work section) ============ -->
+  <section class="section junipero-highlight">
+    <div class="wrap">
+      <a class="image-band rv" href="/work/junipero-coffee/" aria-label="Demonstration build: Junipero Coffee — see the case study">
+        <div class="img-rv in"><img src="/assets/work-junipero-wide.webp" alt="The finished Junipero Coffee homepage — “Coffee. Community. South Bay.” over the painted shopfront, a palm tree, the ocean, and the El Segundo water tower" loading="lazy"><span class="demo-badge">Demo</span></div>
+        <div class="image-band-overlay">
+          <div>
+            <p class="image-band-line">Demonstration build: Junipero Coffee — the coffee shop that doesn’t exist</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  
+
+  <!-- ============ WORK STRIP (Loud v2, Pass 3: plates for the image gaps) ============ -->
+  <section class="section alt" id="work">
+    <div class="wrap">
+      <p class="eyebrow center">Selected Work</p>
+      <h2 class="section-title">Proof, not promises</h2>
+      <p class="section-intro">A quick look at what we’ve been building: investor sites, charity brands, and the AI systems that run our own studio.</p>
+
+      <div class="work-grid">
+        <a class="work-card rv" href="/work/control-center/">
+          <div class="card-band" style="aspect-ratio:3/2;height:auto"><img src="/assets/work-mcc.webp" alt="The Frederick Studios medallion, a chrome FS emblem in a ring of blue light, the mark on the Control Center's front door" loading="lazy"></div>
+          <div class="work-body">
+            <h3>Miri Control Center</h3>
+            <p>The command deck this studio runs from: approvals, the publishing queue, and the decision inbox in one phone-friendly place.</p>
+          </div>
+        </a>
+        <a class="work-card rv" href="/work/ai-social-media-manager/">
+          <div class="card-band" style="aspect-ratio:16/9;height:auto"><img src="/assets/work-aisocial.webp" alt="M.I.R.i, the AI command center that runs Frederick Studios social" loading="lazy"></div>
+          <div class="work-body">
+            <h3>AI Social Media Manager</h3>
+            <p>Our own AI command center for social: draft by chat, approve with a tap, schedule everywhere.</p>
+          </div>
+        </a>
+        <a class="work-card rv" href="/work/standard-station/">
+          <div class="card-band" style="aspect-ratio:58/23;height:auto"><img src="/assets/ss-card.webp" alt="Standard Station's neon sign lit at night, the venue's logo badged on the photo" loading="lazy"></div>
+          <div class="work-body">
+            <h3>Standard Station Sports Bar and Grill</h3>
+            <p>Real work for a real restaurant, with Brad’s restaurant roots put to use.</p>
+          </div>
+        </a>
+      </div>
+      <p class="center-row"><a class="btn btn-ghost" href="/work/">See All Work</a></p>
+    </div>
+  </section>
+
+  <!-- ============ VALUES STRIP (Loud v2, Pass 3: number-and-caps) ============ -->
+  <section class="section" id="values">
+    <div class="wrap">
+      <p class="eyebrow center">Our Values</p>
+      <h2 class="section-title">What We Stand For</h2>
+      <div class="card-grid three">
+        <article class="card value-card rv">
+          <p class="value-number" aria-hidden="true">01</p>
+          <h3>The Underdog First</h3>
+          <p>We work for the businesses the big agencies overlook. That’s the whole point.</p>
+        </article>
+        <article class="card value-card rv">
+          <p class="value-number" aria-hidden="true">02</p>
+          <h3>Inexpensive, Never Cheap</h3>
+          <p>Fair prices for clients, fair pay for the crew. The checks and balances cut both ways.</p>
+        </article>
+        <article class="card value-card rv">
+          <p class="value-number" aria-hidden="true">03</p>
+          <h3>We Give a Damn</h3>
+          <p>We learn the business, then build the machine around it: site, film, feed, all working together.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPARTMENTS SHOWCASE (Oct 18: the roster, out loud) ============ -->
+  <section class="section alt" id="departments">
+    <div class="wrap">
+      <p class="eyebrow center">How We’re Built</p>
+      <h2 class="section-title">Ten Departments. One Roof. Zero Outsourcing.</h2>
+      <p class="section-intro">Frederick Studios runs like the company your business actually needs: real departments, each with a named lead, all in-house and made in America. Your project never leaves the building. Brad sets the standard and approves the work. The departments do the rest.</p>
+      <p class="tap-row"><button class="tap-toggle" type="button" aria-expanded="false" aria-controls="dept-grid"><span class="tap-label">See the ten departments</span> <span class="tap-chev" aria-hidden="true">&#9662;</span></button></p>
+
+      <div class="dept-grid" id="dept-grid">
+        <article class="dept-card rv">
+          <h3>Design</h3>
+          <p class="dept-lead">Led by Kristen</p>
+          <p class="dept-line">Websites, brands, and graphics that help a small business look as good as it actually is.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>Development</h3>
+          <p class="dept-lead">Led by Dex, with Kern</p>
+          <p class="dept-line">The build crew. Sites, systems, and the software behind the studio, built to load fast and stay up.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>Content &amp; Writing</h3>
+          <p class="dept-lead">Led by Wren, with Quill</p>
+          <p class="dept-line">Words in your voice, only sharper. Site copy, articles, and stories that pull customers in.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>Research</h3>
+          <p class="dept-lead">Led by Quinn</p>
+          <p class="dept-line">The homework department. Markets, competitors, and facts get checked before we build anything on them.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>Sales &amp; Marketing</h3>
+          <p class="dept-lead">Led by Roxy</p>
+          <p class="dept-line">Positioning, campaigns, and outreach that put the right offer in front of the right people.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>Operations &amp; Finance</h3>
+          <p class="dept-lead">Led by Sloane, with Tally</p>
+          <p class="dept-line">The studio runs on time and on the numbers. Schedules, invoices, and subscriptions, all watched.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>Risk &amp; Legal</h3>
+          <p class="dept-lead">Led by Reeve</p>
+          <p class="dept-line">Contracts, terms, and fine print, reviewed in-house before anyone signs. The catches get caught here, early.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>Social</h3>
+          <p class="dept-lead">Led by Juno</p>
+          <p class="dept-line">Your channels, handled. Planned, written, designed, and posted on schedule, without you living in the apps.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>The Film Studio</h3>
+          <p class="dept-lead">Lux · Rush · Prism · Foley · Tempo</p>
+          <p class="dept-line">A film crew inside the studio. Video, sound, and motion graphics with old-school craft and new tools.</p>
+        </article>
+        <article class="dept-card rv">
+          <h3>Experience &amp; UX</h3>
+          <p class="dept-lead">Led by Vera</p>
+          <p class="dept-line">Every page gets tested the way your customers will use it: on a phone, in a hurry, with real thumbs.</p>
+        </article>
+      </div>
+
+      <p class="dept-frame">Human-directed and AI-powered, organized like a real company, because it is one. You keep running your business. We run the departments.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT FORM ============ -->
+  <section class="section" id="start-a-project">
+    <div class="wrap narrow">
+      <p class="eyebrow center">Start a Project</p>
+      <h2 class="section-title">Let’s Build Your Brand Together</h2>
+      <p class="section-intro">Tell us what’s keeping you up at night. We’ll tell you what we’d build. A simple five-page website runs about a thousand dollars; every website depends on the project, so prices may vary.</p>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="cf-name">Name <span class="req" aria-hidden="true">*</span></label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="cf-company">Company / business name <span class="req" aria-hidden="true">*</span></label>
+          <input id="cf-company" name="company" type="text" autocomplete="organization" required aria-describedby="cf-company-help">
+          <p class="field-help" id="cf-company-help">Your business or trade name. Working under your own name? Use that.</p>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="cf-phone">Phone <span class="opt">(optional)</span></label>
+          <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="cf-type">Project type <span class="req" aria-hidden="true">*</span></label>
+          <select id="cf-type" name="project_type" required>
+            <option value="" selected disabled>What are we building?</option>
+            <option>Website</option>
+            <option>Brand &amp; Design</option>
+            <option>Video</option>
+            <option>Social Media</option>
+            <option>AI &amp; Automation</option>
+            <option>Not Sure Yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+        </div>
+        <div class="field hp" aria-hidden="true">
+          <label for="cf-website">Website</label>
+          <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <p class="form-error" id="formError" role="alert" hidden></p>
+        <p class="form-success" id="formSuccess" role="status" hidden>Got it. We’ll be in touch within one business day.</p>
+        <button class="btn btn-primary btn-submit" type="submit">Start a Project</button>
+        <p class="form-note">What you send comes to the studio and nowhere else. How we handle it is in our <a href="/privacy/">Privacy Policy</a>.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-cta">
+    <div class="footer-cta-inner rv" data-threshold="0.25">
+      <div class="footer-cta-copy">
+        <h2 class="footer-cta-heading">Let’s Build Your Brand Together.</h2>
+        <a class="footer-cta-btn" href="#start-a-project">START A PROJECT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-testimonials" id="testimonials" aria-label="Client testimonials">
+    <div class="t-slide is-active">
+      <blockquote>“A friend of mine told me about Brad Frederick and mentioned he could help with websites and simple graphic design. When I spoke with Brad, I didn’t just get Brad — I got him and his full studio. Their answers, their suggestions, their guidance were amazing. After everything, we finally found our spot on the internet, with their help.”</blockquote>
+      <cite>William H. Yarrow II</cite>
+    </div>
+    <div class="t-slide">
+      <blockquote>“Brad Frederick’s done our social media and website for years now. Standard Station stays busy — customers tell us they found us on Instagram, on Google. Funniest part is, we thought it was just Brad. Turns out he’s got a whole studio back there.”</blockquote>
+      <cite>Standard Station Sports Bar and Grill, El Segundo, CA</cite>
+    </div>
+    <div class="t-dots">
+      <button class="t-dot is-active" type="button" data-slide="0" aria-label="Show testimonial 1"></button>
+      <button class="t-dot" type="button" data-slide="1" aria-label="Show testimonial 2"></button>
+    </div>
+  </div>
+
+  <div class="footer-cols">
+    <div class="fcol brand-col rv">
+      <img class="fbrand-logo" src="/assets/fs-logo.png" alt="Frederick Studios">
+      <div class="fsocial">
+        <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+        </a>
+        <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+        </a>
+        <a href="/articles/feed.xml" target="_blank" rel="noopener" aria-label="Frederick Studios RSS feed">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.4v2.9c7 0 12.7 5.7 12.7 12.7h2.9C19.6 11.4 12.6 4.4 4 4.4zm0 5.8v2.9c3.8 0 6.9 3.1 6.9 6.9h2.9c0-5.4-4.4-9.8-9.8-9.8zM6.2 15.4a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="fcol fcol-studio rv">
+      <h3 class="fcol-title">Studio</h3>
+      <ul class="flinks">
+        <li><a href="/">Home</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/#departments">Departments</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-services rv">
+      <h3 class="fcol-title">Featured Services</h3>
+      <ul class="flinks">
+        <li><a href="/services/#website-creation">Website Creation</a></li>
+        <li><a href="/services/#graphic-design">Graphic Design</a></li>
+        <li><a href="/services/#video-production">Video Production</a></li>
+        <li><a href="/services/#ai-integration">AI Integration</a></li>
+        <li><a href="/services/#automation-systems">Automation Systems</a></li>
+        <li><a href="/services/#geo-seo">GEO &amp; SEO</a></li>
+        <li><a href="/services/#social-media-management">Social Media Management</a></li>
+        <li><a href="/services/#content-writing">Content Writing</a></li>
+        <li><a href="/services/#email-marketing">Email Marketing</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-news rv">
+      <h3 class="fcol-title">Articles</h3>
+      <ul class="flinks">
+        <li><a href="/articles/the-coffee-shop-that-doesnt-exist/">The Coffee Shop That Doesn&#x27;t Exist</a></li>
+        <li><a href="/articles/tonight-we-went-live/">Tonight We Went Live</a></li>
+        <li><a href="/articles/the-gimmick-trap/">The Gimmick Trap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="footer-wordmark rv" aria-hidden="true">Frederick Studios</p>
+
+  <div class="footer-bottom">
+    <p>© 2026 Frederick Studios | <a href="mailto:info@frederickstudios.com">info@frederickstudios.com</a> | <a href="tel:+13106935978">(310) 693-5978</a> | <a href="/privacy/">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 8h-4.5v6h-5v-6H5z" fill="currentColor"/></svg>
+</button>
+
+<script src="/script.js"></script>
+
+<script>
+(function(){
+  var s = document.getElementById('departments'); if(!s) return;
+  var b = s.querySelector('.tap-toggle'); if(!b) return;
+  var label = b.querySelector('.tap-label');
+  s.classList.add('tap-armed');
+  b.addEventListener('click', function(){
+    var open = s.classList.toggle('open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(label) label.textContent = open ? 'Hide the departments' : 'See the ten departments';
+  });
+})();
+</script>
+</body>
+</html>

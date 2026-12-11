@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-11-24T14:35:09Z",
+ "through": "2026-11-23",
+ "window_days": 28,
+ "articles": [
+  {
+   "slug": "the-installed-conscience",
+   "views": 3,
+   "published": "2026-10-28"
+  },
+  {
+   "slug": "tonight-we-went-live",
+   "views": 14,
+   "published": "2026-10-12"
+  },
+  {
+   "slug": "the-coffee-shop-that-doesnt-exist",
+   "views": 3,
+   "published": "2026-10-24"
+  },
+  {
+   "slug": "the-gimmick-trap",
+   "views": 17,
+   "published": "2026-10-12"
+  },
+  {
+   "slug": "the-people-who-cant-let-go",
+   "views": 15,
+   "published": "2026-10-12"
+  },
+  {
+   "slug": "what-actually-matters",
+   "views": 20,
+   "published": "2026-10-12"
+  },
+  {
+   "slug": "203-decisions-in-one-day",
+   "views": 31,
+   "published": "2026-10-31"
+  }
+ ]
+}

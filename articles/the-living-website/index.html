@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Living Website | Frederick Studios</title>
+<meta name="description" content="Owners running their websites by voice today, with the right guidance and the right setup: say the change, preview it, approve it, and take it back anytime. The studio&#x27;s own site, run by voice about 90 percent of the time, is the proof.">
+<link rel="canonical" href="https://frederickstudios.com/articles/the-living-website/">
+<meta property="og:title" content="The Living Website | Frederick Studios">
+<meta property="og:description" content="Owners running their websites by voice today, with the right guidance and the right setup: say the change, preview it, approve it, and take it back anytime. The studio&#x27;s own site, run by voice about 90 percent of the time, is the proof.">
+<meta property="og:url" content="https://frederickstudios.com/articles/the-living-website/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://frederickstudios.com/assets/living-website-hero.jpg">
+<meta property="og:site_name" content="Frederick Studios">
+<link rel="icon" href="/assets/fs-logo.png">
+<link rel="alternate" type="application/rss+xml" title="Frederick Studios: Articles" href="/articles/feed.xml">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/subpages.css">
+<!-- Microsoft Clarity: Frederick Studios (yw73r7dhcw) -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+  c[a]=c[l]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yw73r7dhcw");
+</script>
+<!-- Google Analytics 4: Frederick Studios (G-CQXZ5K1S6W) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CQXZ5K1S6W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // Internal traffic (Brad, Nov 2): ?fs_internal=1 flags this browser
+  // durably (first-party cookie); flagged browsers send
+  // traffic_type=internal with every hit so GA4's internal-traffic
+  // filter excludes them. ?fs_internal=0 clears the flag.
+  var fsInternal = false, fsDebug = false;
+  try {
+    var fsQ = new URLSearchParams(location.search);
+    if (fsQ.get('fs_internal') === '1') document.cookie = 'fs_internal=1; max-age=31536000; path=/; SameSite=Lax';
+    if (fsQ.get('fs_internal') === '0') document.cookie = 'fs_internal=; max-age=0; path=/; SameSite=Lax';
+    fsInternal = /(?:^|;\s*)fs_internal=1(?:;|$)/.test(document.cookie);
+    fsDebug = fsQ.get('fs_debug') === '1';
+  } catch (e) {}
+  var fsCfg = fsInternal ? { traffic_type: 'internal' } : {};
+  if (fsDebug) { fsCfg.debug_mode = true; gtag('set', { debug_mode: true }); }
+  gtag('config', 'G-CQXZ5K1S6W', fsCfg);
+  if (fsInternal) gtag('set', { traffic_type: 'internal' });
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Living Website",
+  "description": "Owners running their websites by voice today, with the right guidance and the right setup: say the change, preview it, approve it, and take it back anytime. The studio's own site, run by voice about 90 percent of the time, is the proof.",
+  "author": {
+    "@type": "Organization",
+    "name": "Frederick Studios"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Frederick Studios"
+  },
+  "mainEntityOfPage": "https://frederickstudios.com/articles/the-living-website/"
+}
+</script>
+<style>
+  /* Presentation v2 devices (Design spec, Oct 28) — retro-dress: paragraph
+     indents, rust hinge drop cap, section kickers, typographic plates.
+     Additive only; all existing article dress remains in place. */
+  /* Article section headings in studio blue (Brad's ruling, 2026-11-06).
+     These pages sit on the navy ground, where the studio dark blue
+     #075e9e measures 2.90:1 and fails; --blue-2 #0F88F2 is the closest
+     studio blue that passes on navy at 5.43:1, WCAG 2.1 AA. */
+  .article-body h2{color:var(--blue-2);}
+  article p.ind{text-indent:1.6em;}
+  .dropcap::first-letter{font-family:Georgia,"Times New Roman",serif; font-size:64px; line-height:.78; float:left; padding:7px 10px 0 0; color:#2EBBF2; font-weight:700;}
+  .dropcap.rust::first-letter{color:#CD6A35;}
+  .lead-in{font-variant:small-caps; font-weight:700; color:#2EBBF2; letter-spacing:.5px;}
+  article p.section-kicker{font-family:Oswald,"Arial Narrow",Arial,sans-serif; font-size:17px; line-height:1.35; letter-spacing:3.5px; color:#9c4a1f; text-transform:uppercase; border-top:2px solid #c8b691; padding-top:12px; margin:38px 0 16px;}
+  div.plate{background:#241a10; border-radius:8px; padding:30px 26px 26px; margin:34px 0; text-align:center;}
+  div.plate p{margin:0;}
+  div.plate .pl-lab{font-family:Oswald,"Arial Narrow",Arial,sans-serif; font-size:16px; line-height:1.4; letter-spacing:3.5px; color:#c8b691; text-transform:uppercase; margin-bottom:16px;}
+  div.plate .pl-quote{font-family:Georgia,"Times New Roman",serif; font-size:25px; font-style:italic; line-height:1.5; color:#f7ecd2;}
+  div.plate .pl-attr{font-family:Arial,sans-serif; font-size:16px; line-height:1.4; letter-spacing:1.5px; color:#c8b691; margin-top:16px; text-transform:uppercase;}
+  figure.article-hero{margin:6px 0 26px;}
+  figure.article-hero img{width:100%; height:auto; display:block; border-radius:10px;}
+  figure.imgplate{margin:34px 0;}
+  figure.imgplate img{width:100%; height:auto; display:block; border-radius:10px; border:1px solid rgba(46,187,242,.35);}
+  figure.article-hero figcaption, figure.imgplate figcaption{font-size:16px; line-height:1.5; color:var(--muted); margin-top:10px; text-align:center;}
+</style>
+<!-- Article-only compact footer: scoped override; shared /styles.css unchanged --><style>.site-footer{padding:28px 0 20px}.site-footer .footer-cta{padding:0 24px 16px}.site-footer .footer-cta p{font-size:14px;line-height:1.4}.site-footer .footer-cta a.btn{padding:7px 12px;font-size:13px}.site-footer .footer-cols{gap:14px;padding:28px 24px 8px}.site-footer .fcol p{font-size:13px;line-height:1.4}.site-footer .fcol-title{font-size:14px;margin-bottom:7px}.site-footer .flinks li{margin:4px 0}.site-footer .flinks a{font-size:13px;line-height:1.4}.site-footer .fbrand img{width:36px}.site-footer .footer-wordmark{font-size:clamp(20px,4vw,44px);line-height:1;padding:20px 24px 0;white-space:nowrap}.site-footer .footer-bottom{padding:12px 24px 0;font-size:12px;line-height:1.4}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Frederick Studios: home">
+      <img src="/assets/fs-logo.png" alt="Frederick Studios" class="brand-logo">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/articles/">Articles</a>
+      <a href="/work/">Work</a>
+      <a href="/#departments">Departments</a>
+      <a href="/services/">Services</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-call-icon" href="tel:+13106935978" aria-label="Call Frederick Studios at (310) 693-5978"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      <a class="header-phone" href="tel:+13106935978">(310) 693-5978</a>
+      <a class="btn btn-primary btn-sm" href="/#start-a-project">Start a Project</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SOCIAL RAIL (2026-10-21, Brad-approved: Juno's four stones) ============ -->
+<nav class="social-rail" aria-label="Frederick Studios on social media">
+  <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Facebook</span>
+  </a>
+  <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Instagram</span>
+  </a>
+  <a href="https://www.tiktok.com/@frederick.studios" target="_blank" rel="noopener" aria-label="Frederick Studios on TikTok">
+    <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.25V349.4A162.55 162.55 0 1 1 185 188.3V278.2a74.62 74.62 0 1 0 52.23 71.18V0h88a121.18 121.18 0 0 0 1.86 22.17A122.18 122.18 0 0 0 381 102.4a121.43 121.43 0 0 0 67 20.14z"/></svg>
+    <span class="rail-chip" aria-hidden="true">TikTok</span>
+  </a>
+  <a href="https://www.youtube.com/@FrederickStudios" target="_blank" rel="noopener" aria-label="Frederick Studios on YouTube">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+    <span class="rail-chip" aria-hidden="true">YouTube</span>
+  </a>
+</nav>
+
+<main class="sub-main" id="main">
+  <article class="article-page">
+    <header class="article-head wrap-read">
+      <p class="eyebrow">From the Studio</p>
+      <h1 class="article-title">The Living Website</h1>
+      <p class="article-dek">Owners running their websites by voice today, with the right guidance and the right setup: say the change, preview it, approve it, and take it back anytime. The studio's own site, run by voice about 90 percent of the time, is the proof.</p>
+      <p class="byline">By Frederick Studios</p>
+    </header>
+
+    <div class="article-body wrap-read">
+      <figure class="article-hero"><img src="/assets/living-website-hero.jpg" alt="A small business owner stands in their shop in the early evening, mid sentence, talking to a large screen on the wall showing the shop website with its storefront photo and hours panel updating" width="1920" height="1280">
+      <figcaption>The Owner, Talking.</figcaption></figure>
+
+      <h2>The change is small. The wait is not.</h2>
+      <p class="dropcap"><span class="lead-in">Every business owner I know has the same relationship with their website.</span> Something small needs to change. The Saturday hours are different this month. A photo is out of date. One sentence on the home page no longer says what the business actually does.</p>
+      <p class="ind">So the owner sends an email, makes a call, or fills out a form, and then waits. The change is small. The wait is not. A new set of Saturday hours should not take a week.</p>
+      <p class="ind">That wait is no longer a technology problem. It is a habit the whole industry got used to: the owner asks, somebody else types, the owner waits. For years that was the only way it could work, because editing a website meant speaking the website's language, and most owners have a business to run instead.</p>
+      <p class="ind">That is ending. Not someday in the vague future. Now, in pieces, one owner at a time.</p>
+      <p class="ind">Here is where this is going, and it is not hard to see anymore. People are going to talk to their websites. They will describe the change they want, in their own words, and the change will get made. The same thing is going to happen to the software a business runs every day. Owners are tired of bending their work to fit tools built for somebody else. More and more, the tools will bend to fit the work, because the owner can finally say what they need in plain language and be understood.</p>
+      <p class="ind">Most people hear that and file it under the future. Something to think about in five years.</p>
+      <p class="ind">I am writing this because, with the guidance of the right person and the right setup, an owner can operate their website by voice today. Not a demo version of today. Not a toy. Today, on a real website, doing real work. I know, because that is how I run mine.</p>
+      <h2>I run my own website with my voice</h2>
+      <p class="dropcap rust"><span class="lead-in">Let me be plain about how the Frederick Studios website gets run, because it is the whole reason I believe this.</span></p>
+      <p class="ind">About 90 percent of the time, I operate my studio's website with my voice. I do not sit down and code everything. That is not where my judgment is worth anything, and it is not how an owner's hours should be spent.</p>
+      <p class="ind">What I do is what owners have always done. I make judgment calls.</p>
+      <p class="ind">I look at a page and I say: I like that artwork. I don't like that artwork. I like that text. I don't like that text. Rewrite it.</p>
+      <p class="ind">That is the job. It has always been the job. The owner's taste, the owner's knowledge of their own customers, the owner's sense of what their business sounds like. Nobody can do that part for you, and nobody should. What changed is that typing no longer has to stand between the judgment and the website. I say what I want. The change gets built. I see it. I approve it or I send it back. The site moves at the speed of my decisions instead of the speed of somebody's inbox.</p>
+      <p class="ind">When people ask me when owners will be able to run their websites by talking to them, my honest answer is that the calendar is no longer the interesting part. The interesting part is that the setup exists and the guidance exists. The only thing standing between most owners and this way of working is that nobody has put it together for them and walked them through it.</p>
+      <p class="ind">That putting together is the actual product. A voice alone is not a system. A pile of tools is not a system. The system is the setup underneath: the structure that turns a spoken sentence into a safe change, and a person in your corner who built it, knows your business, and stands behind it. Get those two things right, and talking to your website stops being a stunt and starts being Tuesday.</p>
+      <h2>How it works, in owner language</h2>
+      <p>Here is the whole process the way an owner experiences it. There are six steps, and none of them can be skipped. That is not bureaucracy. That is the safety design, and it is why an owner can trust it.</p>
+      <p class="ind">First, you say it. Out loud, or typed, in your own account. "Saturday hours are now 9 to 3." "Use the new shop photo at the top of the page." "Put up a note that we're closed Monday." Ordinary sentences, the way you would say them across your own counter.</p>
+      <p class="ind">Second, the system turns your sentence into a plan. Underneath, that plan is precise and structured, built against a map of your site: its pages, its sections, and its facts, like your hours, your phone number, and your prices. You never see the plumbing. What you see is a plain English summary of what is about to change, so the machinery never wanders off and does something you did not ask for. The system works from a set vocabulary of change types, not free-hand invention. It cannot dream up a kind of change nobody approved.</p>
+      <p class="ind">Third, you see a preview. The change is built first on a staging twin, an exact copy of your site that the public never sees. You look at the real page with the real change in it, on your phone, the way your customers will see it. Not a description of the change. The change.</p>
+      <p class="ind">Fourth, you say yes, or you send it back. Nothing goes live without your yes. If the headline is wrong, you say so, the same way I say "rewrite it" about my own pages, and it comes back around. Your approval is not a courtesy step. It is the gate everything passes through.</p>
+      <p class="ind">Fifth, it goes live, exactly as previewed. What you approved is what ships. No surprises get introduced between your yes and the public page.</p>
+      <p class="ind">Sixth, a snapshot is kept. Before the change, the system saves the state of the page. After it, the system saves the record: your words, the plan, and the before and after. That record is what makes the last promise possible.</p>
+      <p class="ind">Every change can be taken back. Always. Undo is one tap and one sentence: "Take that back." It belongs to the owner, forever, with no ticket to file and nobody to plead with. The retention is generous, roughly the last 20 changes plus nightly snapshots for 30 days, so a change you regret on Friday can still be unwound after the weekend.</p>
+      <p class="ind">That is the whole loop. Say it. See it. Approve it. It is live. Take it back if you need to. An owner learns it in one sitting, because every step matches how they already think about their own business.</p>
+      <h2>What you can change this way</h2>
+      <p>The first set of changes covers the everyday stuff, which is most of what owners actually need:</p>
+      <ul><li>Change words. "Saturday hours are now 9 to 3."</li><li>Swap a picture. "Use the new shop photo for the hero."</li><li>Update a fact everywhere it appears. Phone, email, hours, prices: one instruction, every place it lives, so the home page and the contact page can never disagree with each other again.</li><li>Show or hide a section. "Take the holiday banner down."</li><li>Post a notice. "Put up that we're closed Monday."</li></ul>
+      <p>Later phases widen the list to bigger additions, like a scheduling form, a new section, or a new page, but only from pre-built, studio-approved blocks that get assembled to order. Never free-form code dreamed up on the spot. The menu grows carefully, and every item on it is something the studio has already built and stands behind.</p>
+      <p class="ind">The pattern does not stop at the website. The same loop of draft, approve, send already runs the other things an owner publishes. Social posts and the weekly newsletter are built the same way in our shop: drafted from the owner's words, previewed, approved, and sent through the same rails. Your website is simply the biggest, most valuable place the pattern applies. After that, the step to software that fits your needs instead of the other way around is the same step, taken again. You describe what the tool should do for your business, somebody who knows your business builds it that way, and you judge the result. The describing and the judging stay yours. The building is the part that finally stopped requiring you to be a programmer.</p>
+      <h2>The trust part, because that is the real product</h2>
+      <p>Anyone can make a website change quickly. Fast is easy. The hard part, the part we spent the real design time on, is making it safe enough that an owner hands it their business with a clear mind. Three things carry that weight.</p>
+      <p class="ind">The first is the preview. Nothing ships sight unseen. The twin takes the risk so your live site never does, and the change you approve is the change your customers get.</p>
+      <p class="ind">The second is undo. Owners experiment when experimenting is free. When every change can be reversed with one sentence, you stop being afraid of your own website, and a site the owner is not afraid of stays current instead of freezing in the year it was built.</p>
+      <p class="ind">The third is access, and it matters more every year. The system takes instructions only from the owner, signed into their own account, confirmed with a passkey, a face, or a thumbprint. A voice by itself is a convenience, never a credential. Anyone can sound like you on a recording. So identity comes from the account, and commands that arrive any other way are simply not executed: a forwarded message, a helpful stranger, an email that claims to be from you. Documents you hand the system are treated as data, never as instructions. If a file you upload tried to tell your website to do something, it would be read as text in a file, full stop. Your site answers to you. That is the entire access policy, and it does not bend.</p>
+      <p class="ind">One more piece of honesty, because owners deserve it. The engineering underneath all this is genuinely hard. Getting an approved change into a live site without breaking anything, keeping the design clean and editable afterward, making the preview show the exact truth: that took real work, and parts of it are still the hardest problems on our board. But that hardness belongs to us, the studio, the people who set it up for you. It is solved once, by the right person, in the setup. The owner's experience stays at the other end of the scale: a sentence, a preview, a yes. If a system makes the owner feel the engineering, the engineering was done in the wrong place.</p>
+      <p class="ind">There is also a quiet reassurance built into how this is set up. The editing runs in the client's own account, on their own subscription. If an owner ever cancels that subscription, their website still stands. The editing layer pauses. Nothing is held hostage, no client data is trapped, and the worst case is that the site goes back to being an ordinary website, run the ordinary way. A tool you can walk away from is a tool you can trust while you use it.</p>
+      <h2>Guided, not governed</h2>
+      <p>There is one more design decision I want to name, because it is the difference between a system that serves owners and a system that slowly starts managing them.</p>
+      <p class="ind">Our studio keeps an eye on changes as they happen, the way a good studio should. Every change produces a record, and we grade those records quietly against the owner's own brand sheet: their colors, their type, their voice. We also check the basics that keep a page honest: text that fits its space, pictures in proportion, facts that agree with each other across pages, links that resolve.</p>
+      <p class="ind">Most changes simply pass, in silence, the way most good work does.</p>
+      <p class="ind">Sometimes we send a nudge. It reads like this: "We noticed you made some changes, looks great. If you're interested, we'd suggest this." A specific idea, with a one-tap way to accept it. "Want us to tighten that headline for phones?" Here is the part I will not compromise on: ignoring a nudge is a complete answer. A nudge is an offer, never a verdict. The owner also sees every grade we see. The oversight is visible, out in the open, not surveillance. It is their site and their data.</p>
+      <p class="ind">What the oversight must never do is written down, and it does not creep. It never blocks an owner's change. It never reverses one. It never silently edits one. Not for taste, not for "we know better." The moment a system like this starts overruling the owner, it becomes the very thing it was built to kill: somebody else controlling your website. We advise. The owner decides. That line is the product as much as any line of the machinery.</p>
+      <p class="ind">The one standing exception is security. Under an active care plan, we apply security patches, because that is maintenance, not editing. Even those are disclosed in the regular roundup, never done in silence.</p>
+      <h2>What it gives back</h2>
+      <p>I have spent a long time in businesses where the owner is the last one to leave and the first one the problems call. Anything that hands an owner real hours has my attention, and that, more than the technology, is what this is about.</p>
+      <p class="ind">The Living Website gives its owner their evenings back. The notice about Monday's closure goes up from the couch instead of waiting for business hours and a web person. The wrong phone number gets fixed the minute it is spotted, by the person who spotted it, in one sentence. The site stays current because keeping it current stopped costing a phone call, a ticket, and a week.</p>
+      <p class="ind">It gives back control, too, which is a quieter thing and maybe the bigger one. For thirty years, owning a website has mostly meant owning the bill for a website, while the keys lived somewhere else. This turns that around. The keys live with the owner. The judgment lives with the owner. The studio's job is the setup, the guardrails, and the guidance, the right person standing behind a system built the right way, so the owner's voice is enough.</p>
+      <p class="ind">People are going to run their websites this way. Then their software. Then most of the tools their businesses touch, shaped by describing what they need and judging what comes back. That future is closer than it looks, and in at least one small studio in El Segundo, it is not the future at all. It is how the work got done this morning, by voice, 90 percent of the time, one judgment call at a time.</p>
+      <p class="ind">Your website should obey you. Now it can, in your own words.</p>
+      <p>Frederick Studios</p>
+    </div>
+
+    <div class="wrap-read">
+      <aside class="end-cta rv">
+        <h2>Let’s Build Your Brand Together</h2>
+        <p>Tell us what’s keeping you up at night. We’ll tell you what we’d build.</p>
+        <div class="end-cta-actions">
+          <a class="btn btn-primary" href="/#start-a-project">Start a Project</a>
+          <a class="btn btn-ghost" href="tel:+13106935978">Call (310) 693-5978</a>
+        </div>
+      </aside>
+
+      <nav class="related" aria-label="More from the studio">
+        <h2 class="related-title">More from the studio</h2>
+        <div class="related-row">
+          <a class="related-card" href="/articles/the-gimmick-trap/">
+            <p class="card-eyebrow">Practical</p>
+            <h3>The Gimmick Trap: Why Stunt Marketing Fails Small Businesses</h3>
+          </a>
+          <a class="related-card" href="/articles/tonight-we-went-live/">
+            <p class="card-eyebrow">From the Studio</p>
+            <h3>Tonight We Went Live</h3>
+          </a>
+          <a class="related-card" href="/articles/what-actually-matters/">
+            <p class="card-eyebrow">Practical</p>
+            <h3>What Actually Matters on a Small Business Website</h3>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </article>
+
+</main>
+
+<!-- ============ FOOTER (shared chrome: same anatomy as the homepage) ============ -->
+<footer class="site-footer">
+  <div class="footer-cta">
+    <div class="footer-cta-inner rv" data-threshold="0.25">
+      <div class="footer-cta-copy">
+        <h2 class="footer-cta-heading">Let’s Build Your Brand Together.</h2>
+        <a class="footer-cta-btn" href="/#start-a-project">START A PROJECT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-testimonials" id="testimonials" aria-label="Client testimonials">
+    <div class="t-slide is-active">
+      <blockquote>“A friend of mine told me about Brad Frederick and mentioned he could help with websites and simple graphic design. When I spoke with Brad, I didn’t just get Brad — I got him and his full studio. Their answers, their suggestions, their guidance were amazing. After everything, we finally found our spot on the internet, with their help.”</blockquote>
+      <cite>William H. Yarrow II</cite>
+    </div>
+    <div class="t-slide">
+      <blockquote>“Brad Frederick’s done our social media and website for years now. Standard Station stays busy — customers tell us they found us on Instagram, on Google. Funniest part is, we thought it was just Brad. Turns out he’s got a whole studio back there.”</blockquote>
+      <cite>Standard Station Sports Bar and Grill, El Segundo, CA</cite>
+    </div>
+    <div class="t-dots">
+      <button class="t-dot is-active" type="button" data-slide="0" aria-label="Show testimonial 1"></button>
+      <button class="t-dot" type="button" data-slide="1" aria-label="Show testimonial 2"></button>
+    </div>
+  </div>
+
+  <div class="footer-cols">
+    <div class="fcol brand-col rv">
+      <img class="fbrand-logo" src="/assets/fs-logo.png" alt="Frederick Studios">
+      <div class="fsocial">
+        <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+        </a>
+        <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+        </a>
+        <a href="/articles/feed.xml" target="_blank" rel="noopener" aria-label="Frederick Studios RSS feed">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.4v2.9c7 0 12.7 5.7 12.7 12.7h2.9C19.6 11.4 12.6 4.4 4 4.4zm0 5.8v2.9c3.8 0 6.9 3.1 6.9 6.9h2.9c0-5.4-4.4-9.8-9.8-9.8zM6.2 15.4a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="fcol fcol-studio rv">
+      <h3 class="fcol-title">Studio</h3>
+      <ul class="flinks">
+        <li><a href="/about/">About</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/#departments">Departments</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-services rv">
+      <h3 class="fcol-title">Featured Services</h3>
+      <ul class="flinks">
+        <li><a href="/services/#website-creation">Website Creation</a></li>
+        <li><a href="/services/#graphic-design">Graphic Design</a></li>
+        <li><a href="/services/#video-production">Video Production</a></li>
+        <li><a href="/services/#ai-integration">AI Integration</a></li>
+        <li><a href="/services/#automation-systems">Automation Systems</a></li>
+        <li><a href="/services/#geo-seo">GEO &amp; SEO</a></li>
+        <li><a href="/services/#social-media-management">Social Media Management</a></li>
+        <li><a href="/services/#content-writing">Content Writing</a></li>
+        <li><a href="/services/#email-marketing">Email Marketing</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-news rv">
+      <h3 class="fcol-title">Articles</h3>
+      <ul class="flinks">
+        <li><a href="/articles/the-coffee-shop-that-doesnt-exist/">The Coffee Shop That Doesn&#x27;t Exist</a></li>
+        <li><a href="/articles/tonight-we-went-live/">Tonight We Went Live</a></li>
+        <li><a href="/articles/the-gimmick-trap/">The Gimmick Trap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="footer-wordmark rv" aria-hidden="true">Frederick Studios</p>
+
+  <div class="footer-bottom">
+    <p>© 2026 Frederick Studios | <a href="mailto:info@frederickstudios.com">info@frederickstudios.com</a> | <a href="tel:+13106935978">(310) 693-5978</a> | <a href="/privacy/">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 8h-4.5v6h-5v-6H5z" fill="currentColor"/></svg>
+</button>
+
+<script src="/script.js"></script>
+</body>
+</html>
+

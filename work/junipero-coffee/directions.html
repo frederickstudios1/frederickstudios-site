@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/assets/fs-logo.png">
+<title>The Three Design Directions — Junipero Coffee | Frederick Studios</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--navy:#06283f;--navy2:#0a2540;--gold:#e8a33d;--paper:#f7f3ec}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:#14202b;display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+.docbar{flex:0 0 auto;display:flex;align-items:center;gap:8px;min-height:56px;padding:6px 10px;background:linear-gradient(90deg,var(--navy),var(--navy2));color:#fff}
+.docbar a{color:#fff;text-decoration:none;font-weight:650;border:1px solid rgba(255,255,255,.38);border-radius:999px;padding:10px 13px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1.15}
+.docbar a:hover,.docbar a:focus-visible{background:rgba(255,255,255,.14);outline:2px solid var(--gold);outline-offset:2px}
+.docbar .back{margin-right:auto}
+.docbar .brand{letter-spacing:.06em;text-transform:uppercase;font-size:13.5px}
+.docbar.bottom{justify-content:center}
+.docbar.bottom.has-extra{justify-content:space-between}
+main{position:relative;flex:1 1 auto;min-height:0;background:#fff}
+iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+.loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:16px;color:#4a6072;background:#fff;z-index:2;text-align:center;padding:20px}
+.loading.err a{color:#075e9e;font-weight:700}
+@media (max-width:480px){.docbar{gap:5px;padding:6px 7px}.docbar a{padding:9px 8px;font-size:12.5px;min-width:0}.docbar .brand{font-size:11px;letter-spacing:0}}
+</style>
+<style>
+/* Starfield parallax - page-local adaptation of the site mechanism (go-live Nov 20, 2026):
+   the brand field runs behind this page; the page's own sheet rides over it, per the
+   How Working With Us Works precedent. Reduced motion gets a still field. */
+body{background:#070B1A}
+body::before{content:"";position:fixed;top:-80%;left:0;width:100%;height:260%;background:url("/assets/starfield-bg.jpg") center top/cover no-repeat;z-index:-2;pointer-events:none;transform:translate3d(0,var(--sf-y,0px),0);will-change:transform}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:rgba(7,11,26,.18)}
+main{background:transparent;padding:16px}
+@media (max-width:480px){main{padding:9px}}
+@media (prefers-reduced-motion: reduce){body::before{transform:none}}
+</style>
+</head>
+<body>
+<nav class="docbar" aria-label="Document navigation">
+  <a class="back" href="./">← Back to the Junipero case study</a>
+  <a class="brand" href="/">Frederick Studios</a>
+</nav>
+<main>
+  <div class="loading" id="loading">Loading the document…</div>
+  <iframe id="doc" title="The Three Design Directions — Junipero Coffee" loading="eager"></iframe>
+</main>
+<nav class="docbar bottom" aria-label="Document navigation — bottom">
+  <a href="./">← Back to the Junipero case study</a>
+  
+</nav>
+<script>
+(function(){
+  var frame=document.getElementById('doc'), box=document.getElementById('loading');
+  frame.addEventListener('load',function(){ if(frame.srcdoc) box.style.display='none'; });
+  fetch('coffee-shop-visual-sparks-2026-10-22.html',{credentials:'same-origin'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.text(); }).then(function(html){ frame.srcdoc=html; }).catch(function(){ box.className='loading err'; box.innerHTML='The document could not be loaded in this frame. <a href="coffee-shop-visual-sparks-2026-10-22.html">Open the document directly →</a>'; });
+})();
+</script>
+
+<script>
+/* Starfield parallax (go-live Nov 20, 2026) - same driver as the shared script.js:
+   --sf-y from scroll progress, reduced-motion respected. */
+(function(){
+  if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var body = document.body, doc = document.documentElement, ticking = false;
+  function update(){ ticking = false; var y = Math.min((window.scrollY || doc.scrollTop || 0) * 0.2, window.innerHeight * 0.8); body.style.setProperty("--sf-y", y.toFixed(1) + "px"); }
+  function onScroll(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  window.addEventListener("resize", onScroll);
+  update();
+})();
+</script>
+</body>
+</html>

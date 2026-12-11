@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Six-Month Question, Answered in Eleven Days | Frederick Studios</title>
+<meta name="description" content="Jensen Huang is the chief executive of NVIDIA again. Eleven days after his resignation, the board that said it would not reinstate him reversed itself unanimously, the market restored the stock to the dollar, and the four gates in front of a return were never cleared. They were opened from the other side.">
+<link rel="canonical" href="https://frederickstudios.com/articles/the-six-month-question/">
+<meta property="og:title" content="The Six-Month Question, Answered in Eleven Days | Frederick Studios">
+<meta property="og:description" content="Jensen Huang is the chief executive of NVIDIA again. Eleven days after his resignation, the board that said it would not reinstate him reversed itself unanimously, the market restored the stock to the dollar, and the four gates in front of a return were never cleared. They were opened from the other side.">
+<meta property="og:url" content="https://frederickstudios.com/articles/the-six-month-question/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://frederickstudios.com/assets/the-six-month-question-hero.webp">
+<meta property="og:site_name" content="Frederick Studios">
+<link rel="icon" href="/assets/fs-logo.png">
+<link rel="alternate" type="application/rss+xml" title="Frederick Studios: Articles" href="/articles/feed.xml">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/subpages.css">
+<!-- Microsoft Clarity: Frederick Studios (yw73r7dhcw) -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+  c[a]=c[l]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "yw73r7dhcw");
+</script>
+<!-- Google Analytics 4: Frederick Studios (G-CQXZ5K1S6W) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CQXZ5K1S6W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // Internal traffic (Brad, Nov 2): ?fs_internal=1 flags this browser
+  // durably (first-party cookie); flagged browsers send
+  // traffic_type=internal with every hit so GA4's internal-traffic
+  // filter excludes them. ?fs_internal=0 clears the flag.
+  var fsInternal = false, fsDebug = false;
+  try {
+    var fsQ = new URLSearchParams(location.search);
+    if (fsQ.get('fs_internal') === '1') document.cookie = 'fs_internal=1; max-age=31536000; path=/; SameSite=Lax';
+    if (fsQ.get('fs_internal') === '0') document.cookie = 'fs_internal=; max-age=0; path=/; SameSite=Lax';
+    fsInternal = /(?:^|;\s*)fs_internal=1(?:;|$)/.test(document.cookie);
+    fsDebug = fsQ.get('fs_debug') === '1';
+  } catch (e) {}
+  var fsCfg = fsInternal ? { traffic_type: 'internal' } : {};
+  if (fsDebug) { fsCfg.debug_mode = true; gtag('set', { debug_mode: true }); }
+  gtag('config', 'G-CQXZ5K1S6W', fsCfg);
+  if (fsInternal) gtag('set', { traffic_type: 'internal' });
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Six-Month Question, Answered in Eleven Days",
+  "description": "Jensen Huang is the chief executive of NVIDIA again. Eleven days after his resignation, the board that said it would not reinstate him reversed itself unanimously, the market restored the stock to the dollar, and the four gates in front of a return were never cleared. They were opened from the other side.",
+  "author": {
+    "@type": "Organization",
+    "name": "Frederick Studios"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Frederick Studios"
+  },
+  "mainEntityOfPage": "https://frederickstudios.com/articles/the-six-month-question/"
+}
+</script>
+<style>
+  /* Presentation v2 devices (Design spec, Oct 28) — retro-dress: paragraph
+     indents, rust hinge drop cap, section kickers, typographic plates.
+     Additive only; all existing article dress remains in place. */
+  /* Article section headings in studio blue (Brad's ruling, 2026-11-06).
+     These pages sit on the navy ground, where the studio dark blue
+     #075e9e measures 2.90:1 and fails; --blue-2 #0F88F2 is the closest
+     studio blue that passes on navy at 5.43:1, WCAG 2.1 AA. */
+  .article-body h2{color:var(--blue-2);}
+  article p.ind{text-indent:1.6em;}
+  .dropcap::first-letter{font-family:Georgia,"Times New Roman",serif; font-size:64px; line-height:.78; float:left; padding:7px 10px 0 0; color:#2EBBF2; font-weight:700;}
+  .dropcap.rust::first-letter{color:#CD6A35;}
+  .lead-in{font-variant:small-caps; font-weight:700; color:#2EBBF2; letter-spacing:.5px;}
+  article p.section-kicker{font-family:Oswald,"Arial Narrow",Arial,sans-serif; font-size:17px; line-height:1.35; letter-spacing:3.5px; color:#9c4a1f; text-transform:uppercase; border-top:2px solid #c8b691; padding-top:12px; margin:38px 0 16px;}
+  div.plate{background:#241a10; border-radius:8px; padding:30px 26px 26px; margin:34px 0; text-align:center;}
+  div.plate p{margin:0;}
+  div.plate .pl-lab{font-family:Oswald,"Arial Narrow",Arial,sans-serif; font-size:16px; line-height:1.4; letter-spacing:3.5px; color:#c8b691; text-transform:uppercase; margin-bottom:16px;}
+  div.plate .pl-quote{font-family:Georgia,"Times New Roman",serif; font-size:25px; font-style:italic; line-height:1.5; color:#f7ecd2;}
+  div.plate .pl-attr{font-family:Arial,sans-serif; font-size:16px; line-height:1.4; letter-spacing:1.5px; color:#c8b691; margin-top:16px; text-transform:uppercase;}
+  figure.article-hero{margin:6px 0 26px;}
+  figure.article-hero img{width:100%; height:auto; display:block; border-radius:10px;}
+  figure.imgplate{margin:34px 0;}
+  figure.imgplate img{width:100%; height:auto; display:block; border-radius:10px; border:1px solid rgba(46,187,242,.35);}
+  figure.article-hero figcaption, figure.imgplate figcaption{font-size:16px; line-height:1.5; color:var(--muted); margin-top:10px; text-align:center;}
+</style>
+<!-- Article-only compact footer: scoped override; shared /styles.css unchanged --><style>.site-footer{padding:28px 0 20px}.site-footer .footer-cta{padding:0 24px 16px}.site-footer .footer-cta p{font-size:14px;line-height:1.4}.site-footer .footer-cta a.btn{padding:7px 12px;font-size:13px}.site-footer .footer-cols{gap:14px;padding:28px 24px 8px}.site-footer .fcol p{font-size:13px;line-height:1.4}.site-footer .fcol-title{font-size:14px;margin-bottom:7px}.site-footer .flinks li{margin:4px 0}.site-footer .flinks a{font-size:13px;line-height:1.4}.site-footer .fbrand img{width:36px}.site-footer .footer-wordmark{font-size:clamp(20px,4vw,44px);line-height:1;padding:20px 24px 0;white-space:nowrap}.site-footer .footer-bottom{padding:12px 24px 0;font-size:12px;line-height:1.4}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Frederick Studios: home">
+      <img src="/assets/fs-logo.png" alt="Frederick Studios" class="brand-logo">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/articles/">Articles</a>
+      <a href="/work/">Work</a>
+      <a href="/#departments">Departments</a>
+      <a href="/services/">Services</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-call-icon" href="tel:+13106935978" aria-label="Call Frederick Studios at (310) 693-5978"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      <a class="header-phone" href="tel:+13106935978">(310) 693-5978</a>
+      <a class="btn btn-primary btn-sm" href="/#start-a-project">Start a Project</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SOCIAL RAIL (2026-10-21, Brad-approved: Juno's four stones) ============ -->
+<nav class="social-rail" aria-label="Frederick Studios on social media">
+  <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Facebook</span>
+  </a>
+  <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+    <span class="rail-chip" aria-hidden="true">Instagram</span>
+  </a>
+  <a href="https://www.tiktok.com/@frederick.studios" target="_blank" rel="noopener" aria-label="Frederick Studios on TikTok">
+    <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.25V349.4A162.55 162.55 0 1 1 185 188.3V278.2a74.62 74.62 0 1 0 52.23 71.18V0h88a121.18 121.18 0 0 0 1.86 22.17A122.18 122.18 0 0 0 381 102.4a121.43 121.43 0 0 0 67 20.14z"/></svg>
+    <span class="rail-chip" aria-hidden="true">TikTok</span>
+  </a>
+  <a href="https://www.youtube.com/@FrederickStudios" target="_blank" rel="noopener" aria-label="Frederick Studios on YouTube">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+    <span class="rail-chip" aria-hidden="true">YouTube</span>
+  </a>
+</nav>
+
+<main class="sub-main" id="main">
+  <article class="article-page">
+    <header class="article-head wrap-read">
+      <p class="eyebrow">From the Studio</p>
+      <h1 class="article-title">The Six-Month Question, Answered in Eleven Days</h1>
+      <p class="article-dek">He resigned eleven days ago. On Monday, the board that said it would not bring him back voted unanimously to bring him back. The six-month question was answered in eleven days.</p>
+      <p class="byline">By Frederick Studios</p>
+    </header>
+
+    <div class="article-body wrap-read">
+      <figure class="article-hero"><img src="/assets/the-six-month-question-hero.webp" alt="Editorial artwork for The Six-Month Question, Answered in Eleven Days: the empty chair, filled" width="2352" height="1008">
+      <figcaption>The empty chair, filled. Frederick Studios, November 24, 2026.</figcaption></figure>
+
+      <p class="byline"><em>Frederick Studios, November 24, 2026</em></p>
+      <p class="dropcap">Jensen Huang is the chief executive of NVIDIA again.</p>
+      <p class="ind">On Monday morning the company announced that its board had voted unanimously to reinstate Huang as president, chief executive officer, and board director, effective immediately. He resigned eleven days ago. The question our November 16 piece, &#8220;The War Room: Jensen Huang and the Fight Over NVIDIA&#8217;s Future,&#8221; measured against six months has been answered in eleven days.</p>
+      <h2>What the board said</h2>
+      <p>The board&#8217;s statement is short, and every clause of it is doing work. The directors, it says, met with Huang repeatedly and came away &#8220;satisfied with respect to Mr. Huang&#8217;s candor and ability to lead NVIDIA.&#8221; Candor is the word to underline. The reported reason this board accepted his resignation was that it no longer trusted what he had told it. Eleven days later the same board says, on the record, that it is satisfied on exactly that point.</p>
+      <p class="ind">The second clause carries the other half of the decision. The board, the release says, &#8220;received input from senior levels of the United States government&#8221; and is &#8220;confident that Mr. Huang&#8217;s reinstatement poses no national security risk.&#8221; Chair Harvey C. Jones called Huang &#8220;the right person to lead NVIDIA.&#8221; Colette Kress, who held the interim job for eleven days, returns to chief financial officer, with the board&#8217;s thanks. Jones keeps the chair.</p>
+      <h2>Six days: how a unanimous no became a unanimous yes</h2>
+      <p>On Tuesday, November 17, standing next to a record earnings report, Jones told the world the opposite of Monday&#8217;s decision. The board, he said, had unanimously accepted Huang&#8217;s resignation and did not intend to reinstate him. It had also retained Heidrick and Struggles to find a permanent chief executive. Six days later the same board voted unanimously to bring Huang back, and the search ended before it produced a single name. Boards reverse like that when the cost of holding the line passes the cost of folding. Between Tuesday and Monday, three costs rose at once: the stock, the campaign, and the President.</p>
+      <h2>The market cast its vote first</h2>
+      <p>The test of running NVIDIA without Huang came on November 17, and on the numbers the company passed it: Kress delivered record third-quarter revenue of $115.8 billion, up 103 percent from a year earlier, with guidance raised to about $130 billion.</p>
+      <p class="ind">The market was not grading the machine. On Tuesday, November 10, the last full session before the departure news broke, NVIDIA closed at $168.89. By Friday, November 20, it closed at $125.53, down about 23 percent, at a 52-week low. CNN put the damage at about $1.5 trillion of market value lost since November 8. Friday was a bad day for the whole market. But investors were not pricing the quarter. They were pricing the absence.</p>
+      <p class="ind">Monday delivered the mirror image. By mid-afternoon in New York the stock traded at $164.76, up about 31 percent on the day, and at its high of $171.50 it briefly traded above where it had closed before Huang left. The surge recovered nearly all of the fall, leaving the stock about four dollars, roughly 2.4 percent, below the November 10 close at that snapshot. The market took him back at almost exactly the price it had him at. Not a premium. Not a celebration. A restoration, priced to the dollar.</p>
+      <h2>The government&#8217;s hand</h2>
+      <p>On November 15, Treasury Secretary Scott Bessent went on Fox News and demanded the opposite of Monday&#8217;s outcome. The board, he said, should &#8220;go outside the company&#8221; for its next leader, because &#8220;they need a dramatic shakeup.&#8221; His subject was the company&#8217;s compliance culture, and he gave the board ten days to answer. Those ten days run to about November 25. Bessent has made no public response to the reinstatement.</p>
+      <p class="ind">The President took the other side, in public, all week. Donald Trump posted for Huang&#8217;s return all week and welcomed the decision Monday as &#8220;the correct and proper decision.&#8221; Per a White House statement reported by Semafor, he also joined a board meeting by phone hours before the vote. And on Monday, on CNBC, Trump said the thing himself: he had communicated with the board on Sunday and talked the directors into it, the Friday selloff had helped his argument, and Huang was &#8220;a national treasure.&#8221;</p>
+      <p class="ind">Around that sentence the board built furniture: a new National Security and Export Control Committee of independent directors, and a search for a Chief Compliance Officer, both aimed at Bessent&#8217;s actual question, which was never only about Huang. It was about the company&#8217;s compliance culture.</p>
+      <h2>The case for the return, and the case against</h2>
+      <p>The case for the return is that the alternative was worse. William Blair titled its note &#8220;Too Big to Fire&#8221;: the return &#8220;removes a significant overhang on the stock, restoring a leader whose unique management style, technical vision and relationship-driven approach to deal-making would have been difficult to replace.&#8221; Reuters reported the pressure came from employees, shareholders, and business partners as well as the President; a petition for reinstatement passed 180,000 names by Reuters&#8217; count, the organizers&#8217; own figures, unverified.</p>
+      <p class="ind">The case against is that the principle was the point. Peter Andersen of Andersen Capital Management told Reuters: &#8220;I am absolutely astonished. I think it&#8217;s a textbook example of poor governance from the board of directors. There&#8217;s no possible way they could have done all the due diligence in such a short time to make that decision.&#8221; Jeffrey Sonnenfeld of Yale told CNN: &#8220;The board should resign. Every one of them. This is a complete failure of corporate governance.&#8221; Nell Minow of ValueEdge Advisors posed her test for any employee: &#8220;The standard to apply is: Would we fire a middle manager for this behavior?&#8221; In Congress the criticism crossed party lines: Senator Elizabeth Warren called the reinstatement a &#8220;reckless decision,&#8221; and Senate Minority Leader Chuck Schumer pledged that Democrats will investigate.</p>
+      <p class="ind">Both can be true at once. The return solved the market&#8217;s problem in a morning. It postponed the governance problem, and handed the postponement to a board whose credibility is now the asset most in question.</p>
+      <h2>The four gates, scored honestly</h2>
+      <p>Our first piece laid out four gates in front of any return: the investigation&#8217;s findings, the Justice Department&#8217;s track, the congressional appearances, and the test of running the company without him. The honest finding is not that he cleared them. It is that he did not have to.</p>
+      <p class="ind">Gate one, the investigation: not cleared. The independent directors&#8217; inquiry into the report that Huang was the target of a foreign intelligence effort has produced no findings, and the board acted before it finished. The release says it &#8220;will proceed to conclusion.&#8221; The wall is still standing, and he is now on the other side of it with the inquiry running behind him.</p>
+      <p class="ind">Gate two, the Justice Department: not cleared. The Megaspeed track, whether NVIDIA chips sold to a Singapore customer were diverted to China in breach of export rules, remains open. NVIDIA says it will continue to cooperate. No charge has been announced, and no clearance has been issued either.</p>
+      <p class="ind">Gate three, Congress: not faced yet. It is now eight days away, and he faces it as chief executive.</p>
+      <p class="ind">Gate four, run it without him: the only gate that moved. The company ran without him beautifully. The stock could not. The gate that gave way was never operations. It was valuation, and behind it, politics.</p>
+      <p class="ind">Four walls, and the door was opened from the other side: by a market that would not stop falling, a campaign that would not stop growing, and a president who picked up the phone.</p>
+      <h2>What is not settled</h2>
+      <p>The return is a fact. Almost everything around it is still open.</p>
+      <p class="ind">The investigation continues, with no findings published and no timeline stated. Whatever it concludes will now land on a sitting chief executive the board has already declared satisfactory on candor. What happens if the findings cut the other way? Nobody has answered that. No terms of the return have been published: no conditions, no undertakings, no conduct requirements.</p>
+      <p class="ind">The calendar is already written. On December 1, Huang sits for a closed-door, transcribed interview with three House committees: Foreign Affairs, Intelligence, and the Select Committee on the Chinese Communist Party. On December 2, his general counsel, Tim Teter, faces the same committees. On December 3, Huang testifies in public before the Senate Banking Committee. Chair Tim Scott has also asked Commerce Secretary Howard Lutnick to testify on December 10, a date not yet confirmed. In January, Democrats take over key committees, and the likely incoming chairs have both said Huang must answer in public. The securities class action filed November 9 takes its next step on January 8, 2027, when lead-plaintiff applications are due. The return cancelled none of those dates. It raised the stakes on all of them.</p>
+      <h2>The prediction, scored</h2>
+      <p>Shane Sharnock, a friend of this studio, predicted Huang would be back within about six months, by roughly May 2027, and Brad Frederick agreed in full. The prediction was right about the destination and wrong about everything else. Shane&#8217;s reasoning was that the interim period would disappoint and the questions would resolve. Neither happened. What happened instead: the campaign found the two levers that actually move a modern board, a falling stock and a president&#8217;s voice.</p>
+      <p class="ind">Every founder comeback in the modern record followed years of successor failure. Every chief executive who left under a conduct cloud stayed out. Huang has broken the second pattern in eleven days, with the investigation still open, and without the first pattern occurring at all: his successor did not fail. Whether the return is durable will be answered by the same three tests the first piece named: the investigation&#8217;s findings, the December appearances, and the quarters ahead.</p>
+      <h2>The other ledger</h2>
+      <p>One closing note, and this part is analysis, not reporting. For eleven days NVIDIA dominated the business news and did not buy a second of it: Scano Research counted English-language coverage of the company running at ten times an ordinary weekday on November 9, with Huang at 77 percent of the company&#8217;s coverage that week.</p>
+      <p class="ind">We will check back on all three.</p>
+      <p class="ind"><em>Reporting in this piece is drawn from NVIDIA&#8217;s press release of November 23, 2026, market data checked the same day (NVIDIA closed at $168.89 on November 10 and $125.53 on November 20, and traded at $164.76, up about 31 percent, as of 2:28 p.m. Eastern on November 23), and reporting by Reuters, The Wall Street Journal, CNN, Barron&#8217;s, MarketWatch, Bloomberg Law, TechCrunch, Investopedia, Morningstar, The Motley Fool, Scano Research, and The Register relaying Semafor, as graded in this studio&#8217;s research files. The closing section is this desk&#8217;s analysis, labeled as such in the text. Where a fact is reported rather than confirmed, the piece says so in line. The petition counts are the organizers&#8217; own figures, reported as such. Reports circulating last week of additional regulatory inquiries could not be confirmed by a second source and are not relied on here.</em></p>
+      <p>Solutions, not problems. Proof, not promises.</p>
+    </div>
+
+    <div class="wrap-read">
+      <aside class="end-cta rv">
+        <h2>Let’s Build Your Brand Together</h2>
+        <p>Tell us what’s keeping you up at night. We’ll tell you what we’d build.</p>
+        <div class="end-cta-actions">
+          <a class="btn btn-primary" href="/#start-a-project">Start a Project</a>
+          <a class="btn btn-ghost" href="tel:+13106935978">Call (310) 693-5978</a>
+        </div>
+      </aside>
+
+      <nav class="related" aria-label="More from the studio">
+        <h2 class="related-title">More from the studio</h2>
+        <div class="related-row">
+          <a class="related-card" href="/articles/the-war-room-jensen-huang/">
+            <p class="card-eyebrow">From the Studio</p>
+            <h3>The War Room: Jensen Huang and the Fight Over NVIDIA&#x27;s Future</h3>
+          </a>
+          <a class="related-card" href="/articles/the-gimmick-trap/">
+            <p class="card-eyebrow">Practical</p>
+            <h3>The Gimmick Trap: Why Stunt Marketing Fails Small Businesses</h3>
+          </a>
+          <a class="related-card" href="/articles/what-actually-matters/">
+            <p class="card-eyebrow">Practical</p>
+            <h3>What Actually Matters on a Small Business Website</h3>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </article>
+
+</main>
+
+<!-- ============ FOOTER (shared chrome: same anatomy as the homepage) ============ -->
+<footer class="site-footer">
+  <div class="footer-cta">
+    <div class="footer-cta-inner rv" data-threshold="0.25">
+      <div class="footer-cta-copy">
+        <h2 class="footer-cta-heading">Let’s Build Your Brand Together.</h2>
+        <a class="footer-cta-btn" href="/#start-a-project">START A PROJECT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-testimonials" id="testimonials" aria-label="Client testimonials">
+    <div class="t-slide is-active">
+      <blockquote>“A friend of mine told me about Brad Frederick and mentioned he could help with websites and simple graphic design. When I spoke with Brad, I didn’t just get Brad — I got him and his full studio. Their answers, their suggestions, their guidance were amazing. After everything, we finally found our spot on the internet, with their help.”</blockquote>
+      <cite>William H. Yarrow II</cite>
+    </div>
+    <div class="t-slide">
+      <blockquote>“Brad Frederick’s done our social media and website for years now. Standard Station stays busy — customers tell us they found us on Instagram, on Google. Funniest part is, we thought it was just Brad. Turns out he’s got a whole studio back there.”</blockquote>
+      <cite>Standard Station Sports Bar and Grill, El Segundo, CA</cite>
+    </div>
+    <div class="t-dots">
+      <button class="t-dot is-active" type="button" data-slide="0" aria-label="Show testimonial 1"></button>
+      <button class="t-dot" type="button" data-slide="1" aria-label="Show testimonial 2"></button>
+    </div>
+  </div>
+
+  <div class="footer-cols">
+    <div class="fcol brand-col rv">
+      <img class="fbrand-logo" src="/assets/fs-logo.png" alt="Frederick Studios">
+      <div class="fsocial">
+        <a href="https://www.facebook.com/people/Frederick-Studios/61555232007775/" target="_blank" rel="noopener" aria-label="Frederick Studios on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+        </a>
+        <a href="https://instagram.com/frederickstudiosmedia" target="_blank" rel="noopener" aria-label="Frederick Studios on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1M12 2.5c-2.6 0-2.9 0-3.9.1-2.7.1-4.6 1.8-4.7 4.7C2.3 8.3 2.3 8.6 2.3 12s0 3.7.1 4.7c.1 2.9 2 4.6 4.7 4.7 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c2.7-.1 4.6-1.8 4.7-4.7.1-1 .1-1.3.1-4.7s0-3.7-.1-4.7c-.1-2.9-2-4.6-4.7-4.7-1-.1-1.3-.1-3.9-.1zm0 4.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zM12 8.6a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zm6.6-2.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+        </a>
+        <a href="/articles/feed.xml" target="_blank" rel="noopener" aria-label="Frederick Studios RSS feed">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.4v2.9c7 0 12.7 5.7 12.7 12.7h2.9C19.6 11.4 12.6 4.4 4 4.4zm0 5.8v2.9c3.8 0 6.9 3.1 6.9 6.9h2.9c0-5.4-4.4-9.8-9.8-9.8zM6.2 15.4a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="fcol fcol-studio rv">
+      <h3 class="fcol-title">Studio</h3>
+      <ul class="flinks">
+        <li><a href="/about/">About</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/#departments">Departments</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-services rv">
+      <h3 class="fcol-title">Featured Services</h3>
+      <ul class="flinks">
+        <li><a href="/services/#website-creation">Website Creation</a></li>
+        <li><a href="/services/#graphic-design">Graphic Design</a></li>
+        <li><a href="/services/#video-production">Video Production</a></li>
+        <li><a href="/services/#ai-integration">AI Integration</a></li>
+        <li><a href="/services/#automation-systems">Automation Systems</a></li>
+        <li><a href="/services/#geo-seo">GEO &amp; SEO</a></li>
+        <li><a href="/services/#social-media-management">Social Media Management</a></li>
+        <li><a href="/services/#content-writing">Content Writing</a></li>
+        <li><a href="/services/#email-marketing">Email Marketing</a></li>
+      </ul>
+    </div>
+    <div class="fcol fcol-news rv">
+      <h3 class="fcol-title">Articles</h3>
+      <ul class="flinks">
+        <li><a href="/articles/the-coffee-shop-that-doesnt-exist/">The Coffee Shop That Doesn&#x27;t Exist</a></li>
+        <li><a href="/articles/tonight-we-went-live/">Tonight We Went Live</a></li>
+        <li><a href="/articles/the-gimmick-trap/">The Gimmick Trap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="footer-wordmark rv" aria-hidden="true">Frederick Studios</p>
+
+  <div class="footer-bottom">
+    <p>© 2026 Frederick Studios | <a href="mailto:info@frederickstudios.com">info@frederickstudios.com</a> | <a href="tel:+13106935978">(310) 693-5978</a> | <a href="/privacy/">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 8h-4.5v6h-5v-6H5z" fill="currentColor"/></svg>
+</button>
+
+<script src="/script.js"></script>
+</body>
+</html>
+

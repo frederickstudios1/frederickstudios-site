@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/assets/fs-logo.png">
+<title>The Finished Design — Junipero Coffee | Frederick Studios</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:#f7f3ec; color:#2b2118; line-height:1.6; }
+  header { background:#0a2540; color:#fff; padding:28px 20px 24px; text-align:center; }
+  header .brand { font-family: Arial, sans-serif; letter-spacing:.35em; font-size:13px; text-transform:uppercase; color:#9fd8ff; }
+  header h1 { font-size:34px; margin-top:10px; font-weight:700; }
+  header p { font-size:18px; color:#d7e9f7; margin-top:6px; }
+  main { max-width:860px; margin:0 auto; padding:28px 18px 40px; }
+  main p { font-size:19px; margin-bottom:18px; }
+  figure { margin:30px 0; }
+  figcaption { font-family: Arial, sans-serif; font-size:16px; letter-spacing:.04em; color:#5a4a38; margin-bottom:10px; text-transform:uppercase; }
+  figure img { width:100%; height:auto; display:block; border:1px solid #ddd2c0; border-radius:10px; }
+  figure.phone img { max-width:390px; margin:0 auto; }
+  footer { text-align:center; font-family: Arial, sans-serif; font-size:16px; color:#7a6a55; padding:0 18px 36px; }
+</style>
+<style>
+/* Starfield parallax - page-local adaptation of the site mechanism (go-live Nov 20, 2026):
+   the brand field runs behind this page; the page's own sheet rides over it, per the
+   How Working With Us Works precedent. Reduced motion gets a still field. */
+body{background:#070B1A}
+body::before{content:"";position:fixed;top:-80%;left:0;width:100%;height:260%;background:url("/assets/starfield-bg.jpg") center top/cover no-repeat;z-index:-2;pointer-events:none;transform:translate3d(0,var(--sf-y,0px),0);will-change:transform}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:rgba(7,11,26,.18)}
+main{background:#f7f3ec;background:rgba(247,243,236,.94);box-shadow:0 0 70px rgba(0,0,0,.5);border-radius:18px 18px 0 0;margin:26px auto 0}
+footer{max-width:860px;background:#f7f3ec;background:rgba(247,243,236,.94);box-shadow:0 0 70px rgba(0,0,0,.5);border-radius:0 0 18px 18px;margin:0 auto 26px;padding-top:4px}
+@media (prefers-reduced-motion: reduce){body::before{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Frederick Studios · Junipero Coffee</div>
+  <h1>The Finished Design</h1>
+  <p>Morning Light, built out in full — as delivered</p>
+</header>
+<main>
+  <p>Nick picked Direction 01 — Morning Light. This is that design built out in full and carried through his revision round: the painted South Bay hero, the arched Junipero mark, the menu and hours exactly as he corrected them, and the “Good to know” section he asked for, in his own words.</p>
+  <p>What follows is the finished site itself, captured from the delivered build on October 26, 2026 — the same pages his customers would have opened.</p>
+  <figure class="phone">
+    <figcaption>On a phone — how most customers see it</figcaption>
+    <a href="https://junipero.5-183-8-68.sslip.io/shop/" target="_top" aria-label="Open the live Junipero demo shop"><img src="design-final-phone.webp" alt="The finished Junipero Coffee website on a phone — full page"></a>
+  </figure>
+  <figure>
+    <figcaption>On desktop</figcaption>
+    <a href="https://junipero.5-183-8-68.sslip.io/shop/" target="_top" aria-label="Open the live Junipero demo shop"><img src="design-final-desktop.webp" alt="The finished Junipero Coffee website on desktop — full page"></a>
+  </figure>
+</main>
+<footer>Junipero Coffee is a Frederick Studios demonstration build — the coffee shop that doesn't exist.</footer>
+
+<script>
+/* Starfield parallax (go-live Nov 20, 2026) - same driver as the shared script.js:
+   --sf-y from scroll progress, reduced-motion respected. */
+(function(){
+  if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var body = document.body, doc = document.documentElement, ticking = false;
+  function update(){ ticking = false; var y = Math.min((window.scrollY || doc.scrollTop || 0) * 0.2, window.innerHeight * 0.8); body.style.setProperty("--sf-y", y.toFixed(1) + "px"); }
+  function onScroll(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  window.addEventListener("resize", onScroll);
+  update();
+})();
+</script>
+</body>
+</html>

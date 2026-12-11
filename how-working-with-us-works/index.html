@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/assets/fs-logo.png">
+<title>How Working With Us Works — Frederick Studios</title>
+<style>
+  :root{
+    --blue:#0a6fb5; --blue-dark:#075e9e; --ink:#14202b; --soft:#f2f8fd;
+    --cream:#fffbf2; --line:#d9e7f2; --terra:#9c4a1f; --espresso:#2f2118;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:#fff; line-height:1.55; -webkit-text-size-adjust:100%;}
+  .wrap{max-width:680px; margin:0 auto; padding:0 18px 48px;}
+  header{background:linear-gradient(160deg,var(--blue) 0%,var(--blue-dark) 100%); color:#fff; padding:34px 18px 28px; text-align:center;}
+  header .brand{font-size:13px; letter-spacing:3px; text-transform:uppercase; opacity:1;}
+  header h1{font-size:27px; line-height:1.25; margin:10px auto 8px; max-width:560px;}
+  header p{font-size:15px; opacity:1; max-width:520px; margin:0 auto;}
+  h2{font-size:19px; margin:32px 0 8px;}
+  p{font-size:15.5px; margin:6px 0 10px;}
+  .intro{margin-top:22px;}
+  .step{background:var(--cream); border:1px solid #eee0c8; border-radius:12px; padding:16px 18px; margin:14px 0;}
+  .step .num{display:inline-block; background:var(--terra); color:#fff; font-weight:700; font-size:13px; border-radius:999px; padding:3px 11px; margin-bottom:8px;}
+  .step h2{font-size:17px; margin:0 0 6px;}
+  .step p{font-size:15px; margin:0 0 8px;}
+  .step .you{background:#fff; border:1px solid #eee0c8; border-radius:8px; padding:9px 12px; font-size:14.5px; margin:0 0 10px;}
+  .step .you strong{color:var(--terra);}
+  .chip{display:inline-block; background:var(--soft); border:1px solid var(--line); border-radius:999px; padding:5px 12px; font-size:13px; color:var(--blue-dark);}
+  .chip strong{font-weight:700;}
+  .final{background:var(--espresso); color:#fdf6ec; border-radius:14px; padding:22px 18px; margin:26px 0 6px; text-align:center;}
+  .final p{font-size:19px; line-height:1.45; color:#fff; margin:0; font-weight:600;}
+  .final .attr{font-size:13px; color:#eac9a3; margin-top:10px;}
+  .contact{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:16px; margin:14px 0; text-align:center;}
+  .contact p{margin:2px 0; font-size:15.5px;}
+  .contact .big{font-size:18px; font-weight:700; color:var(--blue-dark);}
+  .contact a{color:var(--blue-dark); text-decoration:none; font-weight:600;}
+  .doc{display:flex; gap:13px; align-items:flex-start; background:#fff; border:1px solid var(--line); border-radius:12px; padding:15px 16px; margin:10px 0; text-decoration:none; color:var(--ink);}
+  .doc .ic{font-size:24px; line-height:1.2;}
+  .doc .t{font-weight:700; font-size:15.5px;}
+  .doc .d{font-size:13.5px; color:#4a6072; margin-top:2px;}
+  .doc .open{margin-left:auto; color:var(--blue-dark); font-weight:700; font-size:14px; white-space:nowrap; padding-top:2px;}
+  footer{margin-top:30px; text-align:center; font-size:13px; color:#4a6072;}
+  footer .sig{font-size:14.5px; color:var(--ink); font-weight:600; margin-bottom:4px;}
+  .exitbar{background:#06283f; display:flex; justify-content:space-between; gap:10px; padding:6px 14px;}
+  .exitbar a{color:#fff; text-decoration:none; font-weight:650; font-size:14.5px; min-height:44px; display:inline-flex; align-items:center; padding:4px 6px;}
+  .exitbar a:hover, .exitbar a:focus-visible{text-decoration:underline;}
+  /* Accessibility (a11y fixes, 2026-11-06): skip link (WCAG 2.4.1), global
+     focus indicator (WCAG 2.4.7). Blue-dark on white measures 6.77:1. */
+  .skip-link{position:fixed; top:-80px; left:16px; z-index:50; background:var(--blue-dark); color:#fff; font-weight:700; font-size:15px; padding:12px 20px; border-radius:0 0 12px 12px; text-decoration:none;}
+  .skip-link:focus{top:0;}
+  :focus-visible{outline:2px solid var(--blue-dark); outline-offset:2px;}
+</style>
+<style>
+/* ---- Starfield backdrop (Brad, 2026-10-30): the brand starfield runs
+   behind this page too. The essay's paper becomes a 94% sheet over the
+   field so the copy keeps its light ground and full readability while
+   the field frames it and ghosts through. ---- */
+body{background:#070B1A}
+body::before{
+  content:""; position:fixed; top:-80%; left:0; width:100%; height:260%;
+  background:url("/assets/starfield-bg.jpg") center top/cover no-repeat;
+  z-index:-2; pointer-events:none;
+  transform:translate3d(0,var(--sf-y,0px),0); will-change:transform;}
+body::after{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:rgba(7,11,26,.18);
+}
+.wrap, body>footer{
+  background:rgba(254,254,255,.94);
+  box-shadow:0 0 70px rgba(0,0,0,.5);
+}
+@media (prefers-reduced-motion: reduce){ body::before{transform:none} }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav class="exitbar" aria-label="Site navigation"><a href="/work/">← All work</a><a href="/">Frederick Studios — home</a></nav>
+
+<header>
+  <div class="brand">Frederick Studios</div>
+  <h1>How Working With Us Works</h1>
+  <p>Six steps. No surprises, no mystery pricing, and almost nothing asked of you. This is the exact process we ran for Junipero Coffee — each step carries its receipt.</p>
+</header>
+
+<main id="main">
+<div class="wrap">
+
+<p class="intro">The terms don't change from client to client, and neither do the steps. Here's the whole operation, with what each step looked like when we ran it — on the clock, start to finish.</p>
+
+<div class="step">
+  <span class="num">Step 1</span>
+  <h2>You reach out</h2>
+  <p>Tell us about your business — a short form on our site, or a text. We come back with a full proposal packet: the scope, the price, the terms, all of it priced and in writing. Fast.</p>
+  <p class="you"><strong>What you do:</strong> fill out a short form, or send a text. That's it.</p>
+  <span class="chip"><strong>For Junipero:</strong> full proposal packet in the owner's inbox <strong>the same morning</strong> as the inquiry</span>
+</div>
+
+<div class="step">
+  <span class="num">Step 2</span>
+  <h2>You pick a direction</h2>
+  <p>The packet includes three complete design directions for your business — real looks, not mood boards. You pick the one that feels like your shop. That's the design we build.</p>
+  <p class="you"><strong>What you do:</strong> pick one of three.</p>
+  <span class="chip"><strong>For Junipero:</strong> picked one of three directions — the finished design today is <strong>South Bay Light</strong></span>
+</div>
+
+<div class="step">
+  <span class="num">Step 3</span>
+  <h2>Agreement — 50/50</h2>
+  <p>A plain agreement, and a money rule that never changes: <strong>half at signing</strong> — that books your build — and <strong>half only when the finished site is in front of you and you've approved it</strong>. Monthly care starts <strong>only on launch day</strong>, never at signing. On the Junipero run that was $2,000 for the setup: $1,000 at signing, $1,000 on approval, care at $400 a month from launch.</p>
+  <p class="you"><strong>What you do:</strong> sign, and send the deposit. Ask every question first — you'll get straight answers.</p>
+  <span class="chip"><strong>For Junipero:</strong> two billing questions asked, straight answers given, <strong>signed the next morning</strong></span>
+</div>
+
+<div class="step">
+  <span class="num">Step 4</span>
+  <h2>We build</h2>
+  <p>We build the site to the design you picked, tested the way your customers will actually use it — phones, desktops, menus, forms, orders. You get a live review link, and the site is delivered to you personally, by the owner, for your approval. The balance isn't due until you say it's right.</p>
+  <p class="you"><strong>What you do:</strong> nothing. Watch it happen, if you like.</p>
+  <span class="chip"><strong>For Junipero:</strong> built and <strong>delivered the same day</strong> it was signed</span>
+</div>
+
+<div class="step">
+  <span class="num">Step 5</span>
+  <h2>One revision round — included</h2>
+  <p>Live with the site, walk it like a customer, then send your notes. One full round of revisions is included in every build: your notes become the site, and we send it back for your eye.</p>
+  <p class="you"><strong>What you do:</strong> send one list of notes.</p>
+  <span class="chip"><strong>For Junipero:</strong> four owner changes — plus a sunrise film in the hero — done <strong>under a day, back and forth</strong></span>
+</div>
+
+<div class="step">
+  <span class="num">Step 6</span>
+  <h2>Launch + care</h2>
+  <p>Your site goes live and care starts that day — that's when the monthly clock begins, not a day earlier. If you have a store, it's your store: orders land in your own inbox, and your customers can always find their way back to your website.</p>
+  <p class="you"><strong>What you do:</strong> run your business.</p>
+  <span class="chip"><strong>For Junipero:</strong> two test orders ran end-to-end <strong>that same weekend</strong>; the owner was emailed for each one</span>
+</div>
+
+<div class="final">
+  <p>"This is my operation. This is how we work — and we don't work any other way."</p>
+  <div class="attr">— Brad Frederick, Frederick Studios</div>
+</div>
+
+<p>Within five to seven days, we can build an e-commerce site for you all the way through. The only thing we'll need from you is setting up your payment processor — that part is always in the owner's hands.</p>
+
+<div class="contact">
+  <p>Start at Step 1:</p>
+  <p class="big">Text or call <a href="tel:+13106935978">(310) 693-5978</a></p>
+  <p><a href="mailto:info@frederickstudios.com">info@frederickstudios.com</a></p>
+</div>
+
+<h2>The proof</h2>
+<a class="doc" href="https://frederickstudios.com/articles/the-coffee-shop-that-doesnt-exist/">
+  <div class="ic">☕</div>
+  <div><div class="t">The Coffee Shop That Doesn't Exist</div><div class="d">The story behind this page — why we ran a full client engagement for a shop that isn't real.</div></div>
+  <div class="open">Open →</div>
+</a>
+<a class="doc" href="https://frederickstudios.com/work/junipero-coffee/">
+  <div class="ic">📋</div>
+  <div><div class="t">The full case study</div><div class="d">The Junipero run in the open — the conversation, the documents, the terms, and every number.</div></div>
+  <div class="open">Open →</div>
+</a>
+
+<footer>
+  <div class="sig">Frederick Studios</div>
+  Human-directed. AI-powered. Built in El Segundo, California.<br>
+  frederickstudios.com
+</footer>
+
+</div>
+</main>
+<nav class="exitbar" aria-label="Site navigation"><a href="/work/">← All work</a><a href="/">Frederick Studios — home</a></nav>
+<script>
+/* Starfield parallax (Brad, 2026-10-30) — same driver as the shared
+   script.js: --sf-y from scroll progress, reduced-motion respected. */
+(function(){
+  if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var body = document.body, doc = document.documentElement, ticking = false;
+  function update(){
+    ticking = false;
+    var y = Math.min((window.scrollY || doc.scrollTop || 0) * 0.2, window.innerHeight * 0.8);
+    body.style.setProperty("--sf-y", y.toFixed(1) + "px");
+  }
+  function onScroll(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  window.addEventListener("resize", onScroll);
+  update();
+})();
+</script>
+</body>
+</html>

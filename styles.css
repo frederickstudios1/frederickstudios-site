@@ -1,0 +1,1171 @@
+/* ============ FREDERICK STUDIOS — PREMIER STUDIO BUILD · LOUD v2 ============
+   Glow system restored in the current dialect (#2EBBF2 family):
+   cards rest 18px / hover 35px, primary CTA glows strongest.
+   Motion law: transform/opacity only on mobile; no animated background-position
+   on clipped text, no animated blur, no animated box-shadow on phones.
+   Heavy effects are desktop-hover gated; reduced-motion gets final states. */
+:root{
+  --blue-1:#076DF2; --blue-2:#0F88F2; --blue-3:#139DF2; --blue-4:#2EBBF2;
+  --orange:#FF7A00; --gold:#F5B841;
+  --navy:#070B1A; --navy-2:#0B0C18; --navy-3:#151626;
+  --ink:#FFFFFF; --body:rgba(255,255,255,.82); --muted:rgba(255,255,255,.62);
+  --glass:rgba(255,255,255,.04); --glass-border:rgba(255,255,255,.09);
+  --glow-line:rgba(46,187,242,.35); --glow-line-hi:rgba(46,187,242,.7);
+  --glow-rest:0 0 18px rgba(46,187,242,.18);
+  --glow-hover:0 0 35px rgba(46,187,242,.45);
+  --glow-cta:0 0 25px rgba(46,187,242,.55);
+  --radius:20px; --header-h:76px;
+  --font-head:'Oswald',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --font-body:'Inter',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --ease-out:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{
+  background:var(--navy); color:var(--body);
+  font-family:var(--font-body); font-size:17px; line-height:1.65;
+  overflow-x:clip;
+  /* Starfield ground + layered static blue glow fields (background layer only) */
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, rgba(255,255,255,.75) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 78% 6%, rgba(255,255,255,.55) 50%, transparent 51%),
+    radial-gradient(1px 1px at 34% 42%, rgba(255,255,255,.45) 50%, transparent 51%),
+    radial-gradient(1px 1px at 88% 30%, rgba(255,255,255,.65) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 55% 64%, rgba(255,255,255,.4) 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 78%, rgba(255,255,255,.5) 50%, transparent 51%),
+    radial-gradient(1px 1px at 64% 88%, rgba(255,255,255,.5) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 24% 58%, rgba(255,255,255,.35) 50%, transparent 51%),
+    radial-gradient(1000px 560px at 85% -80px, rgba(15,136,242,.22), transparent 60%),
+    radial-gradient(900px 540px at -10% 30%, rgba(7,109,242,.16), transparent 60%),
+    radial-gradient(1100px 620px at 110% 62%, rgba(19,157,242,.10), transparent 60%),
+    radial-gradient(900px 600px at 8% 96%, rgba(7,109,242,.10), transparent 60%);
+  background-attachment:scroll;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue-4)}
+/* ---- Accessibility (a11y fixes, 2026-11-06): skip link (WCAG 2.4.1) and
+   one global focus indicator (WCAG 2.4.7). Blue-4 on navy measures 8.87:1. */
+.skip-link{position:fixed; top:-80px; left:16px; z-index:300; background:var(--blue-4); color:var(--navy); font-weight:700; font-size:15px; padding:12px 20px; border-radius:0 0 12px 12px; text-decoration:none; transition:top .2s ease}
+.skip-link:focus{top:0; color:var(--navy)}
+:focus-visible{outline:2px solid var(--blue-4); outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.wrap.narrow{max-width:860px}
+section[id]{scroll-margin-top:calc(var(--header-h) + 18px)}
+h1,h2,h3{font-family:var(--font-head);color:var(--ink);line-height:1.15}
+
+/* ---- Type system (homepage title format, Oswald dialect) ---- */
+.eyebrow, .section-kicker{
+  font-family:var(--font-head); font-size:16px; font-weight:600;
+  letter-spacing:3.5px; text-transform:uppercase; color:var(--orange);
+  text-shadow:0 0 18px rgba(255,122,0,.45); margin-bottom:14px;
+}
+.eyebrow.center{text-align:center}
+.section-title{
+  font-size:2.55em; font-weight:600; text-transform:uppercase; letter-spacing:1px;
+  text-align:center; color:var(--blue-4);
+  text-shadow:0 0 26px rgba(46,187,242,.35); margin-bottom:18px; line-height:1.12;
+}
+.section-title.left{text-align:left}
+.section-intro{max-width:820px;margin:0 auto;text-align:center;font-size:18px}
+.center-copy .section-intro{margin-left:auto;margin-right:auto}
+.split-copy p{margin-bottom:14px;font-size:18px}
+.split-copy strong{color:var(--ink)}
+
+/* ---- Buttons — primary carries the strongest glow on the page ----
+   Card 3 (money tap): hover bloom = opacity of a statically blurred pseudo;
+   shine = a translated highlight. Mobile gets a press, never the sweep. */
+.btn{
+  display:inline-block; font-family:var(--font-head); font-weight:600; font-size:16.5px;
+  letter-spacing:1.2px; text-transform:uppercase;
+  padding:15px 34px; border-radius:999px; text-decoration:none; cursor:pointer; border:0;
+  transition:transform .2s ease, background .2s ease;
+}
+.btn-primary{
+  background:linear-gradient(120deg,var(--blue-1),var(--blue-2) 55%,var(--blue-3));color:#fff;
+  box-shadow:var(--glow-cta), 0 8px 26px rgba(7,109,242,.35);
+  position:relative; overflow:hidden; isolation:isolate;
+}
+.btn-ghost{background:rgba(255,255,255,.05);color:var(--ink);border:1px solid rgba(255,255,255,.22)}
+.btn-sm{padding:10px 22px;font-size:16px}
+.btn-primary:active{transform:translateY(2px)}
+@media (hover:hover) and (min-width:761px){
+  .btn-primary::before{ /* bloom: blurred disc, only its OPACITY animates */
+    content:""; position:absolute; inset:-45%; z-index:-1; border-radius:50%;
+    background:radial-gradient(circle, rgba(46,187,242,.55), transparent 62%);
+    filter:blur(18px); opacity:0; transition:opacity .3s ease;
+  }
+  .btn-primary::after{ /* shine sweep: transform only */
+    content:""; position:absolute; top:-10%; bottom:-10%; left:0; width:55%; z-index:1;
+    background:linear-gradient(115deg, transparent, rgba(255,255,255,.35), transparent);
+    transform:translateX(-240%) skewX(-18deg); pointer-events:none;
+  }
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-primary:hover::before{opacity:1}
+  .btn-primary:hover::after{transform:translateX(340%) skewX(-18deg); transition:transform 1.2s ease}
+  .btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.1)}
+}
+
+/* ---- Header (hide-on-scroll, Vera Card 11 — locked behaviour from /test/) ---- */
+.site-header{
+  position:fixed; inset:0 0 auto 0; z-index:100; height:var(--header-h);
+  background:rgba(7,11,26,.82); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(46,187,242,.18);
+  transition:transform .28s ease;
+}
+.site-header.hide{transform:translateY(-100%)}
+.header-inner{max-width:1360px;margin:0 auto;padding:0 24px;height:100%;display:flex;align-items:center;gap:28px}
+.brand-logo{width:148px;height:auto}
+.main-nav{display:flex;gap:26px;margin-left:auto}
+.main-nav a{color:var(--body);text-decoration:none;font-weight:600;font-size:16px}
+.main-nav a:hover{color:var(--blue-4)}
+.header-actions{display:flex;align-items:center;gap:18px}
+.header-phone{color:var(--blue-4);text-decoration:none;font-weight:700;font-size:16px;white-space:nowrap}
+.header-phone:hover,.header-phone:focus-visible{color:#8fdcfb;text-decoration:underline;text-underline-offset:4px}
+.header-call-icon{display:none;align-items:center;justify-content:center;width:40px;height:40px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:var(--blue-4);flex:none}
+.header-call-icon svg{width:20px;height:20px}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;padding:10px;margin-left:auto}
+.nav-toggle span{display:block;width:26px;height:2px;background:#fff;margin:6px 0;border-radius:2px}
+
+/* Card 4 — sweeping underline (nav + footer links): scaleX, transform only */
+.main-nav a,.flinks a{position:relative}
+.main-nav a::after,.flinks a::after{
+  content:""; position:absolute; left:0; bottom:-4px; height:2px; width:100%;
+  background:var(--blue-2); transform:scaleX(0); transform-origin:left;
+  transition:transform .2s ease;
+}
+.flinks a::after{bottom:-2px}
+.main-nav a:hover::after,.main-nav a:focus-visible::after,
+.flinks a:hover::after,.flinks a:focus-visible::after{transform:scaleX(1)}
+
+/* ============ HERO — poster / title card ============ */
+.hero{
+  position:relative; overflow:hidden;
+  min-height:96vh; display:flex; align-items:center;
+  padding:calc(var(--header-h) + 56px) 0 84px;
+}
+.hero-media{position:absolute; inset:0; overflow:hidden}
+.hero-poster,.hero-video{
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center;
+  -webkit-mask-image:linear-gradient(to bottom, #000 90%, transparent 98%);
+          mask-image:linear-gradient(to bottom, #000 90%, transparent 98%);
+}
+.hero-video{opacity:0; transform:scale(1.04)}
+.hero-video.playing{opacity:1; transform:scale(1); transition:opacity .9s ease, transform 1.6s var(--ease-out)}
+.hero-scrim{ /* navy dim, strongest at the bottom — the melt */
+  position:absolute; inset:0;
+  background:linear-gradient(180deg, rgba(7,11,26,.46) 0%, rgba(7,11,26,.40) 42%, rgba(7,11,26,.66) 80%, var(--navy) 100%);
+}
+/* Hero video pause/play control removed by Brad's order (2026-11-09). */
+.hero-inner{position:relative; z-index:2; text-align:center; width:100%}
+.hero-lockup{margin-bottom:26px}
+.hero-mark{width:min(351px,62vw); height:auto; margin:0 auto 14px}
+.hero-brandline{
+  font-family:var(--font-head); font-weight:700; text-transform:uppercase;
+  font-size:clamp(42px, 8vw, 88px); line-height:1.02; letter-spacing:3px; color:var(--blue-4);
+  text-shadow:0 0 34px rgba(46,187,242,.35);
+}
+.hero-brandline span{color:#fff}
+.hero h1{
+  font-size:clamp(30px, 4.8vw, 58px); font-weight:600; text-transform:uppercase;
+  letter-spacing:2px; margin-bottom:18px;
+}
+.hero h1 .accent{color:var(--blue-4)}
+.hero-lead{font-size:21px;line-height:1.55;color:var(--body);max-width:34em;margin:0 auto}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:30px 0 20px}
+.hero-proof{font-size:16px;color:var(--muted);letter-spacing:.4px}
+.hero-manifesto{
+  margin-top:34px; font-family:var(--font-head); font-weight:600; text-transform:uppercase;
+  font-size:clamp(16px, 1.6vw, 17.5px); letter-spacing:3.2px; color:#fff;
+  text-shadow:0 0 22px rgba(46,187,242,.4);
+}
+/* Card 1 — sequenced arrival; states exist only when JS runs (html.js) */
+html.js .rv-hero{opacity:0; transform:translateY(24px)}
+html.js body.hero-in .rv-hero{
+  opacity:1; transform:none;
+  transition:opacity .7s ease, transform .7s var(--ease-out);
+  transition-delay:var(--d, 0s);
+}
+
+/* ============ KINETIC TICKER — the one shout ============ */
+.ticker{
+  overflow:hidden; padding:15px 0;
+  border-top:1px solid rgba(46,187,242,.28); border-bottom:1px solid rgba(46,187,242,.28);
+  background:linear-gradient(90deg, rgba(7,109,242,.10), rgba(46,187,242,.06), rgba(7,109,242,.10));
+}
+.ticker-track{display:flex; width:max-content; animation:tick 47s linear infinite}
+/* Pause on hover/focus (a11y fix, 2026-11-06: WCAG 2.2.2) */
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused}
+.ticker-group{
+  font-family:var(--font-head); font-weight:600; text-transform:uppercase;
+  font-size:19px; letter-spacing:2.5px; color:#fff; white-space:nowrap; padding-right:.6em;
+}
+.ticker-group i{color:var(--blue-4); font-style:normal; padding:0 .35em}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---- Sections ---- */
+.section{padding:88px 0}
+.section.alt{background:linear-gradient(180deg, rgba(255,255,255,.018), rgba(255,255,255,0) 55%)}
+
+/* ---- Reveal base (Cards 2/6/8/9): transform/opacity only, JS-gated ---- */
+html.js .rv{opacity:0; transform:translateY(28px); transition:opacity .65s ease, transform .65s var(--ease-out); transition-delay:var(--d, 0ms)}
+html.js .rv.in{opacity:1; transform:none}
+html.js .img-rv{opacity:0; transform:translateY(32px); transition:opacity .8s ease, transform .8s var(--ease-out)}
+html.js .img-rv img{transform:scale(1.06); transition:transform 1.2s var(--ease-out)}
+html.js .img-rv.in{opacity:1; transform:none}
+html.js .img-rv.in img{transform:scale(1)}
+
+/* ============ SERVICE CARDS — one unified plate system ============ */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+/* Ten services (2026-10-29): in the desktop band the tenth card closes
+   the grid full-row — the tablet band’s no-stranded-orphan logic, up top */
+@media (min-width:981px){.card-grid>.card:last-child:nth-child(10){grid-column:1 / -1}}
+.card{
+  position:relative; overflow:visible; display:flex; flex-direction:column;
+  background:var(--glass); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
+  border:1px solid var(--blue-4); border-radius:var(--radius);
+  box-shadow:var(--glow-rest), inset 0 1px 0 rgba(255,255,255,.06);
+  text-align:center;
+}
+.card-number{ /* huge Oswald numeral, half-cropped at the card's top edge */
+  position:absolute; top:-30px; right:-2px; z-index:3; pointer-events:none;
+  font-family:var(--font-head); font-weight:700; font-size:96px; line-height:1;
+  color:var(--blue-4);
+}
+/* Article numerals at half strength (Brad, 2026-10-30): texture, not
+   shout — the titles carry. Scoped to the article surfaces; the
+   services cards keep the full-strength device. */
+.shelf-card .card-number, .article-card .card-number, .article-featured .card-number, #services .card .card-number, .case-card .card-number{opacity:.5}
+.case-card{text-decoration:none;color:inherit}
+.card-band{height:188px; flex:none; overflow:hidden; background:var(--navy-2); border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0}
+.card-band img{width:100%; height:100%; object-fit:contain}
+/* Image fit (2026-11-13, Brad's ruling): a slot takes the shape of its
+   graphic, never the other way round. Service art is a 16:9 master. */
+#services .card-band{height:auto; aspect-ratio:16/9}
+.card-band.plate,.plate{
+  display:flex; align-items:center; justify-content:center;
+  background:
+    radial-gradient(560px 280px at 72% -10%, rgba(46,187,242,.30), transparent 62%),
+    radial-gradient(1px 1px at 18% 30%, rgba(255,255,255,.6) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 82% 64%, rgba(255,255,255,.45) 50%, transparent 51%),
+    radial-gradient(1px 1px at 42% 78%, rgba(255,255,255,.4) 50%, transparent 51%),
+    linear-gradient(160deg, #0C1734, var(--navy) 78%);
+}
+.plate-glyph{
+  font-family:var(--font-head); font-weight:700; letter-spacing:2px; line-height:1;
+  font-size:104px; color:var(--blue-4); text-shadow:0 0 30px rgba(46,187,242,.45);
+}
+.card-body{padding:26px 26px 30px; display:flex; flex-direction:column; flex:1}
+.card h3{font-size:21px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;margin-bottom:10px}
+.card-desc{
+  font-size:16px; line-height:1.55;
+  display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;
+}
+.chips{
+  list-style:none; display:flex; flex-wrap:wrap; gap:8px; justify-content:center;
+  margin-top:auto; padding-top:20px;
+}
+.chips li{
+  font-family:var(--font-head); font-weight:500; font-size:16px; letter-spacing:1.2px;
+  text-transform:uppercase; color:var(--blue-4);
+  border:1px solid var(--blue-4); border-radius:999px; padding:4px 12px;
+  background:transparent;
+}
+/* Card 5 — lift on desktop hover; press on touch. Shadow transition is desktop-gated. */
+@media (hover:hover) and (min-width:761px){
+  .card,.work-card{transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease}
+  .card:hover,.work-card:hover{transform:translateY(-4px); border-color:var(--glow-line-hi); box-shadow:var(--glow-hover), inset 0 1px 0 rgba(255,255,255,.06)}
+  .card:hover h3,.work-card:hover h3{color:var(--blue-4)}
+}
+.card:active,.work-card:active{transform:scale(.98)}
+@media (hover:hover) and (min-width:761px){ .card:hover,.work-card:hover{border-color:var(--blue-4)} }
+
+/* Values — number-and-caps treatment */
+.value-card{padding:36px 28px 34px}
+.value-number{
+  font-family:var(--font-head); font-weight:700; font-size:46px; line-height:1;
+  color:var(--blue-4); text-shadow:0 0 20px rgba(46,187,242,.35); margin-bottom:14px;
+}
+.value-card h3{margin-bottom:10px}
+.value-card p{font-size:16.5px; line-height:1.55}
+
+/* Services cards are display-only (Brad's ruling, 2026-10-18): they carry no
+   links, so they must not perform like links. No pointer, no hover lift, no
+   title flip, no press. The single door to /services/ sits below the grid. */
+#services .card{cursor:default}
+@media (hover:hover) and (min-width:761px){
+  #services .card{transition:none}
+  #services .card:hover{transform:none; border-color:var(--blue-4); box-shadow:var(--glow-rest), inset 0 1px 0 rgba(255,255,255,.06)}
+  #services .card:hover h3{color:var(--ink)}
+}
+#services .card:active{transform:none}
+
+/* ============ DEPARTMENTS SHOWCASE (2026-10-18) ============
+   The roster as the reveal: same glass plate system as the service cards,
+   left-set type (a roster reads like a document, not a menu), a lit top
+   rule on each card, and the tenth card closing the desktop grid wide. */
+.dept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.dept-grid>.dept-card:last-child{grid-column:1 / -1}
+.dept-card{
+  position:relative; overflow:hidden; text-align:left;
+  background:var(--glass); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
+  border:1px solid var(--blue-4); border-radius:var(--radius);
+  box-shadow:var(--glow-rest), inset 0 1px 0 rgba(255,255,255,.06);
+  padding:30px 28px 28px;
+}
+.dept-card::before{
+  content:""; position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(90deg, transparent, var(--glow-line-hi), transparent);
+}
+.dept-card h3{font-size:21px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;margin-bottom:6px}
+.dept-lead{
+  font-family:var(--font-head); font-size:16px; font-weight:500;
+  letter-spacing:1.6px; text-transform:uppercase; color:var(--blue-4); margin-bottom:12px;
+}
+.dept-line{font-size:16px; line-height:1.55}
+.dept-frame{
+  max-width:860px; margin:46px auto 0; text-align:center;
+  font-size:18px; line-height:1.6; color:var(--ink);
+}
+
+/* ---- Image band ---- */
+.image-band{position:relative; overflow:hidden}
+.image-band .img-rv{height:520px}
+.image-band img{width:100%;height:100%;object-fit:cover}
+.image-band-overlay{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:linear-gradient(180deg, rgba(7,11,26,.42), rgba(7,11,26,.62));padding:24px;
+}
+.image-band-line{
+  font-family:var(--font-head);font-weight:600;text-transform:uppercase;letter-spacing:2px;
+  font-size:40px;line-height:1.2;color:#fff;max-width:20em;
+  text-shadow:0 4px 30px rgba(0,0,0,.6);
+}
+
+/* ---- Split (About) ---- */
+.split{display:grid;grid-template-columns:1fr 1.1fr;gap:54px;align-items:center}
+.split-media{border-radius:var(--radius); overflow:hidden}
+.split-media img{border-radius:var(--radius);border:1px solid var(--glass-border);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+/* Featured card frame (Brad's term, 2026-11-20): the case-study card's
+   stroke, back-glow, and drop shadow as a standalone image's DEFAULT
+   frame - no number. Hover lifts the highlight. */
+.featured-frame{border:1px solid var(--blue-4); box-shadow:var(--glow-rest),0 24px 60px rgba(0,0,0,.4); transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease}
+.featured-frame img{border:0; box-shadow:none; border-radius:0; display:block; width:100%; height:100%; object-fit:cover}
+.featured-frame:hover{transform:translateY(-4px); border-color:var(--glow-line-hi); box-shadow:var(--glow-hover),0 24px 60px rgba(0,0,0,.4)}
+.split-copy .btn{margin-top:10px}
+
+/* ---- Work ---- */
+.work-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:26px;margin-top:52px}
+.work-card{
+  grid-column:span 2; background:var(--glass); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
+  border:1px solid var(--blue-4); border-radius:var(--radius); overflow:hidden;
+  box-shadow:var(--glow-rest), inset 0 1px 0 rgba(255,255,255,.06);
+  display:flex;flex-direction:column; position:relative;
+}
+.work-card:nth-child(1),.work-card:nth-child(2){grid-column:span 3}
+.work-card>img{width:100%;height:230px;object-fit:cover}
+.work-card .card-band{height:230px}
+.work-plate .plate-glyph{font-size:84px}
+.work-body{padding:26px 26px 30px}
+.work-card h3{font-size:20.5px;margin-bottom:8px}
+.work-card p{font-size:16px}
+a.work-card{text-decoration:none;color:inherit}
+/* Projects and Selected Works merged area (2026-11-20): the featured card
+   takes the full top row; below it the three cards share ONE row of equal
+   columns (span 2 each) under one band ratio (16/9), titles on one line.
+   Brad's rule (2026-11-20): no orphan tiles - a card joins an equal-size
+   row or stands full-width featured, never alone at partial width. */
+#work.projects-merged .work-card.work-featured{grid-column:1/-1}
+#work.projects-merged .work-card:nth-child(2),#work.projects-merged .work-card:nth-child(3),#work.projects-merged .work-card:nth-child(4){grid-column:span 2}
+#work.projects-merged .work-card .card-band{aspect-ratio:16/9;height:auto}
+@media (min-width:769px){
+  #work.projects-merged .work-card.work-featured{flex-direction:row}
+  #work.projects-merged .work-card.work-featured .card-band{flex:0 0 54%; height:300px; aspect-ratio:auto}
+  #work.projects-merged .work-card.work-featured .work-body{display:flex; flex-direction:column; justify-content:center}
+}
+.center-row{text-align:center;margin-top:44px}
+
+/* ---- Contact form (Vera: thumb-first, one column) ---- */
+.contact-form{
+  margin-top:46px; background:var(--glass); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
+  border:1px solid rgba(46,187,242,.28); border-radius:var(--radius);
+  padding:42px 40px; box-shadow:var(--glow-rest), inset 0 1px 0 rgba(255,255,255,.06);
+}
+.field{margin-bottom:20px}
+.field label{display:block;font-weight:600;color:var(--ink);font-size:16px;margin-bottom:8px}
+.field .req{color:var(--blue-4)}
+.field .opt{color:var(--muted);font-weight:400;font-size:16px}
+.field .field-help{color:var(--muted);font-size:16px;line-height:1.5;margin:8px 0 0;max-width:58ch;text-wrap:pretty}
+.field input,.field select,.field textarea{
+  width:100%; min-height:56px; padding:14px 16px; font-size:17px; font-family:var(--font-body);
+  color:var(--ink); background:rgba(7,11,26,.55); border:1px solid rgba(255,255,255,.18);
+  border-radius:12px; appearance:none; -webkit-appearance:none;
+}
+.field textarea{min-height:132px;resize:vertical}
+.field select{
+  background-image:linear-gradient(45deg, transparent 50%, var(--blue-4) 50%),linear-gradient(135deg, var(--blue-4) 50%, transparent 50%);
+  background-position:calc(100% - 22px) 55%, calc(100% - 16px) 55%; background-size:6px 6px; background-repeat:no-repeat;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--blue-3);outline-offset:1px;border-color:transparent}
+.field .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-error{
+  background:rgba(179,57,47,.16); border:1px solid rgba(232,138,138,.5); color:#f3c1c1;
+  border-radius:10px; padding:12px 16px; font-size:16px; margin-bottom:18px;
+}
+.form-success{
+  background:rgba(47,158,95,.16); border:1px solid rgba(87,211,138,.5); color:#cdeeda;
+  border-radius:10px; padding:14px 16px; font-size:16.5px; margin-bottom:18px; text-align:center;
+}
+.btn-submit{width:100%;min-height:58px;font-size:18px}
+.btn-submit[disabled]{opacity:.6;cursor:wait}
+
+/* ============ FOOTER ============ */
+.site-footer{background:var(--navy-3);color:#fff;margin-top:0}
+.footer-cta{
+  background:linear-gradient(120deg, rgba(7,109,242,.15), rgba(15,136,242,.15), rgba(19,157,242,.15), rgba(46,187,242,.15));
+  padding:56px 24px 40px;
+}
+.footer-cta-inner{
+  max-width:1240px; margin:0 auto; text-align:center;
+  background:rgba(255,255,255,.04); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
+  border:1px solid var(--glow-line); border-radius:20px; padding:52px 40px;
+  box-shadow:var(--glow-rest), inset 0 1px 0 rgba(255,255,255,.06);
+}
+.footer-cta-heading{color:#fff;font-size:34px;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin:0 0 22px}
+.footer-cta-btn{
+  display:inline-block; background:#fff; color:var(--blue-1);
+  font-family:var(--font-head); font-weight:600; letter-spacing:1.2px; padding:14px 36px; border-radius:999px; text-decoration:none;
+  transition:transform .2s ease;
+}
+@media (hover:hover) and (min-width:761px){
+  .footer-cta-btn:hover{transform:translateY(-2px)}
+}
+.footer-testimonials{max-width:860px;margin:0 auto;padding:44px 24px;text-align:center}
+.t-slide{display:none}
+.t-slide.is-active{display:block;animation:fs-fade .5s ease}
+@keyframes fs-fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.footer-testimonials blockquote{font-size:19px;line-height:1.6;color:#fff;margin:0 0 12px}
+.footer-testimonials cite{color:var(--blue-3);font-style:normal;font-weight:600}
+.t-dots{display:flex;gap:10px;justify-content:center;margin-top:22px}
+.t-dot{
+  width:11px;height:11px;border-radius:50%;cursor:pointer;padding:0;
+  background:transparent;border:1.5px solid rgba(46,187,242,.55);
+  transition:background .2s ease, transform .2s ease;
+}
+.t-dot.is-active{background:var(--blue-4)}
+@media (hover:hover) and (min-width:761px){ .t-dot:hover{transform:scale(1.25)} }
+.footer-cols{
+  display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:40px;
+  max-width:1240px; margin:0 auto; padding:40px 24px;
+}
+.fbrand-logo{max-width:180px;height:auto;margin-bottom:16px}
+.fsocial{display:flex;gap:12px;margin-top:8px}
+.fsocial a{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:40px; height:40px; border-radius:50%;
+  background:rgba(255,255,255,.08); transition:background .2s ease, transform .2s ease;
+}
+.fsocial svg{width:18px;height:18px;fill:#fff}
+@media (hover:hover) and (min-width:761px){
+  .fsocial a:hover{background:var(--blue-2);transform:translateY(-2px)}
+}
+.fcol-title{color:#fff;font-size:16px;font-weight:600;font-family:var(--font-head);text-transform:uppercase;letter-spacing:1.5px;margin:0 0 16px}
+.flinks{list-style:none;margin:0;padding:0}
+.flinks li{margin-bottom:10px}
+.flinks a{color:rgba(255,255,255,.75);text-decoration:none;transition:color .2s ease}
+.flinks a:hover{color:var(--blue-4)}
+.fsoon{color:rgba(255,255,255,.5);font-style:italic}
+.footer-wordmark{ /* Card 9: the big wordmark moment (vector logo is on the punch list) */
+  font-family:var(--font-head); font-weight:700; text-transform:uppercase;
+  font-size:clamp(40px, 8.6vw, 110px); letter-spacing:5px; line-height:1.05;
+  text-align:center; padding:6px 24px 26px;
+  color:rgba(46,187,242,.10); -webkit-text-stroke:1.5px rgba(46,187,242,.38);
+}
+.footer-bottom{background:var(--navy-2);padding:20px 24px;text-align:center}
+.footer-bottom p{color:rgba(255,255,255,.6);font-size:16px}
+.footer-bottom a{color:rgba(255,255,255,.6)}
+
+/* ---- Back to top (Card 10) ---- */
+.to-top{
+  position:fixed; right:22px; bottom:22px; z-index:90;
+  width:48px; height:48px; border-radius:50%; border:1px solid rgba(46,187,242,.5);
+  background:var(--blue-1); color:#fff; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:var(--glow-cta);
+  opacity:0; transform:translateY(10px); pointer-events:none;
+  transition:opacity .3s ease, transform .3s ease;
+}
+.to-top svg{width:20px;height:20px}
+.to-top.show{opacity:1; transform:none; pointer-events:auto}
+
+/* ---- Social rail (2026-10-21, Brad-approved: dark glass capsule, blue glyphs,
+   Juno's order FB / IG / TikTok / X. Desktop >=1280: full rail, vertically
+   centered, quiet at rest, name chip on hover. Below 1280: pocket mini-rail
+   docked right under the header, covers no text or CTAs.
+   RIGHT SIDE since 2026-10-21 late (Brad's order — right-hand psychology:
+   most people mouse/point with their right hand, so action furniture lives
+   right; reading starts left). Chips open inward, to the left.) ---- */
+.social-rail{
+  position:fixed; right:14px; top:50%; transform:translateY(-50%); z-index:95;
+  display:flex; flex-direction:column; align-items:center; gap:10px;
+  width:56px; padding:19px 0; border-radius:999px;
+  background:rgba(10,18,30,.72); border:1px solid rgba(140,200,245,.35);
+  -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+  box-shadow:0 0 22px rgba(63,193,247,.22), inset 0 0 12px rgba(63,193,247,.06);
+  opacity:.92; transition:opacity .28s ease, transform .28s ease;
+}
+.social-rail:hover,.social-rail:focus-within{opacity:1}
+.social-rail a{
+  position:relative; width:40px; height:40px; border-radius:50%; flex:none;
+  display:flex; align-items:center; justify-content:center;
+  background:rgba(16,28,44,.85); border:1px solid rgba(150,205,248,.4);
+  color:#96CDF8; transition:background .2s ease, transform .2s ease, border-color .2s ease, box-shadow .2s ease, color .2s ease;
+}
+.social-rail a:hover,.social-rail a:focus-visible,.social-rail a:active{background:rgba(16,28,44,.92); transform:translateY(-1px) scale(1.06); color:#fff; border-color:var(--blue-4); box-shadow:var(--glow-hover),0 0 18px rgba(46,187,242,.55)}
+/* Homepage circle variant (the ::before disc): same treatment on
+   hover/focus/tap, Brad's refinement 2026-11-20 - the disc stays DARK;
+   the glyph, the ring, and the halo around it glow. */
+body .social-rail a:hover::before,body .social-rail a:focus-visible::before,body .social-rail a:active::before{background:rgba(16,28,44,.92); border-color:var(--blue-4); box-shadow:var(--glow-hover),0 0 18px rgba(46,187,242,.55)}
+.social-rail svg{width:20px; height:20px; fill:currentColor; transition:filter .2s ease; filter:drop-shadow(0 0 3px rgba(63,193,247,.35))}
+.social-rail a:hover svg,.social-rail a:focus-visible svg,.social-rail a:active svg{filter:drop-shadow(0 0 7px rgba(160,225,255,.95))}
+.rail-chip{
+  position:absolute; right:calc(100% + 14px); top:50%;
+  transform:translateY(-50%) translateX(4px);
+  background:rgba(10,18,30,.94); border:1px solid rgba(140,200,245,.35); color:#fff;
+  font-size:16px; font-weight:600; line-height:1; padding:7px 12px; border-radius:999px;
+  white-space:nowrap; opacity:0; pointer-events:none;
+  transition:opacity .2s ease, transform .2s ease;
+}
+.social-rail a:hover .rail-chip,.social-rail a:focus-visible .rail-chip{
+  opacity:1; transform:translateY(-50%) translateX(0);
+}
+/* Scroll-aware (2026-10-21 late, Brad's order — same instinct as the header's
+   hide-on-scroll, Card 11): while the page is actively scrolling, script.js
+   parks the rail (.rail-away) — faded and slid toward the right edge; ~400ms
+   after the scroll stops it pops back. The :not() pair is the CSS half of
+   the guard (script.js holds the other half): a visitor hovering the rail
+   or tabbing inside it never loses it. Transition timing matches the
+   header's .28s so chrome and rail move in one design language. */
+.social-rail.rail-away:not(:hover):not(:focus-within){
+  opacity:0; transform:translateY(-50%) translateX(16px); pointer-events:none;
+}
+@media (max-width:1279.98px){
+  .social-rail{
+    right:8px; top:calc(var(--header-h) + 12px); transform:none;
+    width:46px; padding:9px 0; gap:8px; opacity:.92;
+    transition:opacity .28s ease, transform .28s ease;
+  }
+  .social-rail a{width:30px; height:30px}
+  .social-rail svg{width:15px; height:15px}
+  .rail-chip{display:none}
+  /* Brad's ruling, 2026-11-20: below 1280px the rail is simply PRESENT
+     from load - no waiting off-stage, no pop-in once scrolling starts.
+     The rail-wait/rail-show classes script.js toggles are inert here. */
+  .social-rail.rail-wait{opacity:.92; pointer-events:auto; transform:none}
+  /* Scroll-aware, mobile: RETIRED by Brad's ruling, 2026-11-20 - the
+     rail no longer hides while scrolling or pops back after; it stays
+     put at every width below 1280px. */
+  .social-rail.rail-away:not(:hover):not(:focus-within){
+    opacity:.92; pointer-events:auto; transform:none;
+  }
+}
+
+/* ============ RESPONSIVE ============ */
+/* Footer — tablet & landscape (Brad, 2026-10-12): brand takes its own row;
+   Studio + Featured Services align as a pair beneath it (shared top edge,
+   Studio's left edge = the brand block's), Newsletter tucked under Studio
+   while Featured Services runs long beside them. Desktop keeps 4-across. */
+@media (max-width:1180px){
+  .footer-cols{grid-template-columns:1fr 1fr}
+  .footer-cols .brand-col{grid-column:1 / -1}
+  .fcol-studio{grid-column:1;grid-row:2}
+  .fcol-services{grid-column:2;grid-row:2 / span 2}
+  .fcol-news{grid-column:1;grid-row:3}
+}
+@media (max-width:1080px){
+  .main-nav{display:none}
+  .main-nav.open{
+    display:flex; flex-direction:column; gap:0;
+    position:absolute; top:var(--header-h); left:0; right:0;
+    background:rgba(7,11,26,.97); border-bottom:1px solid rgba(255,255,255,.1); padding:10px 24px 18px;
+  }
+  .main-nav.open a{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:17px}
+  .main-nav.open a::after{display:none}
+  .nav-toggle{display:block}
+  .header-phone{display:none}
+}
+@media (max-width:980px){
+  .hero{padding-top:calc(var(--header-h) + 40px)}
+  .card-grid{grid-template-columns:1fr 1fr}
+  /* Odd-count card grids (9 services, 3 values, 3 articles): the last card
+     takes the full row — no stranded half-width orphan in the tablet band */
+  .card-grid>.card:last-child:nth-child(odd){grid-column:1 / -1}
+  /* Departments: ten cards sit even in two columns, no wide closer here */
+  .dept-grid{grid-template-columns:1fr 1fr}
+  .dept-grid>.dept-card:last-child{grid-column:auto}
+  .split{grid-template-columns:1fr;gap:34px}
+  .image-band .img-rv{height:420px}
+  .image-band-line{font-size:31px}
+}
+@media (max-width:768px){
+  .section{padding:64px 0}
+  .section-title{font-size:2em}
+  .work-grid{grid-template-columns:1fr}
+  .work-card,.work-card:nth-child(1),.work-card:nth-child(2){grid-column:span 1}
+  .contact-form{padding:32px 22px}
+  .hero{min-height:92vh}
+}
+/* Footer — portrait phones: same aligned geometry as tablet (Brad's spec),
+   type tightened so the pair breathes at 390px instead of stacking */
+@media (max-width:700px){
+  .footer-cols{gap:28px 20px;padding:36px 20px}
+  .footer-cols .fcol-title{font-size:16px;letter-spacing:1.1px;margin-bottom:12px}
+  .footer-cols .flinks li{margin-bottom:8px}
+  .footer-cols .flinks a{font-size:16px}
+  .fbrand-logo{max-width:150px}
+}
+@media (max-width:560px){
+  .card-grid,.card-grid.three{grid-template-columns:1fr}
+  .dept-grid{grid-template-columns:1fr}
+  .dept-frame{font-size:16.5px}
+  /* Hero seat (Brad, 2026-10-13): lede lines tightened, a touch more air
+     under the headline, CTA block pulled up and the hero given extra melt
+     room at the bottom so the primary button lays ON the poster's gray
+     desk band instead of floating below it. Values are tuned as a set —
+     changing one shifts the button off the band. Large phones carry one
+     more value — see the refinement block after this one. */
+  .hero{padding-bottom:114px}
+  .hero h1{margin-bottom:26px}
+  .hero-lead{font-size:19px;line-height:1.42;text-wrap:balance}
+  .hero-ctas{margin-top:12px}
+  .hero-ctas .btn{flex:1 1 100%;text-align:center}
+  .brand-logo{width:118px}
+  .header-actions .btn{display:none}
+  .footer-cta{padding:40px 20px}
+  .footer-cta-inner{padding:36px 24px;border-radius:16px}
+  .footer-cta-heading{font-size:26px}
+  .footer-testimonials{padding:40px 20px}
+  .image-band .img-rv{height:360px}
+  .image-band-line{font-size:25px}
+  .ticker-group{font-size:16px}
+  .plate-glyph{font-size:88px}
+}
+
+/* Hero seat — large-phone refinement (Brad's Pixel verdict, 2026-10-13 12:43
+   PDT): at 421–452px wide (Pixel 10 Pro XL class — Brad's phone renders
+   443 CSS px) the hero stack runs one wrapped line shorter, so the poster's
+   desk band rides ~13px higher against the button and the button read LOW
+   in the band on his device (measured Δ +12.3px @443 vs −4.4 @412, +3.3
+   @390 — the ≤560 seat above was already centred at standard widths).
+   Extra melt room in this band only drops the band back onto the button:
+   padding-bottom 114 → 135 centres the two (Δ +0.3px @443, −1.5 @430).
+   Above 452px the headline reflows to one line and the base seat centres
+   unaided (Δ ≈ −3.5 @454–460), so the band stops there. */
+@media (min-width:421px) and (max-width:452px){
+  .hero{padding-bottom:135px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .t-slide.is-active{animation:none}
+  .ticker-track{animation:none}
+  html.js .rv,html.js .img-rv,html.js .rv-hero{opacity:1 !important; transform:none !important}
+  html.js .img-rv img{transform:none !important}
+  .hero-video{display:none}
+  *{transition:none !important}
+}
+
+/* Mobile type flow (Kristen sweep, 2026-10-13): Brad's Pixel catch — body
+   copy was stranding single words on the last line ("...overlook." / "it.")
+   and headings broke wherever the line happened to end. Wrap tuning only,
+   scoped to phones: paragraphs break pretty (no orphaned last line),
+   headings and short standfirst/card copy balance. Verified at 390px and
+   at Brad's 443px Pixel width. Desktop untouched — nothing outside this
+   media query changes. */
+@media (max-width:768px){
+  p, li, blockquote, figcaption{ text-wrap: pretty; }
+  h1, h2, h3, h4{ text-wrap: balance; }
+  .card-desc, .hero-manifesto, .image-band-line, .stat-label{ text-wrap: balance; }
+}
+
+/* JUNIPERO HIGHLIGHT band (Design, 2026-10-26 — Brad's 2026-10-25 spec:
+   full-row graphic above the Work section; DEMO badge rule mirrors
+   subpages.css so the band never reads as client work standing alone.) */
+.junipero-highlight{padding-top:0}
+.junipero-highlight .img-rv{position:relative}
+.junipero-highlight .demo-badge{
+  position:absolute; top:12px; left:12px; z-index:2;
+  font-family:var(--font-head); font-weight:700; font-size:16px;
+  letter-spacing:2px; text-transform:uppercase;
+  color:var(--navy); background:var(--blue-4);
+  border-radius:999px; padding:5px 14px; box-shadow:0 2px 10px rgba(0,0,0,.4);
+}
+
+/* INSTALLED CONSCIENCE feature strip (Dex, 2026-10-28 — Brad's launch-day
+   composition: article name LEFT of the art, the verdict line RIGHT,
+   front-message paragraphs underneath, whole strip is the link.
+   Deliberately NO reveal class: this band is always visible.) */
+.ic-strip-section{padding-top:0}
+.ic-strip{display:block;text-decoration:none;color:inherit;
+  border:1px solid var(--glass-border);background:var(--glass);
+  border-radius:var(--radius);padding:40px 36px 36px;
+  transition:border-color .3s var(--ease-out),box-shadow .3s var(--ease-out)}
+.ic-strip:hover{border-color:var(--glow-line);box-shadow:var(--glow-hover)}
+.ic-strip-row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:32px}
+.ic-strip-name{font-family:var(--font-head);font-weight:600;font-size:38px;
+  line-height:1.15;color:var(--ink);text-align:right}
+.ic-strip-art img{display:block;height:380px;width:auto;max-width:100%;border-radius:12px}
+.ic-strip-verdict{font-family:var(--font-head);font-weight:600;font-size:38px;
+  line-height:1.15;color:var(--blue-4);text-align:left}
+.ic-strip-body{max-width:820px;margin:30px auto 0;text-align:center}
+.ic-strip-body p{font-size:18.5px;line-height:1.65;color:var(--body)}
+.ic-strip-body p + p{margin-top:12px}
+.ic-strip-body .ic-strip-read{margin-top:18px;font-size:17px;font-weight:600;color:var(--blue-4)}
+@media (max-width:1100px){
+  .ic-strip-art img{height:320px}
+}
+@media (max-width:860px){
+  .ic-strip{padding:28px 20px 26px}
+  .ic-strip-row{grid-template-columns:1fr;gap:18px;justify-items:center}
+  .ic-strip-name{text-align:center;font-size:30px}
+  .ic-strip-art img{height:auto;width:100%;max-width:340px}
+  .ic-strip-verdict{text-align:center;font-size:30px}
+  .ic-strip-body{margin-top:24px}
+  .ic-strip-body p{font-size:18px}
+}
+
+/* ARTICLES SHELF (Dex, 2026-10-28 — Brad's build: the Articles-index card
+   pattern in the homepage dialect — house .card + .plate band, glyph,
+   eyebrow, title, dek, read line. No reveal class: visible by default.
+   Order is set by the views sort in index.html; static order = recency.) */
+.shelf-section{padding-top:0}
+.shelf-title{text-align:center}
+.shelf-intro{text-align:center;margin-left:auto;margin-right:auto}
+.shelf-grid{margin-top:44px}
+.shelf-card{text-decoration:none;color:inherit}
+.shelf-card .card-band{height:132px}
+.shelf-card .plate-glyph{font-size:58px}
+.shelf-eyebrow{font-family:var(--font-head);font-weight:500;font-size:16px;
+  letter-spacing:1.6px;text-transform:uppercase;color:var(--blue-4);margin-bottom:10px}
+.shelf-card .card-desc{-webkit-line-clamp:unset}
+.shelf-read{margin-top:auto;padding-top:20px;font-size:16px;font-weight:600;color:var(--blue-4)}
+.shelf-all{text-align:center;margin-top:36px}
+.shelf-all a{color:var(--blue-4);font-weight:600;font-size:17px;text-decoration:none}
+.shelf-all a:hover{text-decoration:underline}
+
+/* ARTICLES SHELF v2 — ONE PANEL (Design composition, Oct 28: the feature
+   strip's panel extends to hold the shelf — strip, hair rule, MOST READ
+   head, cards — one object on the page. Cards take the Articles-index
+   anatomy on this surface: 188px plate band, sentence-case 22px titles,
+   left-aligned body, rank numerals (.card-number device), date · reads
+   meta at the foot, NEW chip for pieces <=72h old. Phone: the shelf is a
+   snap-scroll track ending in an All Articles tile; the track scrolls
+   internally only.) */
+.ic-panel{border:1px solid var(--glass-border);background:var(--glass);
+  border-radius:var(--radius);padding:40px 36px 36px;
+  transition:border-color .3s var(--ease-out),box-shadow .3s var(--ease-out)}
+.ic-panel:hover{border-color:var(--glow-line);box-shadow:var(--glow-hover)}
+.ic-strip{border:none;background:none;box-shadow:none;border-radius:0;padding:0}
+.ic-strip:hover{border-color:transparent;box-shadow:none}
+.ic-rule{height:1px;background:var(--glow-line);opacity:.45;margin:38px 0 32px}
+.shelf-title{font-size:44px}
+.ic-shelf .shelf-grid{margin-top:38px}
+.shelf-card{text-align:left}
+.shelf-card .card-body{text-align:left}
+.shelf-card .card-band{height:188px}
+.shelf-card .plate-glyph{font-size:84px}
+.shelf-card .plate-glyph.g5{font-size:64px}
+.shelf-card .plate-glyph.g6{font-size:56px}
+.shelf-card h3{text-transform:none;letter-spacing:.2px;font-size:22px;line-height:1.3}
+.shelf-foot{margin-top:auto;padding-top:20px}
+.shelf-card .shelf-read{margin:0;padding:0}
+.shelf-meta{margin-top:8px;font-size:16px;color:var(--muted)}
+.shelf-new{position:absolute;top:12px;left:12px;z-index:3;
+  font-family:var(--font-head);font-weight:700;font-size:16px;
+  letter-spacing:2px;text-transform:uppercase;
+  color:var(--navy);background:var(--blue-4);
+  border-radius:999px;padding:5px 14px;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+.shelf-all-tile{display:none}
+@media (max-width:860px){
+  .ic-panel{padding:28px 20px 26px}
+  .ic-rule{margin:30px 0 26px}
+  .ic-shelf .shelf-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
+    gap:18px;margin-left:-20px;margin-right:-20px;padding:8px 20px 16px;
+    scrollbar-width:none}
+  .ic-shelf .shelf-grid::-webkit-scrollbar{display:none}
+  .ic-shelf .shelf-card{flex:0 0 80%;scroll-snap-align:center}
+  .shelf-all-tile{display:flex;flex:0 0 62%;scroll-snap-align:center;
+    align-items:center;justify-content:center;text-align:center;
+    border:1px dashed var(--glow-line);border-radius:var(--radius);
+    color:var(--blue-4);font-family:var(--font-head);font-weight:600;
+    font-size:22px;letter-spacing:1px;text-transform:uppercase;text-decoration:none}
+  .ic-shelf .shelf-all{display:none}
+}
+
+/* ARTICLES SHELF v3 — MOBILE TILES (Brad's ruling via main, Oct 28 9:00 AM;
+   shaped with Design): on the phone the shelf is graphic tiles, two across —
+   the glyph band IS the tile, the article title alone beneath it as the tap
+   label, the whole tile tappable. Eyebrow, dek, read line, date, numeral,
+   and chip all come off the mobile card. Desktop composition untouched. */
+@media (max-width:860px){
+  .ic-shelf .shelf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;
+    overflow:visible;scroll-snap-type:none;margin:38px 0 0;padding:0}
+  .ic-shelf .shelf-card{flex:none;scroll-snap-align:none}
+  .shelf-card .card-band{height:auto;aspect-ratio:4/3}
+  .shelf-card .plate-glyph{font-size:40px;letter-spacing:1px}
+  .shelf-card .plate-glyph.g5{font-size:30px}
+  .shelf-card .plate-glyph.g6{font-size:30px}
+  .shelf-card .card-body{padding:14px 12px 16px;text-align:center}
+  .shelf-card h3{font-size:18px;line-height:1.3}
+  .shelf-card .shelf-eyebrow,.shelf-card .card-desc,.shelf-card .shelf-foot,
+  .shelf-card .card-number,.shelf-card .shelf-new{display:none}
+  .shelf-all-tile{display:flex;flex:none;min-height:120px;font-size:19px}
+}
+
+/* ARTICLES SHELF v4 — MOBILE SWIPE CAROUSEL (Brad's tap via main, Oct 28
+   9:03 AM: the snap track returns on phone — one full card at ~80% width,
+   the next peeking, ALL ARTICLES tile at the end of the track. The v3
+   tile rules above are superseded inside this band; the one-panel
+   composition, head, date-only metas, and desktop stand as signed.) */
+@media (max-width:860px){
+  .ic-shelf .shelf-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
+    gap:18px;margin:38px -20px 0;padding:8px 20px 16px;scrollbar-width:none}
+  .ic-shelf .shelf-grid::-webkit-scrollbar{display:none}
+  .ic-shelf .shelf-card{flex:0 0 80%;scroll-snap-align:center}
+  .shelf-card .card-band{height:188px;aspect-ratio:auto}
+  .shelf-card .plate-glyph{font-size:84px;letter-spacing:2px}
+  .shelf-card .plate-glyph.g5{font-size:64px}
+  .shelf-card .plate-glyph.g6{font-size:56px}
+  .shelf-card .card-body{padding:26px 26px 30px;text-align:left}
+  .shelf-card h3{font-size:22px;line-height:1.3}
+  .shelf-card .shelf-eyebrow{display:block}
+  .shelf-card .card-desc{display:-webkit-box}
+  .shelf-card .shelf-foot{display:block}
+  .shelf-card .card-number{display:block}
+  .shelf-card .shelf-new:not([hidden]){display:block}
+  .shelf-all-tile{display:flex;flex:0 0 62%;min-height:0;scroll-snap-align:center}
+}
+
+/* ARTICLES SHELF v5 — COVER FLOW CARD (Brad's direction via main, Oct 28
+   9:10 AM; treatment shaped by Design, spec:
+   design-concepts/cover-flow-card-treatment-2026-10-28.md). Phone band
+   only; the desktop grid stands as signed. The carousel card IS its art:
+   full-bleed 3:2 frame, the title ON the art at bottom-left over a
+   midnight scrim, everything else off the card, NO reflection. Interim
+   faces: the glyph band is the art (glyph upper-center, title zone on the
+   scrim below); a story's real card art drops into the identical frame
+   (band img.card-art, object-fit cover, per-piece object-position) as it
+   is made. Track mechanics from v4 stand; the ALL ARTICLES tile keeps
+   its own door treatment — it is not a card. */
+@media (max-width:860px){
+  .ic-shelf .shelf-card{position:relative;aspect-ratio:3/2;overflow:hidden}
+  .shelf-card .card-band{position:absolute;inset:0;height:100%;aspect-ratio:auto;
+    align-items:flex-start;justify-content:center;padding-top:7%}
+  .shelf-card .plate-glyph{font-size:40px;letter-spacing:2px}
+  .shelf-card .plate-glyph.g5{font-size:32px}
+  .shelf-card .plate-glyph.g6{font-size:30px}
+  .shelf-card .card-band img.card-art{position:absolute;inset:0;width:100%;
+    height:100%;object-fit:contain}
+  .ic-shelf .shelf-card::after{content:"";position:absolute;left:0;right:0;bottom:0;
+    height:52%;background:linear-gradient(to bottom,rgba(7,11,26,0),rgba(7,11,26,.9));
+    pointer-events:none;z-index:2}
+  .shelf-card .card-body{position:absolute;left:0;right:0;bottom:0;z-index:3;
+    padding:0 16px 14px;background:none;text-align:left}
+  .shelf-card h3{font-size:19px;line-height:1.25;font-weight:600;color:#fff;margin:0}
+  .shelf-card .shelf-eyebrow,.shelf-card .card-desc,.shelf-card .shelf-foot,
+  .shelf-card .card-number,.shelf-card .shelf-new{display:none}
+}
+
+/* ARTICLES SHELF v6 — CAROUSEL UX REFINEMENT (Brad via main, Oct 28 9:16 AM):
+   on phone the card goes FULL-FRAME PORTRAIT — one card filling the panel,
+   art full-bleed, no peek; navigation by on-card ARROWS plus a one-time
+   swipe hint (JS-driven, shows once per visitor). Desktop/web stands as
+   built. The v5 cover-flow anatomy (scrim, on-card title, interim glyphs)
+   carries up into the taller frame. */
+.shelf-arrow,.shelf-hint{display:none}
+@media (max-width:860px){
+  .ic-shelf{position:relative}
+  .ic-shelf .shelf-grid{padding:8px 0 16px;gap:14px}
+  .ic-shelf .shelf-card{flex:0 0 100%;aspect-ratio:3/4;scroll-snap-align:center}
+  .shelf-all-tile{flex:0 0 100%;aspect-ratio:3/4;min-height:0}
+  .shelf-card .card-band{padding-top:14%}
+  .shelf-card .plate-glyph{font-size:84px;letter-spacing:2px}
+  .shelf-card .plate-glyph.g5{font-size:64px}
+  .shelf-card .plate-glyph.g6{font-size:56px}
+  .shelf-arrow{display:flex;align-items:center;justify-content:center;
+    position:absolute;top:64%;transform:translateY(-50%);z-index:5;
+    width:48px;height:48px;border-radius:50%;cursor:pointer;
+    border:1px solid rgba(255,255,255,.22);background:rgba(7,11,26,.55);
+    color:#fff;font-size:32px;line-height:1;padding:0 0 4px;
+    backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+  .shelf-arrow.prev{left:4px}
+  .shelf-arrow.next{right:4px}
+  .shelf-hint{display:block;text-align:center;margin:16px auto 2px;
+    font-size:16px;color:rgba(255,255,255,.75);transition:opacity .4s}
+  .shelf-hint[hidden]{display:none}
+  .shelf-hint.gone{opacity:0}
+}
+
+/* ARTICLES SHELF v7 — FIRST BAKED FACE (masthead doctrine; Conscience face
+   approved by Brad via main, Oct 28 9:19 AM). A card with .has-face carries
+   its lettering inside the artwork: the face image fills the band (21
+   master on band surfaces, portrait master in the phone frame via the
+   picture source), and in the phone band the card is placement only —
+   no scrim, no HTML title. Other cards keep the v5/v6 treatment until
+   their own faces land, one by one, the same way. */
+.shelf-card .card-band{position:relative}
+.shelf-card .card-band picture.card-art{position:absolute;inset:0;display:block;z-index:1}
+.shelf-card .card-band picture.card-art img{width:100%;height:100%;object-fit:contain;display:block}
+.article-card.has-face .card-band{position:relative}
+.article-card .card-band img.card-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;z-index:1}
+@media (max-width:860px){
+  .ic-shelf .shelf-card.has-face::after{display:none}
+  .shelf-card.has-face .card-body{display:none}
+  .ic-shelf .shelf-card .shelf-new:not([hidden]){display:none}
+}
+
+/* ── Shelf v8 (Oct 28, Brad's settled mobile spec, 9:29 AM): the phone card is
+   the WIDE composition — the horizontal face (2:1) as the picture, the card
+   inset in the panel with neighbors peeking, title and text UNDERNEATH the
+   picture on the card. Supersedes the v5 overlay treatment and the v6 portrait
+   stage in this band; the portrait build stands in backup. Desktop untouched. */
+@media (max-width: 860px){
+  .shelf-grid{padding:8px 20px 16px; gap:18px;}
+  .ic-shelf .shelf-card{flex:0 0 80%; aspect-ratio:auto; overflow:visible; position:relative;}
+  .ic-shelf .shelf-all-tile{flex:0 0 62%; aspect-ratio:auto; min-height:0;}
+  .shelf-card .card-band{height:auto; aspect-ratio:2/1; align-items:center; padding-top:0;}
+  .shelf-card .card-band .glyph{font-size:84px; line-height:1;}
+  .shelf-card .card-band .glyph.g5{font-size:64px;}
+  .shelf-card .card-band .glyph.g6{font-size:56px;}
+  .shelf-card::after{display:none;}
+  .shelf-card .card-body{position:static; inset:auto; z-index:auto; padding:26px 26px 30px; text-align:left;}
+  .shelf-card .shelf-eyebrow{display:block;}
+  .shelf-card h3{font-size:22px; line-height:1.3;}
+  .shelf-card .card-desc{display:-webkit-box;}
+  .shelf-card .shelf-foot{display:block;}
+  .shelf-card .card-number{display:block;}
+  .ic-shelf .shelf-card .shelf-new:not([hidden]){display:block;}
+  .shelf-card .card-art{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block;}
+  .shelf-card.has-face .card-body{display:block;}
+}
+
+/* ── Shelf v9 (Oct 28, Brad's final deltas via main, 9:30–9:31 AM): carousel
+   arrows become GLOWING BLUE — studio blue with a halo, unmissable against
+   any face art, still glass-elegant; and the NEW chip moves off the art on
+   phone: it lives in the card's text zone beneath the picture (flex order),
+   while desktop keeps it on the card as signed. Phone band only. */
+@media (max-width: 860px){
+  .shelf-arrow{background:linear-gradient(160deg, var(--blue-3) 0%, var(--blue-1) 100%); border:1px solid rgba(46,187,242,.9); color:#fff;
+    box-shadow:0 0 0 1px rgba(46,187,242,.35), 0 0 16px 3px rgba(15,136,242,.55), 0 8px 20px rgba(0,0,0,.45);}
+  .shelf-arrow:active{box-shadow:0 0 0 1px rgba(46,187,242,.5), 0 0 22px 6px rgba(15,136,242,.75), 0 8px 20px rgba(0,0,0,.45);}
+  .shelf-card .card-band{order:1;}
+  .shelf-card .card-body{order:3;}
+  .ic-shelf .shelf-card .shelf-new:not([hidden]){position:relative; order:2; align-self:flex-start; top:auto; left:auto; margin:16px 0 -12px 26px;}
+}
+
+/* ── Shelf v10 (Oct 28): quiet position dots under the phone track — one per
+   story, the current story lit in studio blue. Indicators only (aria-hidden);
+   navigation stays swipe + arrows. Desktop grid shows none. */
+.shelf-dots{display:none;}
+@media (max-width: 860px){
+  .shelf-dots{display:flex; justify-content:center; align-items:center; gap:7px; margin-top:2px;}
+  .shelf-dots span{width:6px; height:6px; border-radius:50%; background:rgba(139,216,255,.28); transition:background .25s ease, transform .25s ease, box-shadow .25s ease;}
+  .shelf-dots span.on{background:var(--blue-3); box-shadow:0 0 8px rgba(19,157,242,.8); transform:scale(1.3);}
+}
+
+/* ── Face rule for the Articles-index FEATURED card (Oct 28): same treatment
+   as the grid bands — the baked face fills the featured band. */
+.article-featured .card-band{position:relative;}
+.article-featured .card-band img.card-art{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block;}
+.articles-wrap .article-featured.has-face .card-band{height:auto; aspect-ratio:2/1;}
+.article-card.has-face .card-band{height:auto; aspect-ratio:2/1;}
+.shelf-card.has-face .card-band{height:auto; aspect-ratio:2/1;}
+
+/* ---- Starfield backdrop (Brad, 2026-10-30): the brand starfield runs
+   behind every page, full height, with scroll parallax. The layer is
+   fixed and oversized (135% of the viewport); script.js feeds the
+   --sf-y travel variable from scroll progress, so the field drifts
+   slower than the content on every browser, phone included. A navy
+   scrim rides above it (body::after) to keep copy readable over the
+   bright ribbons. ---- */
+html{background:var(--navy)}
+body{background:transparent}
+body::before{
+  content:""; position:fixed; top:-80%; left:0; width:100%; height:260%;
+  background:url("/assets/starfield-bg.jpg") center top/cover no-repeat;
+  z-index:-2; pointer-events:none;
+  transform:translate3d(0,var(--sf-y,0px),0); will-change:transform;
+}
+body::after{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:linear-gradient(180deg, rgba(7,11,26,.34), rgba(7,11,26,.52));
+}
+.site-footer{background:rgba(11,12,24,.78)}
+.footer-bottom{background:rgba(7,11,26,.82)}
+@media (prefers-reduced-motion: reduce){
+  body::before{transform:none}
+}
+
+/* Corner consistency (Brad, 2026-10-31) — permanent, mirrored from live so teardown keeps it. */
+a.image-band{border-radius:18px}
+
+
+/* ---- Cookie notice bar (2026-11-18) ---- */
+.cookie-bar{position:fixed; left:16px; right:16px; bottom:16px; z-index:400; display:flex; align-items:center; gap:18px; flex-wrap:wrap; background:var(--navy-3); border:1px solid var(--glow-line-hi); border-radius:var(--radius); box-shadow:var(--glow-hover); padding:16px 20px; max-width:880px; margin-left:auto; margin-right:auto}
+.cookie-bar-text{margin:0; font-size:15px; line-height:1.55; color:var(--body); flex:1 1 320px}
+.cookie-bar-text a{color:var(--blue-4); white-space:nowrap}
+.cookie-bar-btn{font-family:var(--font-head); letter-spacing:.04em; text-transform:uppercase; background:linear-gradient(135deg,var(--blue-1),var(--blue-3)); color:#fff; border:0; border-radius:999px; padding:12px 26px; font-size:15px; cursor:pointer; box-shadow:var(--glow-cta)}
+.cookie-bar-btn:hover{filter:brightness(1.1)}
+.cookie-bar-hide{opacity:0; transform:translateY(8px); transition:opacity .3s ease, transform .3s ease}
+@media (max-width:640px){.cookie-bar{left:10px; right:10px; bottom:10px; padding:14px 16px}.cookie-bar-btn{width:100%}}
+
+/* Phone widths only: tap-to-call icon in the header (Brad, 2026-11-19) */
+@media (max-width:768px){
+  .header-call-icon{display:inline-flex}
+}
+
+/* =====================================================================
+   STAGED PREVIEW — homepage iteration (built 2026-11-20, NOT LIVE)
+   Stripes for the two oversized blocks, desktop breathing room,
+   heading pop, mobile scroller + tap-to-open sample. Brad's eye gate
+   governs: none of this is on the live homepage.
+   ===================================================================== */
+
+/* ---- Stripe: Email Marketing (out of the services grid) ---- */
+.stripe-card{
+  position:relative; display:flex; align-items:center; gap:24px;
+  margin-top:26px; padding:20px 28px;
+  background:var(--glass); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);
+  border:1px solid var(--blue-4); border-radius:var(--radius);
+  box-shadow:var(--glow-rest); overflow:hidden;
+}
+/* Pooled-glow top line (Brad's standard, set 2026-11-19 on the M.I.R.i. OS test):
+   light pooled at the center of the top edge, feathering out both ways. */
+.stripe-card::before{
+  content:""; position:absolute; top:0; left:50%; transform:translateX(-50%);
+  width:64%; height:2px; pointer-events:none;
+  background:radial-gradient(ellipse at center, rgba(255,255,255,.95), var(--glow-line-hi) 45%, transparent 75%);
+  box-shadow:0 0 12px rgba(46,187,242,.55);
+}
+.stripe-num{
+  position:absolute; top:10px; right:20px;
+  font-family:var(--font-head); font-size:14px; letter-spacing:1px; color:var(--muted);
+}
+.stripe-plate{
+  flex:0 0 auto; width:66px; height:66px;
+  display:flex; align-items:center; justify-content:center;
+  border:1px solid var(--glow-line); border-radius:14px; background:rgba(46,187,242,.07);
+}
+.stripe-plate .plate-glyph{font-size:34px; text-shadow:0 0 18px rgba(46,187,242,.45)}
+.stripe-main{flex:1 1 auto; min-width:0}
+.stripe-main h3{font-size:20px; font-weight:600; text-transform:uppercase; letter-spacing:.8px; color:#fff; margin-bottom:4px}
+/* Column type a touch smaller, still bold (Brad's condition) */
+.stripe-desc{font-size:15px; font-weight:600; line-height:1.5; color:var(--body)}
+.stripe-chips{flex:0 0 auto; margin-top:0; padding-top:0; justify-content:flex-end}
+
+/* ---- Stripe: BMA interior band (was 320px, ballooning to ~854px after
+        the reveal cleanup strips its sizing class; now a fixed slim band) ---- */
+section.image-band.stripe-band{height:200px}
+section.image-band.stripe-band .img-rv{height:100%}
+section.image-band.stripe-band img{
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 62%;
+}
+section.image-band.stripe-band .image-band-line{font-size:26px}
+
+/* ---- Headings pop: gradient face + contrast shadows, so a heading
+        never washes into starfield, gradient, or imagery ---- */
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .section-title{
+    background:linear-gradient(180deg, #ffffff 0%, #b9e9ff 52%, var(--blue-4) 100%);
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-fill-color:transparent; color:transparent;
+    text-shadow:none;
+    filter:drop-shadow(0 2px 16px rgba(0,0,0,.60)) drop-shadow(0 0 24px rgba(46,187,242,.30));
+  }
+}
+.image-band-line{text-shadow:0 2px 26px rgba(0,0,0,.85), 0 0 40px rgba(46,187,242,.45)}
+.card h3, .work-card h3, .dept-card h3{text-shadow:0 0 18px rgba(46,187,242,.28)}
+
+/* ---- Desktop breathing room: real side margins, content off the glass ---- */
+@media (min-width:981px){
+  .wrap{max-width:1120px; padding:0 40px}
+  section.image-band.stripe-band{
+    width:auto; max-width:1120px; margin-left:auto; margin-right:auto; border-radius:18px;
+  }
+}
+
+/* ---- Tablet: keep the services grid honest after the tenth card leaves ---- */
+@media (min-width:769px) and (max-width:980px){
+  #services .card-grid>.card:last-child{grid-column:auto}
+  section.image-band.stripe-band{height:180px}
+  .stripe-card{gap:18px}
+  .stripe-chips li{font-size:14px; padding:3px 10px}
+}
+
+/* ---- Tap-to-open sample chrome (button is mobile-only) ---- */
+.tap-row{display:none}
+.tap-toggle{
+  font-family:var(--font-head); font-size:15px; font-weight:600;
+  text-transform:uppercase; letter-spacing:1px; white-space:nowrap;
+  color:var(--navy); background:var(--blue-4); border:0; border-radius:999px;
+  padding:12px 18px; box-shadow:var(--glow-cta); cursor:pointer;
+}
+.tap-label{white-space:nowrap}
+.tap-chev{display:inline-block; transition:transform .3s ease}
+#departments.open .tap-chev{transform:rotate(180deg)}
+.sample-chip{
+  font-size:10px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; white-space:nowrap;
+  color:var(--blue-4); border:1px solid var(--glow-line); border-radius:999px; padding:4px 8px;
+}
+
+/* ---- Mobile: compact scrollers (services / case studies / work),
+        tap-to-open sample (departments), slim stripes ---- */
+@media (max-width:768px){
+  section.image-band.stripe-band{height:150px}
+  section.image-band.stripe-band .image-band-line{font-size:20px}
+
+  .stripe-card{flex-wrap:wrap; gap:12px 14px; padding:18px 20px}
+  .stripe-plate{width:52px; height:52px; border-radius:12px}
+  .stripe-plate .plate-glyph{font-size:26px}
+  .stripe-main{flex:1 1 calc(100% - 66px)}
+  .stripe-chips{flex:1 1 100%; justify-content:flex-start}
+
+  #services .card-grid, #case-studies .card-grid, #work .work-grid{
+    display:flex; flex-wrap:nowrap; overflow-x:auto;
+    scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;
+    gap:16px; padding:6px 4px 14px; margin-top:34px;
+    scrollbar-width:none;
+  }
+  #services .card-grid::-webkit-scrollbar,
+  #case-studies .card-grid::-webkit-scrollbar,
+  #work .work-grid::-webkit-scrollbar{display:none}
+  #services .card-grid>.card, #case-studies .card-grid>.card, #work .work-grid>.work-card{
+    flex:0 0 74%; scroll-snap-align:start; margin:0;
+  }
+  /* Compact column type in the scrollers: a touch smaller, still bold */
+  #services .card-desc, #case-studies .card-desc, #work .work-card p{font-size:15px; font-weight:600}
+  #services .card-desc, #case-studies .card-desc{-webkit-line-clamp:2}
+  #services .card h3, #case-studies .card h3, #work .work-card h3{font-size:18px}
+  #services .chips, #case-studies .chips{gap:6px; padding-top:14px}
+  #services .chips li, #case-studies .chips li{font-size:13px; padding:3px 10px}
+
+  .tap-row{display:flex; align-items:center; justify-content:center; gap:12px; margin-top:22px}
+  #departments.tap-armed:not(.open) .section-intro,
+  #departments.tap-armed:not(.open) .dept-grid{display:none}
+}
+
+/* ── Color & consistency pass (2026-11-20, Brad's orders) ──────────────
+   The featured-article number treatment (floated above the card, fully
+   visible) is the template for every numbered card group: .card no
+   longer clips, so phone scroll containers carry top headroom for the
+   float, and the shelf's full-bleed art keeps the card's round corners. */
+.section-kicker{text-align:center}
+.shelf-card .card-art{border-radius:var(--radius)}
+.ic-shelf .shelf-grid{padding-top:56px}
+@media (max-width:768px){
+  #services .card-grid, #case-studies .card-grid{padding-top:40px}
+}
+
+/* Brad, Nov 20 2026: the sprinkle - a numbered card number turns orange on hover/focus, site-wide */
+.card-number{transition:color .25s ease,opacity .25s ease}
+.card:hover .card-number,.card:focus-within .card-number,.article-featured:hover .card-number,.article-featured:focus-within .card-number,.ic-panel:hover .card-number,.ic-panel:focus-within .card-number{color:var(--orange,#FF7A00);opacity:.85}

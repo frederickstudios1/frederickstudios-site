@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>The Social Add-On — Daily Balance Co. | Frederick Studios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f8fb; --surface:#ffffff; --surface2:#eef4fb;
+    --ink:#0b1d33; --muted:#44586e; --line:#dce6f1;
+    --blue:#0a84ff; --blue-dark:#063a6b; --navy:#072540;
+    --green:#0a7a4d; --green-bg:#e6f4ec;
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#07121f; --surface:#0d1e33; --surface2:#122a45;
+      --ink:#edf4fc; --muted:#a9bfd4; --line:#1e3a55;
+      --blue:#3aa0ff; --blue-dark:#8ec9ff; --navy:#eaf3ff;
+      --green:#4ade9e; --green-bg:#0f2e22;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55;font-size:18px;-webkit-font-smoothing:antialiased}
+  a{color:var(--blue)}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 18px 48px}
+  .topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0 18px}
+  .brand{font-family:Oswald,sans-serif;letter-spacing:.12em;font-size:16px;font-weight:700;color:var(--blue);text-transform:uppercase}
+  .for{font-size:16px;font-weight:600;color:var(--muted);border:1px solid var(--line);background:var(--surface);padding:6px 12px;border-radius:999px}
+  h1{font-family:Oswald,sans-serif;font-size:38px;line-height:1.02;letter-spacing:.01em;margin:6px 0 12px;text-transform:uppercase}
+  h1 span{color:var(--blue)}
+  @media(min-width:640px){h1{font-size:48px}}
+  .lead{font-size:19px;line-height:1.55;color:var(--ink);max-width:62ch;margin:0}
+  .lead strong{font-weight:800}
+  .hero-numbers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+  @media(min-width:640px){.hero-numbers{grid-template-columns:repeat(4,1fr)}}
+  .stat{background:var(--navy);color:#fff;border-radius:var(--radius);padding:18px 16px}
+  @media (prefers-color-scheme: dark){.stat{background:#0f2f52;border:1px solid var(--line)}}
+  .stat small{display:block;font-size:16px;letter-spacing:.08em;text-transform:uppercase;opacity:.8;font-weight:700;margin-bottom:6px}
+  .stat b{display:block;font-size:30px;line-height:1;font-weight:800;letter-spacing:-.02em}
+  .stat p{margin:6px 0 0;font-size:16px;line-height:1.45;opacity:.9}
+  .stat.blue{background:var(--blue)}
+  section{margin-top:28px}
+  .kicker{font-size:16px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--blue);margin:0 0 8px}
+  h2{font-size:24px;line-height:1.15;margin:0 0 10px;letter-spacing:-.01em}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px}
+  .card + .card{margin-top:12px}
+  .card p{margin:0 0 12px}
+  .card p:last-child{margin-bottom:0}
+  .card ul{margin:0;padding-left:22px}
+  .card li{margin:0 0 10px}
+  .card li:last-child{margin-bottom:0}
+  .price{background:var(--navy);color:#fff;border-radius:var(--radius);padding:22px 18px}
+  @media (prefers-color-scheme: dark){.price{background:#0f2f52;border:1px solid var(--line)}}
+  .price .amt{font-size:40px;font-weight:800;line-height:1;letter-spacing:-.02em}
+  .price .amt small{font-size:19px;font-weight:600;opacity:.85}
+  .price p{margin:10px 0 0;font-size:18px;line-height:1.55;opacity:.95}
+  .callout{border-radius:14px;padding:16px;font-size:18px;line-height:1.55;background:var(--green-bg);color:var(--ink)}
+  .callout b{font-weight:800}
+  .backlink{display:inline-block;margin-top:30px;font-weight:700;font-size:18px}
+  .foot{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:16px;line-height:1.55}
+  .signoff{margin-top:14px;font-size:18px;color:var(--ink)}
+</style>
+<style>
+/* Starfield parallax - page-local adaptation of the site mechanism (go-live Nov 20, 2026):
+   the brand field runs behind this page; the page's own sheet rides over it, per the
+   How Working With Us Works precedent. Reduced motion gets a still field. */
+body{background:#070B1A}
+body::before{content:"";position:fixed;top:-80%;left:0;width:100%;height:260%;background:url("/assets/starfield-bg.jpg") center top/cover no-repeat;z-index:-2;pointer-events:none;transform:translate3d(0,var(--sf-y,0px),0);will-change:transform}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:rgba(7,11,26,.18)}
+.wrap{background:var(--bg);background:color-mix(in srgb, var(--bg) 94%, transparent);box-shadow:0 0 70px rgba(0,0,0,.45);border-radius:18px;margin:18px auto 22px}
+@media (prefers-reduced-motion: reduce){body::before{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">Frederick Studios</div>
+    <div class="for">Prepared for Joel</div>
+  </div>
+
+  <p class="kicker">Daily Balance Co. — the Post #4 packet</p>
+  <h1>The Social <span>Add-On</span></h1>
+  <p class="lead">Your store is the shelf. <strong>Social is the door.</strong> People don't find a small shop by accident — they find it because it keeps showing up, friendly and useful, where they already spend their time. That's the part we run for you.</p>
+
+  <div class="hero-numbers">
+    <div class="stat"><small>Posts a week</small><b>2–5</b><p>Written, designed, and posted for you.</p></div>
+    <div class="stat"><small>Posts a month</small><b>~20</b><p>A steady rhythm, month in, month out.</p></div>
+    <div class="stat"><small>Channels</small><b>4</b><p>Facebook · Instagram · TikTok · X.</p></div>
+    <div class="stat blue"><small>The add-on</small><b>$250</b><p>Per month. Everything below is in it.</p></div>
+  </div>
+
+  <section>
+    <p class="kicker">What's included</p>
+    <h2>Social, run by the studio — led by Juno</h2>
+    <div class="card">
+      <ul>
+        <li><strong>The posts:</strong> 2–5 a week, about 20 a month, across your channels — your products, your story, your voice. Never a template with your name swapped in.</li>
+        <li><strong>The presence lane:</strong> between the posts, we keep the shop present — thoughtful comments and engagement in the places your customers gather, the way a good neighbor shop shows up in its own town. It's the difference between a shop that posts and a shop people feel like they know.</li>
+        <li><strong>Your accounts stay yours:</strong> the channels are set up under your business email, in your name. We hold the logins so we can do the work; you can log in yourself any time. No hostage accounts, ever.</li>
+        <li><strong>You approve the direction, not every post:</strong> we work from a monthly rhythm you can see; anything unusual comes to you first. You're running a shop — social shouldn't become a second job sitting on your counter.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <p class="kicker">The price</p>
+    <h2>One line, everything in it</h2>
+    <div class="price">
+      <div class="amt">$250 <small>per month</small></div>
+      <p>That's the whole price conversation: the posts, the presence lane, and the running of the channels are in it. Your store terms stand as already agreed — the build, the cart, and hosting are their own lines, unchanged by this add-on.</p>
+    </div>
+  </section>
+
+  <section>
+    <p class="kicker">Why it's called Post #4</p>
+    <h2>The first post set we built for the shop</h2>
+    <div class="card">
+      <p>Post #4 was delivered October 26, 2026, and sent to Juno for scheduling — the pattern this add-on runs on:</p>
+      <ul>
+        <li><strong>Facebook Post 1 + Instagram Reel 1 — one copy, two doors.</strong> The same words carried both: the post leads on Facebook as a photo post; the Reel carries it on Instagram and TikTok.</li>
+        <li><strong>The image is Brad's design, shipped unchanged.</strong> The design file Brad made for the shop leads the post exactly as he sent it — no pixel changes. That's a standing studio rule for his designs.</li>
+        <li><strong>The copy tells the true numbers story.</strong> The packet's claims waited on a composition re-check before anything was written: Quality 59.14 / Vapor 58.53 / Absorption 59.42 — the same ~59% story by every method, so the post says ~59%. Plain English, real numbers — the same rule as the store itself: if it's in the bottle, the dose is on the page.</li>
+      </ul>
+    </div>
+    <div class="callout" style="margin-top:12px"><b>Honest claims, a real design, one story told well on every channel</b> — about twenty times a month. That's the drumbeat.</div>
+  </section>
+
+  <section>
+    <p class="kicker">How it starts</p>
+    <h2>Say the word</h2>
+    <div class="card">
+      <p>The channels get set up under your business email, the first month's rhythm gets drafted for your look, and Post #4's pattern becomes the shop's steady beat. Nothing posts before you've seen the shape of it.</p>
+      <p>Questions? Call Brad — the next step is a conversation.</p>
+    </div>
+  </section>
+
+  <a class="backlink" href="/joel/">← Back to your Daily Balance presentation</a>
+
+  <div class="foot">
+    <p class="signoff">— Brad, Frederick Studios<br>Frederick Studios is human-directed and AI-powered. Proof, not promises.</p>
+    <p>Recreated October 31, 2026, from the studio's October 26 record — the original packet file was lost; this restores it to the package with the record's facts carried exactly. Price ruled by Brad, October 31, 2026.</p>
+  </div>
+</div>
+
+<script>
+/* Starfield parallax (go-live Nov 20, 2026) - same driver as the shared script.js:
+   --sf-y from scroll progress, reduced-motion respected. */
+(function(){
+  if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var body = document.body, doc = document.documentElement, ticking = false;
+  function update(){ ticking = false; var y = Math.min((window.scrollY || doc.scrollTop || 0) * 0.2, window.innerHeight * 0.8); body.style.setProperty("--sf-y", y.toFixed(1) + "px"); }
+  function onScroll(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  window.addEventListener("resize", onScroll);
+  update();
+})();
+</script>
+</body>
+</html>
