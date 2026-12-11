@@ -343,7 +343,7 @@
   top: -10px;
   color: #fff;
   font-size: 1em;
-  opacity: 0.64;
+  opacity: 0.8;
   animation: fall linear infinite;
   text-shadow: 0 0 5px rgba(255,255,255,0.7);
 }
@@ -1361,7 +1361,7 @@ body{background-color:#060A18}
       s.style.left = (Math.random()*100)+'vw';
       s.style.animationDuration = (7+Math.random()*9)+'s';
       s.style.animationDelay = (-Math.random()*16)+'s';
-      s.style.opacity = (0.28+Math.random()*0.40).toFixed(2);
+      s.style.opacity = (0.35+Math.random()*0.5).toFixed(2);
       s.style.fontSize = (0.65+Math.random()*0.95)+'em';
       if(i%5===0) s.style.filter = 'blur(0.7px)';
       box.appendChild(s);
@@ -1374,7 +1374,7 @@ body{background-color:#060A18}
       g.style.cssText = 'position:absolute;top:-4vh;color:#fff;pointer-events:none;'
         + 'left:' + (Math.random()*100) + 'vw;'
         + 'font-size:' + (0.55+Math.random()*0.5).toFixed(2) + 'em;'
-        + 'opacity:' + (0.24+Math.random()*0.24).toFixed(2) + ';'
+        + 'opacity:' + (0.3+Math.random()*0.3).toFixed(2) + ';'
         + 'text-shadow:0 0 6px rgba(255,255,255,.6);'
         + 'animation-duration:' + (6+Math.random()*7).toFixed(1) + 's;'
         + 'animation-delay:' + (-Math.random()*13).toFixed(1) + 's;';
@@ -1393,9 +1393,9 @@ body{background-color:#060A18}
     gr.addColorStop(0.55,'rgba(255,255,255,.85)'); gr.addColorStop(1,'rgba(255,255,255,0)');
     g.fillStyle=gr; g.fillRect(0,0,r*4,r*4); return c; }
   var layers = [
-    {n:110, rMin:.8, rMax:1.5, vMin:.25, vMax:.55, sway:10, a:.44},
-    {n:70,  rMin:1.5, rMax:2.6, vMin:.5,  vMax:1.05, sway:22, a:.64},
-    {n:26,  rMin:3.0, rMax:5.2, vMin:1.1, vMax:2.1,  sway:36, a:.76}
+    {n:110, rMin:.8, rMax:1.5, vMin:.25, vMax:.55, sway:10, a:.55},
+    {n:70,  rMin:1.5, rMax:2.6, vMin:.5,  vMax:1.05, sway:22, a:.8},
+    {n:26,  rMin:3.0, rMax:5.2, vMin:1.1, vMax:2.1,  sway:36, a:.95}
   ], flakes = [];
   layers.forEach(function(L){ L.img = sprite(L.rMax);
     for(var i=0;i<L.n;i++) flakes.push({L:L, x:Math.random()*innerWidth, y:Math.random()*innerHeight,
