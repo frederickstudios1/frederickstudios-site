@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junipero Coffee — Concept Demo Store | Frederick Studios</title>
+<meta name="description" content="Junipero Coffee is a fictional concept business. This Frederick Studios concept demo storefront has a working cart and a simulated checkout: no real orders, no real payments.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/assets/fs-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f0e2; --paper2:#f7f3ec; --ink:#2f2118; --ink-soft:#5a4a38;
+  --terra:#b65425; --terra-dark:#96431c; --peach:#f3d9b8; --gold:#e8a33d;
+  --gold-band:#f6e3bd; --card:#fffaf0; --line:#e2d3ba; --ok:#2e6b34;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.55;font-size:17px}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,"Times New Roman",serif}
+img{max-width:100%;display:block}
+a{color:var(--terra-dark)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* Concept banner */
+.concept-banner{background:var(--ink);color:#ffe9c9;text-align:center;
+  padding:10px 16px;font-size:15px;font-weight:600;letter-spacing:.02em}
+.concept-banner strong{color:#fff;text-transform:uppercase;letter-spacing:.08em}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:20;background:rgba(247,240,226,.96);
+  border-bottom:1px dashed var(--terra);backdrop-filter:blur(4px)}
+.site-head .wrap{display:flex;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px}
+.brand{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:24px;color:var(--ink);text-decoration:none;line-height:1.1}
+.brand small{display:block;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:12px;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--terra)}
+.head-nav{margin-left:auto;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.head-nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}
+.head-nav a:hover{text-decoration:underline}
+.cart-btn{background:var(--terra);color:#fff;border:0;border-radius:999px;cursor:pointer;
+  font:inherit;font-weight:700;font-size:16px;padding:12px 20px;min-height:48px}
+.cart-btn:hover{background:var(--terra-dark)}
+
+/* Hero */
+.hero{padding:34px 0 10px}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;
+  box-shadow:0 18px 44px rgba(47,33,24,.14)}
+.hero-copy{padding:34px 30px 8px;text-align:center}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:13px;font-weight:700;color:var(--terra);margin:0 0 10px}
+.hero h1{font-size:clamp(38px,6.4vw,68px);line-height:1.02;margin:0;font-weight:900}
+.hero .tagline{font-family:Fraunces,Georgia,serif;font-size:clamp(20px,3vw,27px);margin:14px auto 6px;max-width:640px}
+.hero .sub{color:var(--ink-soft);max-width:620px;margin:8px auto 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;
+  font:inherit;font-weight:700;font-size:17px;padding:13px 26px;min-height:50px;cursor:pointer;
+  text-decoration:none;border:2px solid transparent}
+.btn-primary{background:var(--terra);color:#fff}
+.btn-primary:hover{background:var(--terra-dark)}
+.btn-ghost{background:transparent;color:var(--terra-dark);border-color:var(--terra)}
+.btn-ghost:hover{background:var(--peach)}
+.hero-img{width:100%;height:auto}
+
+/* Info band */
+.info-band{background:var(--gold-band);border-top:1px dashed var(--terra);border-bottom:1px dashed var(--terra);
+  margin-top:30px;padding:20px 0}
+.info-band .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
+.info-band h2{font-size:19px;margin:0 0 4px}
+.info-band p{margin:0;color:var(--ink-soft);font-size:16px}
+
+/* Product shelves */
+.shelf{padding:36px 0 6px}
+.shelf h2{font-size:clamp(28px,4vw,38px);margin:0 0 4px}
+.shelf .shelf-sub{color:var(--ink-soft);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:6px;box-shadow:0 6px 18px rgba(47,33,24,.07)}
+.card h3{margin:0;font-size:21px;line-height:1.2}
+.card .desc{color:var(--ink-soft);font-size:15.5px;margin:0;flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.price{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:21px}
+.add-btn{background:var(--terra);color:#fff;border:0;border-radius:999px;cursor:pointer;
+  font:inherit;font-weight:700;font-size:16px;padding:11px 20px;min-height:46px}
+.add-btn:hover{background:var(--terra-dark)}
+.add-btn.added{background:var(--ok)}
+
+/* Cart / checkout */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:0 6px 18px rgba(47,33,24,.07)}
+.cart-section{padding:36px 0 10px}
+.cart-section h2{font-size:clamp(28px,4vw,38px);margin:0 0 14px}
+.cart-empty{color:var(--ink-soft)}
+.cart-line{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);flex-wrap:wrap}
+.cart-line .name{font-weight:600;flex:1 1 170px}
+.cart-line .unit{color:var(--ink-soft);font-size:15px}
+.qty{display:inline-flex;align-items:center;gap:6px}
+.qty button{width:44px;height:44px;border-radius:50%;border:2px solid var(--terra);background:#fff;
+  color:var(--terra-dark);font-size:20px;font-weight:700;cursor:pointer;line-height:1}
+.qty button:hover{background:var(--peach)}
+.qty .n{min-width:26px;text-align:center;font-weight:700}
+.line-total{font-weight:700;min-width:76px;text-align:right}
+.remove-btn{background:none;border:0;color:var(--terra-dark);font:inherit;font-size:15px;
+  font-weight:600;cursor:pointer;text-decoration:underline;padding:10px 6px;min-height:44px}
+.totals{margin-top:16px;margin-left:auto;max-width:360px;width:100%}
+.totals .trow{display:flex;justify-content:space-between;padding:5px 0;font-size:17px}
+.totals .trow.grand{border-top:2px solid var(--ink);margin-top:8px;padding-top:10px;
+  font-weight:800;font-size:20px}
+.totals .note{color:var(--ink-soft);font-size:14px}
+.checkout-actions{margin-top:18px;text-align:right}
+.sim-note{background:var(--peach);border:1px dashed var(--terra);border-radius:12px;
+  padding:14px 16px;font-size:15.5px;margin-top:18px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:600;margin-bottom:6px}
+.field input[type="text"]{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);min-height:48px}
+.radio-row{display:flex;gap:12px;flex-wrap:wrap}
+.radio-card{border:1.5px solid var(--line);border-radius:12px;padding:12px 16px;background:#fff;
+  display:flex;gap:8px;align-items:center;cursor:pointer;font-weight:600;min-height:48px}
+.radio-card input{width:20px;height:20px;accent-color:var(--terra)}
+.confirmation{border:2px solid var(--ok);background:#f3f8ec}
+.confirmation h2{color:var(--ok)}
+.order-lines{margin:10px 0;padding-left:20px}
+[hidden]{display:none !important}
+
+/* Footer */
+footer{margin-top:44px;background:var(--ink);color:#f3e6cf;padding:34px 0 40px;font-size:16px}
+footer a{color:#ffd9a8}
+footer .wrap{display:grid;gap:10px}
+footer p{margin:0}
+.foot-brand{font-family:Fraunces,Georgia,serif;font-size:22px;color:#fff}
+
+@media (max-width:760px){
+  .info-band .wrap{grid-template-columns:1fr}
+  .head-nav a{display:none}
+  .head-nav .cart-btn{display:inline-flex}
+  .hero-copy{padding:26px 18px 4px}
+  .totals{max-width:none}
+  .checkout-actions{text-align:stretch}
+  .checkout-actions .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<div class="concept-banner" role="note">
+  <strong>Concept Demo</strong> &nbsp;Junipero Coffee is a fictional concept business. This is a Frederick Studios concept demo: checkout is simulated, no payment is taken, and no order is sent anywhere.
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top">Junipero Coffee<small>El Segundo · South Bay</small></a>
+    <nav class="head-nav" aria-label="Demo store">
+      <a href="#drinks">At the counter</a>
+      <a href="#goods">Beans &amp; goods</a>
+      <a href="#visit">Visit</a>
+      <button class="cart-btn" id="cartJump" type="button" aria-live="polite">Cart · <span id="cartCount">0 items</span> · <span id="cartHeadTotal">$0.00</span></button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Junipero Coffee · El Segundo</p>
+          <h1>COFFEE. COMMUNITY. SOUTH BAY.</h1>
+          <p class="tagline">Your morning regular, made right — every day.</p>
+          <p class="sub">Order ahead in this walkable demo store: drinks at the counter, plus beans, a mug, and gift cards to take home. Add a few things and try the cart.</p>
+          <p>
+            <a class="btn btn-primary" href="#drinks">See the menu</a>
+            <a class="btn btn-ghost" href="#cart">View cart</a>
+          </p>
+        </div>
+        <picture>
+          <source media="(max-width: 640px)" srcset="/work/junipero-coffee/assets/finished-design-mobile.webp">
+          <img class="hero-img" src="/work/junipero-coffee/assets/finished-design-hero.webp" alt="The Junipero Coffee shopfront in the South Bay Light design: Coffee. Community. South Bay. over the shop, a palm tree, the ocean, and the El Segundo water tower" width="1120" height="630">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="info-band" id="visit" aria-label="Address and hours">
+    <div class="wrap">
+      <div>
+        <h2>Find us</h2>
+        <p>400 Main Street, El Segundo, CA 90245</p>
+      </div>
+      <div>
+        <h2>Weekdays</h2>
+        <p>Mon–Fri · 6:30 AM–3 PM</p>
+      </div>
+      <div>
+        <h2>Weekends</h2>
+        <p>Sat–Sun · 7 AM–3 PM</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRINKS -->
+  <section class="shelf" id="drinks">
+    <div class="wrap">
+      <h2>At the counter</h2>
+      <p class="shelf-sub">Drinks, made to order. Prices exactly as shown on the delivered design.</p>
+      <div class="grid" id="drinksGrid"></div>
+    </div>
+  </section>
+
+  <!-- GOODS -->
+  <section class="shelf" id="goods">
+    <div class="wrap">
+      <h2>Beans &amp; goods to take home</h2>
+      <p class="shelf-sub">Beans from a Los Angeles roaster, the counter mug, and gift cards. Gift cards are delivered by email or counter pickup, and we’ll hand-write it.</p>
+      <div class="grid" id="goodsGrid"></div>
+    </div>
+  </section>
+
+  <!-- CART -->
+  <section class="cart-section" id="cart">
+    <div class="wrap">
+      <h2>Your cart</h2>
+      <div class="panel">
+        <div id="cartBody" aria-live="polite"></div>
+        <div class="totals" id="totalsBox">
+          <div class="trow"><span>Subtotal</span><span id="subTotal">$0.00</span></div>
+          <div class="trow"><span>Estimated tax (9.5% demo rate)</span><span id="taxTotal">$0.00</span></div>
+          <div class="trow grand"><span>Total</span><span id="grandTotal">$0.00</span></div>
+          <p class="note">Tax is an estimated demo rate of 9.5%, rounded to the nearest cent. This is a simulated checkout: no payment is taken and no order is sent anywhere.</p>
+        </div>
+        <div class="checkout-actions">
+          <button class="btn btn-primary" id="checkoutBtn" type="button">Go to checkout</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKOUT -->
+  <section class="cart-section" id="checkout" hidden>
+    <div class="wrap">
+      <h2>Simulated checkout</h2>
+      <div class="panel">
+        <p class="sim-note"><strong>Simulated checkout.</strong> This checkout is simulated: no payment is taken, no card is asked for, and no order is sent anywhere. Gift card on your list? We’ll hand-write it, for counter pickup or email delivery in the story of this demo.</p>
+        <form id="checkoutForm" novalidate>
+          <div class="field">
+            <label for="buyerName">Your name (demo field only)</label>
+            <input type="text" id="buyerName" name="buyerName" autocomplete="name" placeholder="e.g. Alex Rivera" required>
+          </div>
+          <div class="field">
+            <span id="pickupLabel" style="font-weight:600;display:block;margin-bottom:6px">Pickup choice</span>
+            <div class="radio-row" role="radiogroup" aria-labelledby="pickupLabel">
+              <label class="radio-card"><input type="radio" name="pickup" value="Counter pickup" checked> Counter pickup</label>
+              <label class="radio-card"><input type="radio" name="pickup" value="Email delivery (gift cards)"> Email delivery (gift cards)</label>
+            </div>
+          </div>
+          <p id="checkoutError" style="color:#a02c12;font-weight:600" hidden>Please add your name so the simulated order has someone to call it for.</p>
+          <div class="totals" style="margin-bottom:14px">
+            <div class="trow"><span>Subtotal</span><span id="coSubTotal">$0.00</span></div>
+            <div class="trow"><span>Estimated tax (9.5% demo rate)</span><span id="coTaxTotal">$0.00</span></div>
+            <div class="trow grand"><span>Total</span><span id="coGrandTotal">$0.00</span></div>
+          </div>
+          <button class="btn btn-primary" type="submit" id="placeOrderBtn">Place simulated order</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIRMATION -->
+  <section class="cart-section" id="confirmation" hidden>
+    <div class="wrap">
+      <div class="panel confirmation" tabindex="-1" id="confirmationPanel">
+        <h2>Simulated order confirmed</h2>
+        <p>Thank you. This is a <strong>simulated order confirmation</strong>: no payment was taken and no order was sent anywhere.</p>
+        <p><strong>Order number:</strong> <span id="orderNumber"></span></p>
+        <p><strong>Name:</strong> <span id="orderName"></span> &nbsp;·&nbsp; <strong>Pickup:</strong> <span id="orderPickup"></span></p>
+        <ul class="order-lines" id="orderLines"></ul>
+        <div class="totals">
+          <div class="trow"><span>Subtotal</span><span id="ordSubTotal"></span></div>
+          <div class="trow"><span>Estimated tax (9.5% demo rate)</span><span id="ordTaxTotal"></span></div>
+          <div class="trow grand"><span>Total</span><span id="ordGrandTotal"></span></div>
+        </div>
+        <p style="margin-top:16px"><button class="btn btn-ghost" type="button" id="startOverBtn">Start a new demo order</button></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-brand">Junipero Coffee</p>
+    <p>400 Main Street, El Segundo, CA 90245 · Mon–Fri 6:30 AM–3 PM · Sat–Sun 7 AM–3 PM</p>
+    <p>Junipero Coffee is a fictional concept business, and this page is a Frederick Studios concept demo. No real orders or payments happen here: checkout is simulated, no payment is taken, and no order is sent anywhere.</p>
+    <p>Built by Frederick Studios · <a href="tel:+13106935978">(310) 693-5978</a> · <a href="mailto:info@frederickstudios.com">info@frederickstudios.com</a> · <a href="/work/junipero-coffee/">Read the Junipero case study</a></p>
+  </div>
+</footer>
+
+<script>
+"use strict";
+/* All money is integer cents. Tax: 9.5% demo rate, rounded half-up to the cent. */
+var TAX_NUM = 95, TAX_DEN = 1000;
+var PRODUCTS = [
+  {id:"drip",       group:"drinks", name:"Drip of the Day",            price:350,  desc:"Junipero House Blend, always fresh"},
+  {id:"espresso",   group:"drinks", name:"Espresso",                   price:375,  desc:"Double shot, Los Angeles roaster"},
+  {id:"cortado",    group:"drinks", name:"Cortado",                    price:425,  desc:"Small, strong, no fuss"},
+  {id:"cappuccino", group:"drinks", name:"Cappuccino",                 price:475,  desc:"Classic foam, dusted cocoa"},
+  {id:"latte",      group:"drinks", name:"Caffe Latte",                price:525,  desc:"Silky steamed milk, double shot"},
+  {id:"coldbrew",   group:"drinks", name:"Cold Brew",                  price:525,  desc:"18-hour steep, over ice"},
+  {id:"mocha",      group:"drinks", name:"Mocha",                      price:575,  desc:"Espresso, real chocolate, whipped top"},
+  {id:"houseblend", group:"goods",  name:"Junipero House Blend — 12oz", price:1900, desc:"Our house beans from a Los Angeles roaster. Whole bean or ground."},
+  {id:"ethiopia",   group:"goods",  name:"Single-Origin Ethiopia — 12oz", price:2200, desc:"Bright and lively — citrus, honey, and a soft floral finish. Whole bean or ground."},
+  {id:"mug",        group:"goods",  name:"Junipero Logo Mug",          price:1600, desc:"The same mug we serve at the counter — heavy, warm, and hard to put down."},
+  {id:"gift25",     group:"goods",  name:"Gift Card $25",              price:2500, desc:"Delivered by email or counter pickup. We’ll hand-write it."},
+  {id:"gift50",     group:"goods",  name:"Gift Card $50",              price:5000, desc:"Delivered by email or counter pickup. We’ll hand-write it."}
+];
+var byId = {}; PRODUCTS.forEach(function(p){ byId[p.id]=p; });
+var cart = {}; /* id -> qty */
+
+function fmt(c){ return "$" + (c/100).toFixed(2); }
+function totals(){
+  var sub=0, count=0;
+  Object.keys(cart).forEach(function(id){ sub += byId[id].price*cart[id]; count += cart[id]; });
+  var tax = Math.floor((sub*TAX_NUM + TAX_DEN/2)/TAX_DEN);
+  return {sub:sub, tax:tax, grand:sub+tax, count:count};
+}
+
+function renderProducts(){
+  PRODUCTS.forEach(function(p){
+    var grid = document.getElementById(p.group==="drinks" ? "drinksGrid" : "goodsGrid");
+    var card = document.createElement("article"); card.className="card";
+    var h=document.createElement("h3"); h.textContent=p.name; card.appendChild(h);
+    var d=document.createElement("p"); d.className="desc"; d.textContent=p.desc; card.appendChild(d);
+    var row=document.createElement("div"); row.className="row";
+    var price=document.createElement("span"); price.className="price"; price.textContent=fmt(p.price);
+    var btn=document.createElement("button"); btn.type="button"; btn.className="add-btn";
+    btn.textContent="Add"; btn.setAttribute("aria-label","Add "+p.name+" ("+fmt(p.price)+") to cart");
+    btn.setAttribute("data-add", p.id);
+    btn.addEventListener("click", function(){
+      cart[p.id]=(cart[p.id]||0)+1; renderCart();
+      btn.textContent="Added ✓"; btn.classList.add("added");
+      setTimeout(function(){ btn.textContent="Add"; btn.classList.remove("added"); }, 1100);
+    });
+    row.appendChild(price); row.appendChild(btn); card.appendChild(row);
+    grid.appendChild(card);
+  });
+}
+
+function renderCart(){
+  var t = totals();
+  document.getElementById("cartCount").textContent = t.count + (t.count===1?" item":" items");
+  document.getElementById("cartHeadTotal").textContent = fmt(t.grand);
+  var body = document.getElementById("cartBody");
+  body.innerHTML = "";
+  var ids = Object.keys(cart);
+  if(!ids.length){
+    var empty=document.createElement("p"); empty.className="cart-empty";
+    empty.textContent="Your cart is empty. Add a drink, some beans, or a gift card above.";
+    body.appendChild(empty);
+  } else {
+    ids.forEach(function(id){
+      var p=byId[id], qty=cart[id];
+      var line=document.createElement("div"); line.className="cart-line";
+      line.setAttribute("data-line", id);
+      var name=document.createElement("span"); name.className="name"; name.textContent=p.name;
+      var unit=document.createElement("span"); unit.className="unit"; unit.textContent=fmt(p.price)+" each";
+      var q=document.createElement("span"); q.className="qty";
+      var minus=document.createElement("button"); minus.type="button"; minus.textContent="−";
+      minus.setAttribute("aria-label","Decrease quantity of "+p.name); minus.setAttribute("data-dec", id);
+      minus.addEventListener("click", function(){ if(cart[id]>1){cart[id]--;} else {delete cart[id];} renderCart(); });
+      var n=document.createElement("span"); n.className="n"; n.textContent=qty;
+      n.setAttribute("aria-label","Quantity: "+qty);
+      var plus=document.createElement("button"); plus.type="button"; plus.textContent="+";
+      plus.setAttribute("aria-label","Increase quantity of "+p.name); plus.setAttribute("data-inc", id);
+      plus.addEventListener("click", function(){ cart[id]++; renderCart(); });
+      q.appendChild(minus); q.appendChild(n); q.appendChild(plus);
+      var lt=document.createElement("span"); lt.className="line-total"; lt.textContent=fmt(p.price*qty);
+      var rm=document.createElement("button"); rm.type="button"; rm.className="remove-btn"; rm.textContent="Remove";
+      rm.setAttribute("aria-label","Remove "+p.name+" from cart"); rm.setAttribute("data-remove", id);
+      rm.addEventListener("click", function(){ delete cart[id]; renderCart(); });
+      line.appendChild(name); line.appendChild(unit); line.appendChild(q); line.appendChild(lt); line.appendChild(rm);
+      body.appendChild(line);
+    });
+  }
+  document.getElementById("subTotal").textContent=fmt(t.sub);
+  document.getElementById("taxTotal").textContent=fmt(t.tax);
+  document.getElementById("grandTotal").textContent=fmt(t.grand);
+  document.getElementById("coSubTotal").textContent=fmt(t.sub);
+  document.getElementById("coTaxTotal").textContent=fmt(t.tax);
+  document.getElementById("coGrandTotal").textContent=fmt(t.grand);
+  document.getElementById("checkoutBtn").disabled = !ids.length;
+  document.getElementById("checkoutBtn").style.opacity = ids.length ? "1" : ".55";
+}
+
+document.getElementById("cartJump").addEventListener("click", function(){
+  document.getElementById("cart").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("checkoutBtn").addEventListener("click", function(){
+  if(!Object.keys(cart).length) return;
+  var co=document.getElementById("checkout"); co.hidden=false;
+  co.scrollIntoView({behavior:"smooth"});
+  document.getElementById("buyerName").focus({preventScroll:true});
+});
+document.getElementById("checkoutForm").addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var name=document.getElementById("buyerName").value.trim();
+  var err=document.getElementById("checkoutError");
+  if(!name){ err.hidden=false; document.getElementById("buyerName").focus(); return; }
+  err.hidden=true;
+  var pickup=document.querySelector('input[name="pickup"]:checked').value;
+  var t=totals();
+  var num="JC-DEMO-" + String(Math.floor(1000 + Math.random()*9000));
+  document.getElementById("orderNumber").textContent=num;
+  document.getElementById("orderName").textContent=name;
+  document.getElementById("orderPickup").textContent=pickup;
+  var ul=document.getElementById("orderLines"); ul.innerHTML="";
+  Object.keys(cart).forEach(function(id){
+    var p=byId[id], li=document.createElement("li");
+    li.textContent=p.name+" × "+cart[id]+" — "+fmt(p.price*cart[id]);
+    ul.appendChild(li);
+  });
+  document.getElementById("ordSubTotal").textContent=fmt(t.sub);
+  document.getElementById("ordTaxTotal").textContent=fmt(t.tax);
+  document.getElementById("ordGrandTotal").textContent=fmt(t.grand);
+  document.getElementById("checkout").hidden=true;
+  var conf=document.getElementById("confirmation"); conf.hidden=false;
+  conf.scrollIntoView({behavior:"smooth"});
+  document.getElementById("confirmationPanel").focus({preventScroll:true});
+  cart={}; renderCart();
+});
+document.getElementById("startOverBtn").addEventListener("click", function(){
+  document.getElementById("confirmation").hidden=true;
+  document.getElementById("drinks").scrollIntoView({behavior:"smooth"});
+});
+
+renderProducts();
+renderCart();
+</script>
+</body>
+</html>
