@@ -1,0 +1,170 @@
+{
+  "items": [
+    {
+      "published": "2026-11-01",
+      "source": "TechCrunch",
+      "title": "Binance resumes withdrawals following $6.3 billion breach",
+      "topic": "ai",
+      "url": "https://techcrunch.com/2026/11/01/binance-resumes-withdrawals-following-6-3-billion-breach/",
+      "why_interesting": "The week's biggest security story \u2014 a $6.3B exchange breach with withdrawals paused and resumed. Directly relevant to Reeve's risk briefs and to any client conversation about platform trust."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "Search Engine Journal",
+      "title": "Google, Microsoft & OpenAI Plan To Honor Shared AI Training Opt-Out via @sejournal, @MattGSouthern",
+      "topic": "marketing",
+      "url": "https://www.searchenginejournal.com/google-microsoft-openai-shared-ai-training-opt-out/595387/",
+      "why_interesting": "The three biggest AI vendors aligning on one training opt-out standard. This decides how client sites control whether AI trains on their content \u2014 FS needs a house position."
+    },
+    {
+      "published": "2026-10-31",
+      "source": "Search Engine Journal",
+      "title": "Big Brands Dominate AI Search But Leave Openings For Smaller Sites via @sejournal, @martinibuster",
+      "topic": "marketing",
+      "url": "https://www.searchenginejournal.com/big-brands-dominate-ai-search-but-leave-openings-for-smaller-sites/595397/",
+      "why_interesting": "AI search favors big brands but leaves openings smaller sites can take \u2014 the exact pitch shape for FS's SMB clients. Helpful Resources candidate."
+    },
+    {
+      "published": "2026-10-31",
+      "source": "Search Engine Journal",
+      "title": "Hackers Hijacked DebugBear\u2019s DNS To Serve Malicious JavaScript via @sejournal, @vahandev",
+      "topic": "marketing",
+      "url": "https://www.searchenginejournal.com/debugbear-rum-attack-seo-site-owner-actions/595412/",
+      "why_interesting": "A DNS hijack turned a trusted tool into a malware pipe. Concrete, plain-language security story for client sites \u2014 and a reminder our own DNS hygiene is a deliverable."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "Neil Patel",
+      "title": "LinkedIn Is Burying AI Slop Now",
+      "topic": "marketing",
+      "url": "https://www.youtube.com/shorts/z7EkVtYfU14",
+      "why_interesting": "LinkedIn is actively demoting AI-generated filler. Juno's social lane should hear this: human, specific posts win; volume AI content is now a ranking liability."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "Neil Patel",
+      "title": "More Content Is Killing Your Rankings",
+      "topic": "marketing",
+      "url": "https://www.youtube.com/shorts/A0QNvqLsnl4",
+      "why_interesting": "Counter-intuitive SEO short: publishing more can hurt. Supports the studio's fewer, better pieces doctrine for client blogs. Helpful Resources candidate."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "UX Collective",
+      "title": "How to design transparent AI cost controls",
+      "topic": "design",
+      "url": "https://uxdesign.cc/how-to-design-transparent-ai-cost-controls-a44fd52b9104?source=rss----138adf9c44c---4",
+      "why_interesting": "Design patterns for showing users what AI features cost them \u2014 directly applicable to the Control Center's own budget surfaces and client dashboards."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "UX Collective",
+      "title": "Context is the new interface",
+      "topic": "design",
+      "url": "https://uxdesign.cc/context-is-the-new-interface-c16b7f6e77be?source=rss----138adf9c44c---4",
+      "why_interesting": "The argument that context, not screens, is the interface now \u2014 core positioning material for the Living Website pitch."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "DeepLearning.AI",
+      "title": "Learn to build better AI Agents through better context",
+      "topic": "ai",
+      "url": "https://www.youtube.com/watch?v=CUjHZlvQufk",
+      "why_interesting": "DeepLearning.AI on agent quality through context engineering \u2014 the studio's own build doctrine, from a beginner-friendly source. Helpful Resources candidate."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "Elegant Themes Blog",
+      "title": "What Is LLMS.txt And Does Your Website Need One?",
+      "topic": "divi",
+      "url": "https://www.elegantthemes.com/blog/business/what-is-llms-txt-and-does-your-website-need-one",
+      "why_interesting": "llms.txt is becoming a standard question clients will ask. Practical explainer FS should have a one-line answer for. Helpful Resources candidate."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "Wired",
+      "title": "There\u2019s a Free Video Editor Inside Google Drive That Anyone Can Use",
+      "topic": "ai",
+      "url": "https://www.wired.com/story/google-vids-free-video-editor-inside-google-drive/",
+      "why_interesting": "Google Vids is now free inside Drive \u2014 a zero-cost editing option small clients can actually use Monday morning. Helpful Resources candidate."
+    },
+    {
+      "published": "2026-10-31",
+      "source": "Simon Willison (independent)",
+      "title": "How We Took Over ChatGPT Accounts",
+      "topic": "ai",
+      "url": "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/",
+      "why_interesting": "A real account-takeover write-up, in plain technical detail. Feeds Reeve's client-security talking points: session and token hygiene matter."
+    },
+    {
+      "published": "2026-10-31",
+      "source": "TechCrunch",
+      "title": "Apple CEO says the company doesn\u2019t \u2018want to ship AI for AI\u2019s sake\u2019",
+      "topic": "ai",
+      "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
+      "why_interesting": "Apple's restraint framing is the quote clients will repeat back. Useful contrast material for how FS sells AI: outcomes, not AI for its own sake."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "IEEE Spectrum",
+      "title": "Guarding the Gates of Knowledge",
+      "topic": "ai",
+      "url": "https://spectrum.ieee.org/ai-slop-trust-science",
+      "why_interesting": "IEEE on AI slop eroding trust in knowledge itself \u2014 the long-form version of the quality argument behind the studio's editorial standards."
+    },
+    {
+      "published": "2026-10-31",
+      "source": "Matt Wolfe",
+      "title": "AI News: The Only 6 Stories Worth Knowing This Week",
+      "topic": "ai",
+      "url": "https://www.youtube.com/watch?v=eDiQNFa-zYg",
+      "why_interesting": "Wolfe's weekly filter \u2014 the fastest catch-up format in the registry; good model for Quinn's Wire brevity."
+    },
+    {
+      "published": "2026-10-29",
+      "source": "Matthew Berman",
+      "title": "Google announces Gemini 4 Carbon",
+      "topic": "ai",
+      "url": "https://www.youtube.com/shorts/3yZb9rGt-rk",
+      "why_interesting": "New Gemini generation announced (per Berman's coverage). Watch item for Tally's Gemini line and the voice stack \u2014 no pricing change confirmed yet."
+    },
+    {
+      "published": "2026-11-01",
+      "source": "The Verge",
+      "title": "North Korea linked to massive Binance crypto heist",
+      "topic": "ai",
+      "url": "https://www.theverge.com/tech/1024176/north-korea-binance-crypto-heist",
+      "why_interesting": "The attribution half of the Binance story (see TechCrunch item) \u2014 state-linked theft at $6.3B scale resets what 'platform risk' means."
+    },
+    {
+      "published": "2026-10-31",
+      "source": "Search Engine Journal",
+      "title": "Shopify CEO: Peer Ratings On AI Use \u2018Didn\u2019t Matter\u2019 via @sejournal, @MattGSouthern",
+      "topic": "marketing",
+      "url": "https://www.searchenginejournal.com/shopify-ceo-ai-peer-review-ratings/595379/",
+      "why_interesting": "Shopify tried rating employees on AI use and dropped it \u2014 a management-data point for how FS talks about AI adoption with client owners."
+    },
+    {
+      "published": "2026-10-26",
+      "source": "CSS-Tricks",
+      "title": "CSS-Tricks has a new owner!",
+      "topic": "design",
+      "url": "https://css-tricks.com/css-tricks-has-a-new-owner/",
+      "why_interesting": "A registry design source changes hands \u2014 noted for source-health watch (coverage/quality may shift under new ownership)."
+    },
+    {
+      "published": "2026-10-30",
+      "source": "Adweek",
+      "title": "DoorDash Buying Instacart Challenges Uber\u2019s $2 Billion Ad Business",
+      "topic": "marketing",
+      "url": "https://www.adweek.com/commerce/doordash-buying-instacart-challenges-ubers-2-billion-ad-business/",
+      "why_interesting": "Delivery consolidation reshapes local-business advertising \u2014 relevant to SMB clients who live on these platforms."
+    }
+  ],
+  "meta": {
+    "item_count": 20,
+    "ranking_note": "Ranked by recency + source authority + curator judgment for Brad's signals. 51/51 active sources reachable (49 RSS + 2 fetch; HubSpot's large feed verified HTTP 200 on retry after a truncated first read; Wordfence responded but its feed did not parse this run \u2014 first occurrence, watch next run). 333 dated fresh items in the last 7 days across 41 sources. 10 sources had no dated fresh items (slow cadences: 3Blue1Brown, Ahrefs, Jesse Showalter, Divi Space, Post Status, plus the fetch/parse cases) \u2014 none dead; a feed is only marked skipped after two dead runs. Engagement/velocity signals still need Wren's live runs.",
+    "run_at": "2026-11-01T09:05:00-08:00",
+    "run_by": "Wren monthly audit (2026-11-01)"
+  }
+}

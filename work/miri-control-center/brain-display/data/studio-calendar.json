@@ -1,0 +1,1129 @@
+{
+ "generated_at": "2026-11-02T19:01:12.502188+00:00",
+ "meta": {
+  "pending_approvals": 0,
+  "sources": [
+   "articles/views.json",
+   "writing-desk/article-index.md",
+   "publishing-queue.json",
+   "social-board.json",
+   "studio-events.json",
+   "ops.json",
+   "tally-ledger.json",
+   "housing agreement",
+   "films.json (in-progress rail)"
+  ],
+  "warnings": []
+ },
+ "events": [
+  {
+   "date": "2026-10-12",
+   "feed": "content",
+   "kind": "Article",
+   "title": "The Gimmick Trap \u2014 published",
+   "status": "live",
+   "detail": "On the website now.",
+   "amount_label": null,
+   "attention": false,
+   "source": "articles/views.json",
+   "link": {
+    "url": "https://frederickstudios.com/articles/the-gimmick-trap/"
+   }
+  },
+  {
+   "date": "2026-10-12",
+   "feed": "content",
+   "kind": "Article",
+   "title": "The People Who Can't Let Go, and the People Who Let Go Too Easily \u2014 published",
+   "status": "live",
+   "detail": "On the website now.",
+   "amount_label": null,
+   "attention": false,
+   "source": "articles/views.json",
+   "link": {
+    "url": "https://frederickstudios.com/articles/the-people-who-cant-let-go/"
+   }
+  },
+  {
+   "date": "2026-10-12",
+   "feed": "content",
+   "kind": "Article",
+   "title": "Tonight We Went Live \u2014 published",
+   "status": "live",
+   "detail": "On the website now.",
+   "amount_label": null,
+   "attention": false,
+   "source": "articles/views.json",
+   "link": {
+    "url": "https://frederickstudios.com/articles/tonight-we-went-live/"
+   }
+  },
+  {
+   "date": "2026-10-12",
+   "feed": "content",
+   "kind": "Article",
+   "title": "What Actually Matters on a Small Business Website \u2014 published",
+   "status": "live",
+   "detail": "On the website now.",
+   "amount_label": null,
+   "attention": false,
+   "source": "articles/views.json",
+   "link": {
+    "url": "https://frederickstudios.com/articles/what-actually-matters/"
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "Divi AI \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  },
+  {
+   "date": "2026-10-15",
+   "feed": "content",
+   "kind": "Article launch",
+   "title": "What Actually Matters \u2014 article launch",
+   "status": "live",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "Meta Muse \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "feed": "video",
+   "kind": "Video",
+   "title": "The Launch Film \u2014 video",
+   "status": "live",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Business Malls of America is live \u2014 Facebook",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Business Malls of America is live \u2014 Instagram",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Business Malls of America is live \u2014 X",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Tonight We Went Live \u2014 one-week echo \u2014 Facebook",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Tonight We Went Live \u2014 one-week echo \u2014 X",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "feed": "content",
+   "kind": "Article launch",
+   "title": "The Gimmick Trap \u2014 article launch",
+   "status": "queued",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "feed": "content",
+   "kind": "Article echo",
+   "title": "Tonight We Went Live \u2014 one-week echo",
+   "status": "queued",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "feed": "social",
+   "kind": "Post",
+   "title": "The Gimmick Trap \u2014 article launch \u2014 Facebook",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "feed": "social",
+   "kind": "Post",
+   "title": "The Gimmick Trap \u2014 article launch \u2014 Instagram",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "feed": "social",
+   "kind": "Post",
+   "title": "The Gimmick Trap \u2014 article launch \u2014 X",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "feed": "content",
+   "kind": "Article launch",
+   "title": "The People Who Can't Let Go \u2014 article launch",
+   "status": "queued",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "feed": "content",
+   "kind": "Article echo",
+   "title": "What Actually Matters \u2014 echo",
+   "status": "queued",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "feed": "social",
+   "kind": "Post",
+   "title": "The People Who Can't Let Go \u2014 article launch \u2014 Instagram",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "feed": "social",
+   "kind": "Post",
+   "title": "The People Who Can't Let Go \u2014 article launch \u2014 X",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "feed": "video",
+   "kind": "Video",
+   "title": "One Night. Two Websites. \u2014 video",
+   "status": "queued",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "feed": "content",
+   "kind": "Article",
+   "title": "The Coffee Shop That Doesn't Exist \u2014 published",
+   "status": "live",
+   "detail": "On the website now.",
+   "amount_label": null,
+   "attention": false,
+   "source": "articles/views.json",
+   "link": {
+    "url": "https://frederickstudios.com/articles/the-coffee-shop-that-doesnt-exist/"
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "feed": "social",
+   "kind": "Post",
+   "title": "What Actually Matters \u2014 echo \u2014 Facebook",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "feed": "social",
+   "kind": "Post",
+   "title": "What Actually Matters \u2014 echo \u2014 X",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "feed": "content",
+   "kind": "Article echo",
+   "title": "The Gimmick Trap \u2014 echo",
+   "status": "eye",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "feed": "content",
+   "kind": "Article",
+   "title": "The Installed Conscience \u2014 article launch (moved up from Fri Oct 30 evening; anchor post with it)",
+   "status": "scheduled",
+   "detail": "On the article campaign cadence.",
+   "amount_label": null,
+   "attention": false,
+   "source": "writing-desk/article-index.md",
+   "link": {
+    "panel": "p-news",
+    "scroll": "#cQueue"
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "feed": "content",
+   "kind": "Article",
+   "title": "The Installed Conscience \u2014 published",
+   "status": "live",
+   "detail": "On the website now.",
+   "amount_label": null,
+   "attention": false,
+   "source": "articles/views.json",
+   "link": {
+    "url": "https://frederickstudios.com/articles/the-installed-conscience/"
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "feed": "social",
+   "kind": "Post",
+   "title": "The Installed Conscience \u2014 launch social run",
+   "status": "published",
+   "detail": "Anchor post fired the evening of the launch, the campaign rotation behind it (Juno's desk).",
+   "amount_label": null,
+   "attention": false,
+   "source": "studio-events.json",
+   "link": null
+  },
+  {
+   "date": "2026-10-29",
+   "feed": "content",
+   "kind": "Milestone",
+   "title": "The 203-decisions walk \u2014 203 items ruled in one day",
+   "status": "done",
+   "detail": "Brad's audit/reboot walk: 99 keep \u00b7 40 fix \u00b7 12 retire \u00b7 52 questions. The day the 203 article came from.",
+   "amount_label": null,
+   "attention": false,
+   "source": "studio-events.json",
+   "link": null
+  },
+  {
+   "date": "2026-10-29",
+   "feed": "content",
+   "kind": "Article echo",
+   "title": "The People Who Can't Let Go \u2014 echo",
+   "status": "eye",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "social-board.json beats",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Junipero Post 3 \u2014 Facebook",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Junipero Post 3 \u2014 Instagram",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Junipero Post 3 \u2014 Threads",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Junipero Post 3 \u2014 X",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "feed": "social",
+   "kind": "Milestone",
+   "title": "Mention monitoring went live",
+   "status": "live",
+   "detail": "Fast tier sweeps every 15 minutes; nightly netcast 9:05 PM. Brad's blind test is the open check.",
+   "amount_label": null,
+   "attention": false,
+   "source": "studio-events.json",
+   "link": null
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "content",
+   "kind": "Article",
+   "title": "203 Decisions in One Day \u2014 published",
+   "status": "live",
+   "detail": "On the website now.",
+   "amount_label": null,
+   "attention": false,
+   "source": "articles/views.json",
+   "link": {
+    "url": "https://frederickstudios.com/articles/203-decisions-in-one-day/"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "content",
+   "kind": "Homepage",
+   "title": "Halloween dressing \u2014 live on the homepage",
+   "status": "live",
+   "detail": "The studio after dark: the homepage dressed for Halloween, Oct 31 only.",
+   "amount_label": null,
+   "attention": false,
+   "source": "studio-events.json",
+   "link": null
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "content",
+   "kind": "Teardown",
+   "title": "Halloween teardown \u2014 11:50 PM",
+   "status": "scheduled",
+   "detail": "The dressing comes down automatically at 23:50 PT tonight; the everyday homepage returns.",
+   "amount_label": null,
+   "attention": false,
+   "source": "studio-events.json",
+   "link": null
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "money",
+   "kind": "Planned",
+   "title": "Rely Home Internet (T-Mobile trial)",
+   "status": "planned",
+   "detail": "Decision/planned item \u2014 see Money Board.",
+   "amount_label": "+$35/mo if it lands",
+   "attention": false,
+   "source": "tally-ledger.json planned",
+   "link": {
+    "panel": "p-money"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "203 Decisions in One Day \u2014 Facebook",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "203 Decisions in One Day \u2014 Instagram",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "203 Decisions in One Day \u2014 Threads (part 1)",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "203 Decisions in One Day \u2014 Threads (part 2, chained)",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "203 Decisions in One Day \u2014 X (post 1)",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "203 Decisions in One Day \u2014 X (post 2, article link)",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Happy Halloween \u2014 Facebook",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Happy Halloween \u2014 Instagram",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Happy Halloween \u2014 Threads",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Happy Halloween \u2014 X (image post)",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Happy Halloween \u2014 X (write-up post)",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "Amazon Prime \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "Gemini \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "Hostinger VPS + daily backups \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "Microsoft Xbox \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Social post",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Social post",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Social post",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Social post",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "feed": "social",
+   "kind": "Post",
+   "title": "Social post",
+   "status": "published",
+   "detail": "",
+   "amount_label": null,
+   "attention": false,
+   "source": "publishing-queue.json (history)",
+   "link": {
+    "panel": "p-social"
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "feed": "content",
+   "kind": "Article",
+   "title": "The Alibi",
+   "status": "scheduled",
+   "detail": "On the article campaign cadence.",
+   "amount_label": null,
+   "attention": false,
+   "source": "writing-desk/article-index.md",
+   "link": {
+    "panel": "p-news",
+    "scroll": "#cQueue"
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "feed": "money",
+   "kind": "Due",
+   "title": "Rent due",
+   "status": "due",
+   "detail": "Per Brad's housing agreement ($1,500 by the 3rd, Zelle).",
+   "amount_label": "$1,500",
+   "attention": true,
+   "source": "housing agreement",
+   "link": null
+  },
+  {
+   "date": "2026-11-05",
+   "feed": "content",
+   "kind": "Article",
+   "title": "Rulebook",
+   "status": "scheduled",
+   "detail": "On the article campaign cadence.",
+   "amount_label": null,
+   "attention": false,
+   "source": "writing-desk/article-index.md",
+   "link": {
+    "panel": "p-news",
+    "scroll": "#cQueue"
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "feed": "video",
+   "kind": "Video",
+   "title": "Film: \"Two Ways to Raise a Mind\"",
+   "status": "scheduled",
+   "detail": "On the article campaign cadence.",
+   "amount_label": null,
+   "attention": false,
+   "source": "writing-desk/article-index.md",
+   "link": {
+    "panel": "p-films"
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "T-Mobile \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "feed": "content",
+   "kind": "Article",
+   "title": "The Pair",
+   "status": "scheduled",
+   "detail": "On the article campaign cadence.",
+   "amount_label": null,
+   "attention": false,
+   "source": "writing-desk/article-index.md",
+   "link": {
+    "panel": "p-news",
+    "scroll": "#cQueue"
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "feed": "money",
+   "kind": "Due",
+   "title": "DMARC step-up checkpoint",
+   "status": "due",
+   "detail": "Brad's Oct 29 sequence: if the DMARC aggregate reports are clean, DMARC moves to p=quarantine and SPF tightens to -all. Any unknown legitimate sender stops it \u2014 no edits, report to",
+   "amount_label": null,
+   "attention": true,
+   "source": "ops.json deadlines",
+   "link": {
+    "panel": "p-ops"
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "feed": "content",
+   "kind": "Article",
+   "title": "The Close (Version A, founder register, copy-ready packet to Brad's hand)",
+   "status": "scheduled",
+   "detail": "On the article campaign cadence.",
+   "amount_label": null,
+   "attention": false,
+   "source": "writing-desk/article-index.md",
+   "link": {
+    "panel": "p-news",
+    "scroll": "#cQueue"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "feed": "money",
+   "kind": "Due",
+   "title": "VPS (KVM) renewal",
+   "status": "due",
+   "detail": "The studio VPS renews Nov 21, 2026 (Sloane's date, governs \u2014 supersedes the stale Oct 21 line). Separate clock: Hostinger hosting expires Dec 7, account kill Jan 1, 2027.",
+   "amount_label": null,
+   "attention": false,
+   "source": "ops.json deadlines",
+   "link": {
+    "panel": "p-ops"
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "feed": "money",
+   "kind": "Planned",
+   "title": "Twilio phone upgrade (2 numbers + usage)",
+   "status": "planned",
+   "detail": "Decision/planned item \u2014 see Money Board.",
+   "amount_label": "+$5/mo if it lands",
+   "attention": false,
+   "source": "tally-ledger.json planned",
+   "link": {
+    "panel": "p-money"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "feed": "money",
+   "kind": "Due",
+   "title": "Hostinger exit \u2014 readiness target",
+   "status": "due",
+   "detail": "Studio mail FLIPPED Nov 2 \u2014 MX/SPF/DKIM/DMARC live on the VPS, both mailboxes' content copied and verified, intake torn down, flip closed. Remaining Hostinger clock: hosting expire",
+   "amount_label": null,
+   "attention": false,
+   "source": "ops.json deadlines",
+   "link": {
+    "panel": "p-ops"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "feed": "money",
+   "kind": "Due",
+   "title": "Rent due",
+   "status": "due",
+   "detail": "Per Brad's housing agreement ($1,500 by the 3rd, Zelle).",
+   "amount_label": "$1,500",
+   "attention": true,
+   "source": "housing agreement",
+   "link": null
+  },
+  {
+   "date": "2026-12-07",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "Website hosting (frederickstudios.com) \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  },
+  {
+   "date": "2027-01-23",
+   "feed": "money",
+   "kind": "Planned",
+   "title": "Discord Nitro (trial conversion)",
+   "status": "planned",
+   "detail": "Decision/planned item \u2014 see Money Board.",
+   "amount_label": "+$10/mo if it lands",
+   "attention": false,
+   "source": "tally-ledger.json planned",
+   "link": {
+    "panel": "p-money"
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "feed": "money",
+   "kind": "Planned",
+   "title": "Shopify POS Pro",
+   "status": "planned",
+   "detail": "Decision/planned item \u2014 see Money Board.",
+   "amount_label": "+$89/mo if it lands",
+   "attention": false,
+   "source": "tally-ledger.json planned",
+   "link": {
+    "panel": "p-money"
+   }
+  },
+  {
+   "date": "2027-01-25",
+   "feed": "money",
+   "kind": "Planned",
+   "title": "Shopify Basic step-up ($1 -> ~$39)",
+   "status": "planned",
+   "detail": "Decision/planned item \u2014 see Money Board.",
+   "amount_label": "+$38/mo if it lands",
+   "attention": false,
+   "source": "tally-ledger.json planned",
+   "link": {
+    "panel": "p-money"
+   }
+  },
+  {
+   "date": "2027-01-25",
+   "feed": "money",
+   "kind": "Subscription",
+   "title": "Shopify Basic \u2014 date in its registry note",
+   "status": "due",
+   "detail": "Date taken from the subscription's own registry detail; the registry carries no renewal-day field.",
+   "amount_label": null,
+   "attention": false,
+   "source": "tally-ledger.json subscriptions",
+   "link": {
+    "panel": "p-tally"
+   }
+  }
+ ],
+ "undated_video": [
+  {
+   "title": "Launch video \u2014 first cut",
+   "status": "awaiting-review",
+   "version": "v1",
+   "link": {
+    "panel": "p-films"
+   }
+  },
+  {
+   "title": "Frederick Studios brand film",
+   "status": "awaiting-review",
+   "version": "draft",
+   "link": {
+    "panel": "p-films"
+   }
+  },
+  {
+   "title": "Law 8 supplement",
+   "status": "planned",
+   "version": "pending",
+   "link": {
+    "panel": "p-films"
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "curated_by": "the Frederick Studios team",
+    "note": "The ten best AI-learning resources \u2014 curated through the SMB lens (Brad, 2026-09-27): practical, beginner-friendly, small-biz-relevant. Re-verified 2026-11-01: 9 of 10 return HTTP 200 to a plain check; LinkedIn Learning (rank 6) returns 999, its standard bot-block (same class as SCORE's 403 last cycle) \u2014 the page is live for humans. No swaps proposed this cycle.",
+    "updated": "2026-11-01"
+  },
+  "sites": [
+    {
+      "blurb": "Google's own beginner course \u2014 practical AI skills for everyday work, zero experience needed, certificate included.",
+      "name": "Google AI Essentials",
+      "rank": 1,
+      "url": "https://grow.google/ai-essentials/",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Andrew Ng's classic non-technical course \u2014 what AI can and can't do, plus how to spot opportunities in your own business.",
+      "name": "AI For Everyone (Andrew Ng)",
+      "rank": 2,
+      "url": "https://www.coursera.org/learn/ai-for-everyone",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Free university-built intro from the University of Helsinki \u2014 2M+ learners, no math or coding required.",
+      "name": "Elements of AI",
+      "rank": 3,
+      "url": "https://www.elementsofai.com/",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Free courses straight from the makers of ChatGPT \u2014 hands-on tracks like ChatGPT at Work, built for non-technical users.",
+      "name": "OpenAI Academy",
+      "rank": 4,
+      "url": "https://academy.openai.com/",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Free HubSpot course on using AI in marketing \u2014 prompts, personalization, and campaign tools a small business can use Monday morning.",
+      "name": "HubSpot Academy: AI for Marketers",
+      "rank": 5,
+      "url": "https://academy.hubspot.com/courses/AI-for-Marketers",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Free Microsoft + LinkedIn path \u2014 core generative-AI concepts, Copilot productivity, and responsible AI, with a shareable certificate.",
+      "name": "Career Essentials in Generative AI",
+      "rank": 6,
+      "url": "https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "The U.S. Chamber's free small-business AI training hub \u2014 self-paced courses and practical guides, no tech background required.",
+      "name": "U.S. Chamber: AI Training for Small Business",
+      "rank": 7,
+      "url": "https://www.uschamber.com/co/start/strategy/ai-training-guide-small-business",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Free SBA-backed mentoring network's AI playbook \u2014 practical sessions on using AI to grow a small business.",
+      "name": "SCORE: How to Use AI for Your Small Business",
+      "rank": 8,
+      "url": "https://www.score.org/headline/how-use-ai-your-small-business",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Free courses from Anthropic (the Claude team) \u2014 AI fluency, what models can and can't do, and human-agent teamwork.",
+      "name": "Anthropic Academy",
+      "rank": 9,
+      "url": "https://www.anthropic.com/learn",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Microsoft's AI learning hub with a dedicated business-user track \u2014 role-based paths from first steps to leading AI adoption.",
+      "name": "Microsoft Learn: AI Learning Hub",
+      "rank": 10,
+      "url": "https://learn.microsoft.com/en-us/ai",
+      "last_checked": "2026-11-01"
+    }
+  ]
+}

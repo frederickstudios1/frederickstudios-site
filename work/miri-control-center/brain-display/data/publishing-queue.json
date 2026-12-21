@@ -1,0 +1,1170 @@
+{
+ "items": [],
+ "meta": {
+  "note": "Seed for the on-device publishing queue. Items carry Buffer's outcomes after the Oct 29 reconciliation; the queue below is only genuinely upcoming, undecided work.",
+  "source": "Buffer read-back 2026-10-16 (Juno queue verification) + data/social-board.json verbatim copy",
+  "updated": "2026-10-16",
+  "reconciled": "2026-10-29: all 16 items reconciled against a READ-ONLY Buffer read-back and moved to history with their true outcomes (12 published, 3 failed in Buffer, 1 not found in Buffer = outcome-unverified). The actionable queue is honestly empty. Buffer itself was not modified."
+ },
+ "history": [
+  {
+   "id": "buf-6ad29e1c1694d771d50a8c00",
+   "topic": "general",
+   "mode": "share",
+   "title": "Business Malls of America is live \u2014 Facebook",
+   "summary": "Business Malls of America is live \u2014 at its own address.\n\nThe campus site we built for Business Development Associates: three interconnected glass domes for offices, gathering, and dining. It had a home on our site while it got on its feet. Now it stands on its own.\n\nIt's live: https://businessmallsofamerica.com",
+   "source_url": "https://businessmallsofamerica.com",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/bma-live-card.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [],
+   "sent_channels": [
+    "facebook"
+   ],
+   "post_links": {
+    "facebook": {
+     "ok": true,
+     "url": "https://www.facebook.com/122301867188174400/posts/122302498544174400"
+    }
+   },
+   "scheduled_for": "2026-10-17T12:00:00-07:00",
+   "caption_final": "Business Malls of America is live \u2014 at its own address.\n\nThe campus site we built for Business Development Associates: three interconnected glass domes for offices, gathering, and dining. It had a home on our site while it got on its feet. Now it stands on its own.\n\nIt's live: https://businessmallsofamerica.com",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Facebook",
+   "buffer_post_id": "6ad29e1c1694d771d50a8c00",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-17T19:00:00.000Z",
+   "post_url": "https://www.facebook.com/122301867188174400/posts/122302498544174400"
+  },
+  {
+   "id": "buf-6ad29e1d52adf2bfae632333",
+   "topic": "general",
+   "mode": "share",
+   "title": "Business Malls of America is live \u2014 Instagram",
+   "summary": "Our first baby has its own address now.\n\nBusiness Malls of America \u2014 the campus site we built for Business Development Associates \u2014 is live at businessmallsofamerica.com. Three glass domes, one new way to work, day or dusk.\n\nGo take the tour.\n\n#SmallBusiness #WebDesign #FrederickStudios",
+   "source_url": "https://businessmallsofamerica.com",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/bma-live-card.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [
+    "buffer_ig"
+   ],
+   "sent_channels": [
+    "instagram"
+   ],
+   "post_links": {
+    "instagram": {
+     "ok": true,
+     "url": "https://www.instagram.com/p/Demz4bAFETS/"
+    }
+   },
+   "scheduled_for": "2026-10-17T12:00:00-07:00",
+   "caption_final": "Our first baby has its own address now.\n\nBusiness Malls of America \u2014 the campus site we built for Business Development Associates \u2014 is live at businessmallsofamerica.com. Three glass domes, one new way to work, day or dusk.\n\nGo take the tour.\n\n#SmallBusiness #WebDesign #FrederickStudios",
+   "ig_url": "https://www.instagram.com/p/Demz4bAFETS/",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Instagram",
+   "buffer_post_id": "6ad29e1d52adf2bfae632333",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-17T19:00:00.000Z",
+   "post_url": "https://www.instagram.com/p/Demz4bAFETS/"
+  },
+  {
+   "id": "buf-6ad29e1e8ac6cfe5441b593b",
+   "topic": "general",
+   "mode": "share",
+   "title": "Business Malls of America is live \u2014 X",
+   "summary": "A site we built just got its own front door. Business Malls of America is live at https://businessmallsofamerica.com \u2014 three glass domes, one new way to work. Go take the tour.",
+   "source_url": "https://businessmallsofamerica.com",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/bma-live-card.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [
+    "buffer_x"
+   ],
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/2024602116380344320/status/2111532822812848374"
+    }
+   },
+   "scheduled_for": "2026-10-17T12:00:00-07:00",
+   "caption_final": "A site we built just got its own front door. Business Malls of America is live at https://businessmallsofamerica.com \u2014 three glass domes, one new way to work. Go take the tour.",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "X",
+   "buffer_post_id": "6ad29e1e8ac6cfe5441b593b",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-17T19:00:00.000Z",
+   "post_url": "https://x.com/2024602116380344320/status/2111532822812848374"
+  },
+  {
+   "id": "buf-6ad29e17c34368e4b095c695",
+   "topic": "general",
+   "mode": "share",
+   "title": "Tonight We Went Live \u2014 one-week echo \u2014 Facebook",
+   "summary": "One week live.\n\nThe part of launch night nobody puts in the recap: we built this site the way we build client sites \u2014 one standard, no owner's discount, no corner cut because nobody would see it.\n\nIf you run a small business and your website is the one thing you keep apologizing for, this story is yours too.\nhttps://frederickstudios.com/articles/tonight-we-went-live/?utm_source=facebook&utm_medium=social&utm_campaign=articles-launch&utm_content=tonight-we-went-live-echo-post",
+   "source_url": "https://frederickstudios.com/articles/tonight-we-went-live/",
+   "media_type": "image",
+   "image_url": "media/board/a1-tile-tonight-we-went-live.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [],
+   "sent_channels": [
+    "facebook"
+   ],
+   "post_links": {
+    "facebook": {
+     "ok": true,
+     "url": "https://www.facebook.com/122301867188174400/posts/122302797134174400"
+    }
+   },
+   "scheduled_for": "2026-10-20T09:00:00-07:00",
+   "caption_final": "One week live.\n\nThe part of launch night nobody puts in the recap: we built this site the way we build client sites \u2014 one standard, no owner's discount, no corner cut because nobody would see it.\n\nIf you run a small business and your website is the one thing you keep apologizing for, this story is yours too.\nhttps://frederickstudios.com/articles/tonight-we-went-live/?utm_source=facebook&utm_medium=social&utm_campaign=articles-launch&utm_content=tonight-we-went-live-echo-post",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Facebook",
+   "buffer_post_id": "6ad29e17c34368e4b095c695",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-19T19:00:00.000Z",
+   "post_url": "https://www.facebook.com/122301867188174400/posts/122302797134174400"
+  },
+  {
+   "id": "buf-6ad29e181694d771d50a8b99",
+   "topic": "general",
+   "mode": "share",
+   "title": "Tonight We Went Live \u2014 one-week echo \u2014 X",
+   "summary": "One week since we went live. No soft launch, no quiet fixes after the fact \u2014 the site we sell is the site we run. If you missed the story of how it got built: https://frederickstudios.com/articles/tonight-we-went-live/?utm_source=x&utm_medium=social&utm_campaign=articles-launch&utm_content=tonight-we-went-live-echo-post",
+   "source_url": "https://frederickstudios.com/articles/tonight-we-went-live/",
+   "media_type": "image",
+   "image_url": "media/board/a1-tile-tonight-we-went-live.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [
+    "buffer_x"
+   ],
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/2024602116380344320/status/2112257992213004484"
+    }
+   },
+   "scheduled_for": "2026-10-20T09:00:00-07:00",
+   "caption_final": "One week since we went live. No soft launch, no quiet fixes after the fact \u2014 the site we sell is the site we run. If you missed the story of how it got built: https://frederickstudios.com/articles/tonight-we-went-live/?utm_source=x&utm_medium=social&utm_campaign=articles-launch&utm_content=tonight-we-went-live-echo-post",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "X",
+   "buffer_post_id": "6ad29e181694d771d50a8b99",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-19T19:00:00.000Z",
+   "post_url": "https://x.com/2024602116380344320/status/2112257992213004484"
+  },
+  {
+   "id": "buf-6ad29e1987c49357709cbac4",
+   "topic": "general",
+   "mode": "share",
+   "title": "The Gimmick Trap \u2014 article launch \u2014 Instagram",
+   "summary": "A hamburger made of solid gold, worth about $15,000. A real stunt. Real headlines.\n\nAnd 48 hours later, everybody went back to buying lunch where they always buy lunch.\n\nThat's the gimmick trap \u2014 and small businesses fall for a version of it every day. What actually brings customers back isn't a stunt. It's being findable, fast, honest, and consistent.\n\nNew article at the link in bio. The short version is in today's Story.\n\n#SmallBusiness #Marketing #LocalBusiness #MinnesotaBusiness #FrederickStudios",
+   "source_url": "https://frederickstudios.com/articles/the-gimmick-trap/",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/a3-tile-the-gimmick-trap.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [
+    "buffer_ig"
+   ],
+   "sent_channels": [
+    "instagram"
+   ],
+   "post_links": {
+    "instagram": {
+     "ok": true,
+     "url": "https://www.instagram.com/p/DeuiaiaFHJy/"
+    }
+   },
+   "scheduled_for": "2026-10-20T12:00:00-07:00",
+   "caption_final": "A hamburger made of solid gold, worth about $15,000. A real stunt. Real headlines.\n\nAnd 48 hours later, everybody went back to buying lunch where they always buy lunch.\n\nThat's the gimmick trap \u2014 and small businesses fall for a version of it every day. What actually brings customers back isn't a stunt. It's being findable, fast, honest, and consistent.\n\nNew article at the link in bio. The short version is in today's Story.\n\n#SmallBusiness #Marketing #LocalBusiness #MinnesotaBusiness #FrederickStudios",
+   "ig_url": "https://www.instagram.com/p/DeuiaiaFHJy/",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Instagram",
+   "buffer_post_id": "6ad29e1987c49357709cbac4",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-20T19:00:00.000Z",
+   "post_url": "https://www.instagram.com/p/DeuiaiaFHJy/"
+  },
+  {
+   "id": "buf-6ad29e1ac34368e4b095c6e1",
+   "topic": "general",
+   "mode": "share",
+   "title": "The Gimmick Trap \u2014 article launch \u2014 X",
+   "summary": "A solid-gold burger gets headlines. It doesn't get regulars. Stunts buy 48 hours of attention \u2014 here's what actually brings customers back through your door: https://frederickstudios.com/articles/the-gimmick-trap/?utm_source=x&utm_medium=social&utm_campaign=articles-launch&utm_content=the-gimmick-trap-launch-post",
+   "source_url": "https://frederickstudios.com/articles/the-gimmick-trap/",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/a3-tile-the-gimmick-trap.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [
+    "buffer_x"
+   ],
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/2024602116380344320/status/2112620393408131087"
+    }
+   },
+   "scheduled_for": "2026-10-20T12:00:00-07:00",
+   "caption_final": "A solid-gold burger gets headlines. It doesn't get regulars. Stunts buy 48 hours of attention \u2014 here's what actually brings customers back through your door: https://frederickstudios.com/articles/the-gimmick-trap/?utm_source=x&utm_medium=social&utm_campaign=articles-launch&utm_content=the-gimmick-trap-launch-post",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "X",
+   "buffer_post_id": "6ad29e1ac34368e4b095c6e1",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-20T19:00:00.000Z",
+   "post_url": "https://x.com/2024602116380344320/status/2112620393408131087"
+  },
+  {
+   "id": "buf-6ad29e1b1694d771d50a8bd7",
+   "topic": "general",
+   "mode": "share",
+   "title": "The Gimmick Trap \u2014 article launch \u2014 Facebook",
+   "summary": "A few years back, a major fast-food chain made national news with a hamburger made of solid gold \u2014 worth about $15,000, given away for the headlines.\n\nIt worked. For about 48 hours. Then everybody went back to buying lunch wherever they were already buying lunch.\n\nThat's the gimmick trap, and small businesses get sold their own version of the gold burger every day. Stunts buy attention. They don't buy regulars.\n\nWhat does? Being findable, fast, honest, and consistent. The unglamorous stuff. We broke it down:\nhttps://frederickstudios.com/articles/the-gimmick-trap/?utm_source=facebook&utm_medium=social&utm_campaign=articles-launch&utm_content=the-gimmick-trap-launch-post",
+   "source_url": "https://frederickstudios.com/articles/the-gimmick-trap/",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/a3-tile-the-gimmick-trap.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [],
+   "sent_channels": [
+    "facebook"
+   ],
+   "post_links": {
+    "facebook": {
+     "ok": true,
+     "url": "https://www.facebook.com/122301867188174400/posts/122302928768174400"
+    }
+   },
+   "scheduled_for": "2026-10-20T12:00:00-07:00",
+   "caption_final": "A few years back, a major fast-food chain made national news with a hamburger made of solid gold \u2014 worth about $15,000, given away for the headlines.\n\nIt worked. For about 48 hours. Then everybody went back to buying lunch wherever they were already buying lunch.\n\nThat's the gimmick trap, and small businesses get sold their own version of the gold burger every day. Stunts buy attention. They don't buy regulars.\n\nWhat does? Being findable, fast, honest, and consistent. The unglamorous stuff. We broke it down:\nhttps://frederickstudios.com/articles/the-gimmick-trap/?utm_source=facebook&utm_medium=social&utm_campaign=articles-launch&utm_content=the-gimmick-trap-launch-post",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Facebook",
+   "buffer_post_id": "6ad29e1b1694d771d50a8bd7",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-20T19:00:00.000Z",
+   "post_url": "https://www.facebook.com/122301867188174400/posts/122302928768174400"
+  },
+  {
+   "id": "buf-6acd87195229b40e868bbca0",
+   "topic": "general",
+   "mode": "share",
+   "title": "The People Who Can't Let Go \u2014 article launch \u2014 Instagram",
+   "summary": "Forty minutes. That's how long she spent reading a document a machine wrote in nine seconds. It was fine at minute three.\n\nEveryone asks what AI tools can do. Almost nobody asks what they reveal about us.\n\nOur founder, Brad Frederick, on the six postures people take toward AI \u2014 the Gatekeeper, the Collaborator, the Vending Machine, the Impostor, the Skeptic, the Abdicator \u2014 and the one axis that actually separates them.\n\nLink in bio.\n\n#AI #SmallBusiness #Leadership #StudioMind #FrederickStudios",
+   "source_url": "https://frederickstudios.com/articles/the-people-who-cant-let-go/",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/a4-carousel-s1-cover.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [
+    "buffer_ig"
+   ],
+   "sent_channels": [
+    "instagram"
+   ],
+   "post_links": {
+    "instagram": {
+     "ok": true,
+     "url": "https://www.instagram.com/p/DezsYsrmD8l/"
+    }
+   },
+   "scheduled_for": "2026-10-22T12:00:00-07:00",
+   "caption_final": "Forty minutes. That's how long she spent reading a document a machine wrote in nine seconds. It was fine at minute three.\n\nEveryone asks what AI tools can do. Almost nobody asks what they reveal about us.\n\nOur founder, Brad Frederick, on the six postures people take toward AI \u2014 the Gatekeeper, the Collaborator, the Vending Machine, the Impostor, the Skeptic, the Abdicator \u2014 and the one axis that actually separates them.\n\nLink in bio.\n\n#AI #SmallBusiness #Leadership #StudioMind #FrederickStudios",
+   "ig_url": "https://www.instagram.com/p/DezsYsrmD8l/",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Instagram",
+   "buffer_post_id": "6acd87195229b40e868bbca0",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-22T19:00:00.000Z",
+   "post_url": "https://www.instagram.com/p/DezsYsrmD8l/"
+  },
+  {
+   "id": "buf-6acd87145462be2e902f49d9",
+   "topic": "general",
+   "mode": "share",
+   "title": "The People Who Can't Let Go \u2014 article launch \u2014 X",
+   "summary": "She spent 40 minutes reading a document a machine wrote in 9 seconds. It was fine at minute three. The six ways people work with AI \u2014 and the one axis that separates them: https://frederickstudios.com/articles/the-people-who-cant-let-go/?utm_source=x&utm_medium=social&utm_campaign=articles-launch&utm_content=the-people-who-cant-let-go-launch-post",
+   "source_url": "https://frederickstudios.com/articles/the-people-who-cant-let-go/",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/a4-carousel-s1-cover.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [
+    "buffer_x"
+   ],
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/2024602116380344320/status/2113345548266750163"
+    }
+   },
+   "scheduled_for": "2026-10-22T12:00:00-07:00",
+   "caption_final": "She spent 40 minutes reading a document a machine wrote in 9 seconds. It was fine at minute three. The six ways people work with AI \u2014 and the one axis that separates them: https://frederickstudios.com/articles/the-people-who-cant-let-go/?utm_source=x&utm_medium=social&utm_campaign=articles-launch&utm_content=the-people-who-cant-let-go-launch-post",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "X",
+   "buffer_post_id": "6acd87145462be2e902f49d9",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-22T19:00:00.000Z",
+   "post_url": "https://x.com/2024602116380344320/status/2113345548266750163"
+  },
+  {
+   "id": "buf-6ad29f221694d771d50af761",
+   "topic": "general",
+   "mode": "share",
+   "title": "The People Who Can't Let Go \u2014 article launch \u2014 Facebook",
+   "summary": "Forty minutes. That's how long she spent reading a document a machine wrote in nine seconds. It was fine at minute three. She kept going because if it's wrong, the machine doesn't take the blame. She does.\n\nIn two years of working with AI every single day, our founder Brad Frederick has watched smart people get wildly different results from the same tools \u2014 and the difference was never technical skill. It was posture.\n\nThe Gatekeeper. The Collaborator. The Vending Machine. The Impostor. The Skeptic. The Abdicator. Six ways people work with AI, and the one axis that separates them:\nhttps://frederickstudios.com/articles/the-people-who-cant-let-go/?utm_source=facebook&utm_medium=social&utm_campaign=articles-launch&utm_content=the-people-who-cant-let-go-launch-post",
+   "source_url": "https://frederickstudios.com/articles/the-people-who-cant-let-go/",
+   "media_type": "image",
+   "image_url": "https://frederickstudios.com/assets/social/a4-carousel-s1-cover.jpg",
+   "image_data": "",
+   "video_url": "",
+   "status": "failed",
+   "destinations": [],
+   "sent_channels": [],
+   "post_links": {},
+   "scheduled_for": "2026-10-22T12:00:00-07:00",
+   "caption_final": "Forty minutes. That's how long she spent reading a document a machine wrote in nine seconds. It was fine at minute three. She kept going because if it's wrong, the machine doesn't take the blame. She does.\n\nIn two years of working with AI every single day, our founder Brad Frederick has watched smart people get wildly different results from the same tools \u2014 and the difference was never technical skill. It was posture.\n\nThe Gatekeeper. The Collaborator. The Vending Machine. The Impostor. The Skeptic. The Abdicator. Six ways people work with AI, and the one axis that separates them:\nhttps://frederickstudios.com/articles/the-people-who-cant-let-go/?utm_source=facebook&utm_medium=social&utm_campaign=articles-launch&utm_content=the-people-who-cant-let-go-launch-post",
+   "ig_url": "",
+   "fail_reason": "Buffer returned an error at send time \u2014 not published (read-back Oct 29).",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Facebook",
+   "buffer_post_id": "6ad29f221694d771d50af761",
+   "buffer_state": "error \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-22T19:00:00.000Z"
+  },
+  {
+   "id": "buf-6ad2a14e8ac6cfe5441c4080",
+   "topic": "general",
+   "mode": "share",
+   "title": "One Night. Two Websites. \u2014 video \u2014 Facebook",
+   "summary": "One launch wasn't enough \u2014 so we filmed it.\n\nThe same night our own site went live, so did Business Malls of America \u2014 a client project that went from zero to live before the night was out. Three glass domes, a day-and-dusk experience, a front door built to be experienced, not just visited.\n\nTwo websites. One night. That's the standard leaving the building.\n\nRead the story: https://frederickstudios.com/work/business-malls-of-america/?utm_source=facebook&utm_medium=social&utm_campaign=site-launch&utm_content=twin-launch-film",
+   "source_url": "https://frederickstudios.com/work/business-malls-of-america/",
+   "media_type": "video",
+   "image_url": "",
+   "image_data": "",
+   "video_url": "https://frederickstudios.com/assets/social/video-2-twin-launch-vertical.mp4",
+   "status": "outcome-unverified",
+   "destinations": [],
+   "sent_channels": [],
+   "post_links": {},
+   "scheduled_for": "2026-10-23T12:00:00-07:00",
+   "caption_final": "One launch wasn't enough \u2014 so we filmed it.\n\nThe same night our own site went live, so did Business Malls of America \u2014 a client project that went from zero to live before the night was out. Three glass domes, a day-and-dusk experience, a front door built to be experienced, not just visited.\n\nTwo websites. One night. That's the standard leaving the building.\n\nRead the story: https://frederickstudios.com/work/business-malls-of-america/?utm_source=facebook&utm_medium=social&utm_campaign=site-launch&utm_content=twin-launch-film",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Facebook",
+   "buffer_post_id": "6ad2a14e8ac6cfe5441c4080",
+   "buffer_state": "not found in Buffer \u2014 read-back Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "outcome_note": "Not found in Buffer on the Oct 29 read-back (direct ID lookup + channel listings) \u2014 whether it ever published cannot be settled from Buffer. Its Instagram and X siblings both errored."
+  },
+  {
+   "id": "buf-6ad2a14bc34368e4b096e7a1",
+   "topic": "general",
+   "mode": "share",
+   "title": "One Night. Two Websites. \u2014 video \u2014 Instagram",
+   "summary": "ONE NIGHT. TWO WEBSITES.\n\nOurs went live \u2014 and so did our client's. Business Malls of America: zero to live, the same night we launched our own front door. This is the film of that night.\n\nProof, not promises. Both stories are at the link in our bio.\n\n#SmallBusiness #WebDesign #MinnesotaBusiness #StudioLife #FrederickStudios",
+   "source_url": "https://frederickstudios.com/work/business-malls-of-america/",
+   "media_type": "video",
+   "image_url": "",
+   "image_data": "",
+   "video_url": "https://frederickstudios.com/assets/social/video-2-twin-launch-vertical.mp4",
+   "status": "failed",
+   "destinations": [
+    "buffer_ig"
+   ],
+   "sent_channels": [],
+   "post_links": {},
+   "scheduled_for": "2026-10-23T12:00:00-07:00",
+   "caption_final": "ONE NIGHT. TWO WEBSITES.\n\nOurs went live \u2014 and so did our client's. Business Malls of America: zero to live, the same night we launched our own front door. This is the film of that night.\n\nProof, not promises. Both stories are at the link in our bio.\n\n#SmallBusiness #WebDesign #MinnesotaBusiness #StudioLife #FrederickStudios",
+   "ig_url": "",
+   "fail_reason": "Buffer returned an error at send time \u2014 not published (read-back Oct 29).",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Instagram",
+   "buffer_post_id": "6ad2a14bc34368e4b096e7a1",
+   "buffer_state": "error \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-23T19:00:00.000Z"
+  },
+  {
+   "id": "buf-6ad2a14d52adf2bfae64281a",
+   "topic": "general",
+   "mode": "share",
+   "title": "One Night. Two Websites. \u2014 video \u2014 X",
+   "summary": "One night. Two websites. Ours \u2014 and our client's, zero to live before the night was out. We filmed launch night: https://frederickstudios.com/work/business-malls-of-america/?utm_source=x&utm_medium=social&utm_campaign=site-launch&utm_content=twin-launch-film",
+   "source_url": "https://frederickstudios.com/work/business-malls-of-america/",
+   "media_type": "video",
+   "image_url": "",
+   "image_data": "",
+   "video_url": "https://frederickstudios.com/assets/social/video-2-twin-launch-vertical.mp4",
+   "status": "failed",
+   "destinations": [
+    "buffer_x"
+   ],
+   "sent_channels": [],
+   "post_links": {},
+   "scheduled_for": "2026-10-23T12:00:00-07:00",
+   "caption_final": "One night. Two websites. Ours \u2014 and our client's, zero to live before the night was out. We filmed launch night: https://frederickstudios.com/work/business-malls-of-america/?utm_source=x&utm_medium=social&utm_campaign=site-launch&utm_content=twin-launch-film",
+   "ig_url": "",
+   "fail_reason": "Buffer returned an error at send time \u2014 not published (read-back Oct 29).",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "X",
+   "buffer_post_id": "6ad2a14d52adf2bfae64281a",
+   "buffer_state": "error \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-23T19:00:00.000Z"
+  },
+  {
+   "id": "buf-6ad29f231c7e49ea4c26e80b",
+   "topic": "general",
+   "mode": "share",
+   "title": "What Actually Matters \u2014 echo \u2014 Facebook",
+   "summary": "The phone test, one more time \u2014 because the most common failure we see is a phone number that takes four taps to reach.\n\nThe fix takes ten minutes and costs nothing: make the number tappable, and put it where a thumb already is.\n\nThe full three-point checklist is still here:\nhttps://frederickstudios.com/articles/what-actually-matters/?utm_source=facebook&utm_medium=social&utm_campaign=articles-launch&utm_content=what-actually-matters-echo-post",
+   "source_url": "https://frederickstudios.com/articles/what-actually-matters/",
+   "media_type": "image",
+   "image_url": "",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [],
+   "sent_channels": [
+    "facebook"
+   ],
+   "post_links": {
+    "facebook": {
+     "ok": true,
+     "url": "https://www.facebook.com/122301867188174400/posts/122303497142174400"
+    }
+   },
+   "scheduled_for": "2026-10-22T09:00:00-07:00",
+   "caption_final": "The phone test, one more time \u2014 because the most common failure we see is a phone number that takes four taps to reach.\n\nThe fix takes ten minutes and costs nothing: make the number tappable, and put it where a thumb already is.\n\nThe full three-point checklist is still here:\nhttps://frederickstudios.com/articles/what-actually-matters/?utm_source=facebook&utm_medium=social&utm_campaign=articles-launch&utm_content=what-actually-matters-echo-post",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "Facebook",
+   "buffer_post_id": "6ad29f231c7e49ea4c26e80b",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-24T19:00:00.000Z",
+   "post_url": "https://www.facebook.com/122301867188174400/posts/122303497142174400"
+  },
+  {
+   "id": "buf-6ad29f2452adf2bfae638bbc",
+   "topic": "general",
+   "mode": "share",
+   "title": "What Actually Matters \u2014 echo \u2014 X",
+   "summary": "The 10-second test: open your site on your phone, in bright light, one thumb. Try to call yourself. If that was hard, your customers think so too. The checklist: https://frederickstudios.com/articles/what-actually-matters/?utm_source=x&utm_medium=social&utm_campaign=articles-launch&utm_content=what-actually-matters-echo-post",
+   "source_url": "https://frederickstudios.com/articles/what-actually-matters/",
+   "media_type": "image",
+   "image_url": "",
+   "image_data": "",
+   "video_url": "",
+   "status": "published",
+   "destinations": [
+    "buffer_x"
+   ],
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/2024602116380344320/status/2114069932493214034"
+    }
+   },
+   "scheduled_for": "2026-10-22T09:00:00-07:00",
+   "caption_final": "The 10-second test: open your site on your phone, in bright light, one thumb. Try to call yourself. If that was hard, your customers think so too. The checklist: https://frederickstudios.com/articles/what-actually-matters/?utm_source=x&utm_medium=social&utm_campaign=articles-launch&utm_content=what-actually-matters-echo-post",
+   "ig_url": "",
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-16T23:05:00-07:00",
+   "channel": "X",
+   "buffer_post_id": "6ad29f2452adf2bfae638bbc",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 29",
+   "reconciled_at": "2026-10-29",
+   "outcome_source": "Buffer read-back (read-only), 2026-10-29",
+   "sent_at": "2026-10-24T19:00:00.000Z",
+   "post_url": "https://x.com/2024602116380344320/status/2114069932493214034"
+  },
+  {
+   "topic": "junipero",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-30T07:09:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "outcome_source": "Backfilled 2026-10-31 from Juno's verified publish receipt (daily log 2026-10-30): Post 3 fired 7:09 AM on the Oct 26 pack authority, live on all four channels.",
+   "id": "backfill-20261031-junipero-post3-instagram",
+   "title": "Junipero Post 3 \u2014 Instagram",
+   "channel": "Instagram",
+   "sent_at": "2026-10-30T14:09:00.000Z",
+   "summary": "Junipero campaign Post 3.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "instagram"
+   ],
+   "post_links": {},
+   "buffer_post_id": "",
+   "buffer_state": "",
+   "post_url": "https://www.instagram.com/p/DfHxjivgqg1/"
+  },
+  {
+   "topic": "junipero",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-30T07:09:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "outcome_source": "Backfilled 2026-10-31 from Juno's verified publish receipt (daily log 2026-10-30): Post 3 fired 7:09 AM on the Oct 26 pack authority, live on all four channels.",
+   "id": "backfill-20261031-junipero-post3-threads",
+   "title": "Junipero Post 3 \u2014 Threads",
+   "channel": "Threads",
+   "sent_at": "2026-10-30T14:09:00.000Z",
+   "summary": "Junipero campaign Post 3.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "threads"
+   ],
+   "post_links": {},
+   "buffer_post_id": "",
+   "buffer_state": "",
+   "post_url": "https://www.threads.com/@frederickstudiosmedia/post/DfHxEjYAp4A"
+  },
+  {
+   "topic": "junipero",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-30T07:09:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "outcome_source": "Backfilled 2026-10-31 from Juno's verified publish receipt (daily log 2026-10-30): Post 3 fired 7:09 AM on the Oct 26 pack authority, live on all four channels. X confirmed live via the @Brad_Studios profile in the receipt; no post permalink was captured.",
+   "id": "backfill-20261031-junipero-post3-x",
+   "title": "Junipero Post 3 \u2014 X",
+   "channel": "X",
+   "sent_at": "2026-10-30T14:09:00.000Z",
+   "summary": "Junipero campaign Post 3.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {},
+   "buffer_post_id": "",
+   "buffer_state": "",
+   "post_url": ""
+  },
+  {
+   "topic": "junipero",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-30T07:09:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "outcome_source": "Backfilled 2026-10-31 from Juno's verified publish receipt (daily log 2026-10-30): Post 3 fired 7:09 AM on the Oct 26 pack authority, live on all four channels. Facebook permalink was not retrievable from Juno's tooling (named gap in her receipt); Buffer post id recorded.",
+   "id": "backfill-20261031-junipero-post3-facebook",
+   "title": "Junipero Post 3 \u2014 Facebook",
+   "channel": "Facebook",
+   "sent_at": "2026-10-30T14:09:00.000Z",
+   "summary": "Junipero campaign Post 3.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "facebook"
+   ],
+   "post_links": {},
+   "buffer_post_id": "6ae4a5759394ea34c119daa8",
+   "buffer_state": "sent \u2014 Juno's verified receipt, Oct 30",
+   "post_url": ""
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "203 Decisions in One Day rotation \u2014 photo face + full caption with article link.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "https://www.instagram.com/p/DfKX40vjqLi/",
+   "sent_channels": [
+    "instagram"
+   ],
+   "post_links": {
+    "instagram": {
+     "ok": true,
+     "url": "https://www.instagram.com/p/DfKX40vjqLi/"
+    }
+   },
+   "buffer_post_id": "",
+   "buffer_state": "native connector (instagram-cli post-feed) \u2014 verified by platform read-back, Oct 31",
+   "post_url": "https://www.instagram.com/p/DfKX40vjqLi/",
+   "id": "backfill-20261031-203-instagram",
+   "title": "203 Decisions in One Day \u2014 Instagram",
+   "channel": "Instagram",
+   "sent_at": "2026-10-31T14:29:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): 203 rotation fired 07:29-07:30 PT off the live article https://frederickstudios.com/articles/203-decisions-in-one-day/ (verified 200 before firing)."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "203 Decisions in One Day rotation \u2014 photo face + full caption with article link.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "facebook"
+   ],
+   "post_links": {},
+   "buffer_post_id": "6ae5fb3ff0984eef331345bc",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 31",
+   "post_url": "",
+   "id": "backfill-20261031-203-facebook",
+   "title": "203 Decisions in One Day \u2014 Facebook",
+   "channel": "Facebook",
+   "sent_at": "2026-10-31T14:29:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): 203 rotation fired 07:29-07:30 PT off the live article https://frederickstudios.com/articles/203-decisions-in-one-day/ (verified 200 before firing). Facebook permalink not retrievable from Juno's tooling (named gap); Page post object 122304498002174400 verified on the Page's post list."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "203 rotation, X opener.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/Brad_Studios/status/2116538093100490765"
+    }
+   },
+   "buffer_post_id": "6ae5fb53f0984eef331349b2",
+   "buffer_state": "sent \u2014 verified in Buffer read-back + public profile read, Oct 31",
+   "post_url": "https://x.com/Brad_Studios/status/2116538093100490765",
+   "id": "backfill-20261031-203-x-1",
+   "title": "203 Decisions in One Day \u2014 X (post 1)",
+   "channel": "X",
+   "sent_at": "2026-10-31T14:29:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): 203 rotation fired 07:29-07:30 PT off the live article https://frederickstudios.com/articles/203-decisions-in-one-day/ (verified 200 before firing)."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "203 rotation, X post 2 \u2014 carries the article link.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/Brad_Studios/status/2116538125568680429"
+    }
+   },
+   "buffer_post_id": "6ae5fb5a5fdbd4dd6291479d",
+   "buffer_state": "sent \u2014 verified in Buffer read-back + public profile read, Oct 31",
+   "post_url": "https://x.com/Brad_Studios/status/2116538125568680429",
+   "id": "backfill-20261031-203-x-2",
+   "title": "203 Decisions in One Day \u2014 X (post 2, article link)",
+   "channel": "X",
+   "sent_at": "2026-10-31T14:29:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): 203 rotation fired 07:29-07:30 PT off the live article https://frederickstudios.com/articles/203-decisions-in-one-day/ (verified 200 before firing)."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "203 rotation, Threads part 1 of 2.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "threads"
+   ],
+   "post_links": {
+    "threads": {
+     "ok": true,
+     "url": "https://www.threads.net/t/17995585383101098"
+    }
+   },
+   "buffer_post_id": "",
+   "buffer_state": "native connector (threads-cli publish-post) \u2014 verified on profile read-back, Oct 31",
+   "post_url": "https://www.threads.net/t/17995585383101098",
+   "id": "backfill-20261031-203-threads-1",
+   "title": "203 Decisions in One Day \u2014 Threads (part 1)",
+   "channel": "Threads",
+   "sent_at": "2026-10-31T14:30:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): 203 rotation fired 07:29-07:30 PT off the live article https://frederickstudios.com/articles/203-decisions-in-one-day/ (verified 200 before firing)."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "203 rotation, Threads part 2 \u2014 carries the article link.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "threads"
+   ],
+   "post_links": {
+    "threads": {
+     "ok": true,
+     "url": "https://www.threads.net/t/17910240246566519"
+    }
+   },
+   "buffer_post_id": "",
+   "buffer_state": "native connector (threads-cli publish-post, reply) \u2014 verified on profile read-back, Oct 31",
+   "post_url": "https://www.threads.net/t/17910240246566519",
+   "id": "backfill-20261031-203-threads-2",
+   "title": "203 Decisions in One Day \u2014 Threads (part 2, chained)",
+   "channel": "Threads",
+   "sent_at": "2026-10-31T14:30:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): 203 rotation fired 07:29-07:30 PT off the live article https://frederickstudios.com/articles/203-decisions-in-one-day/ (verified 200 before firing)."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "Halloween greeting post (site pumpkin art). Greeting-only caption per Brad's spec; write-up rides the verified bio link to frederickstudios.com \u2014 the IG connector has no first-comment tool (named gap).",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "https://www.instagram.com/p/DfKYGv8Do2P/",
+   "sent_channels": [
+    "instagram"
+   ],
+   "post_links": {
+    "instagram": {
+     "ok": true,
+     "url": "https://www.instagram.com/p/DfKYGv8Do2P/"
+    }
+   },
+   "buffer_post_id": "",
+   "buffer_state": "native connector (instagram-cli post-feed) \u2014 verified by platform read-back, Oct 31",
+   "post_url": "https://www.instagram.com/p/DfKYGv8Do2P/",
+   "id": "backfill-20261031-halloween-instagram",
+   "title": "Happy Halloween \u2014 Instagram",
+   "channel": "Instagram",
+   "sent_at": "2026-10-31T14:31:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): Halloween post fired 07:31-07:33 PT promoting the dressed homepage https://frederickstudios.com/ (verified 200/dressed)."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "Halloween greeting post (site pumpkin art) + write-up reply with homepage link: https://www.threads.net/t/18200180350403006",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "threads"
+   ],
+   "post_links": {
+    "threads": {
+     "ok": true,
+     "url": "https://www.threads.net/t/17883300363628973"
+    }
+   },
+   "buffer_post_id": "",
+   "buffer_state": "native connector (threads-cli publish-post) \u2014 verified on profile read-back, Oct 31",
+   "post_url": "https://www.threads.net/t/17883300363628973",
+   "id": "backfill-20261031-halloween-threads",
+   "title": "Happy Halloween \u2014 Threads",
+   "channel": "Threads",
+   "sent_at": "2026-10-31T14:31:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): Halloween post fired 07:31-07:33 PT promoting the dressed homepage https://frederickstudios.com/ (verified 200/dressed)."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "Halloween greeting post (site pumpkin art) + write-up comment with homepage link: https://www.facebook.com/122304498296174400?comment_id=1164062142715579",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "facebook"
+   ],
+   "post_links": {},
+   "buffer_post_id": "6ae5fbf0ab019b908709e2de",
+   "buffer_state": "sent \u2014 verified in Buffer read-back, Oct 31",
+   "post_url": "",
+   "id": "backfill-20261031-halloween-facebook",
+   "title": "Happy Halloween \u2014 Facebook",
+   "channel": "Facebook",
+   "sent_at": "2026-10-31T14:32:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): Halloween post fired 07:31-07:33 PT promoting the dressed homepage https://frederickstudios.com/ (verified 200/dressed). Facebook permalink not retrievable from Juno's tooling (named gap); Page post object 122304498296174400 verified on the Page's post list; comment verified by its returned comment URL."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "Halloween greeting image post.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/Brad_Studios/status/2116538815779062082"
+    }
+   },
+   "buffer_post_id": "6ae5fbfdab019b908709e58d",
+   "buffer_state": "sent \u2014 verified in Buffer read-back + public profile read, Oct 31",
+   "post_url": "https://x.com/Brad_Studios/status/2116538815779062082",
+   "id": "backfill-20261031-halloween-x-1",
+   "title": "Happy Halloween \u2014 X (image post)",
+   "channel": "X",
+   "sent_at": "2026-10-31T14:32:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): Halloween post fired 07:31-07:33 PT promoting the dressed homepage https://frederickstudios.com/ (verified 200/dressed)."
+  },
+  {
+   "topic": "general",
+   "mode": "share",
+   "status": "published",
+   "media_type": "image",
+   "image_data": "",
+   "video_url": "",
+   "destinations": [],
+   "fail_reason": "",
+   "prev_status": "",
+   "created_at": "2026-10-31T07:00:00-07:00",
+   "reconciled_at": "2026-10-31",
+   "summary": "Halloween write-up post \u2014 carries the homepage link.",
+   "caption_final": "",
+   "source_url": "",
+   "image_url": "",
+   "ig_url": "",
+   "sent_channels": [
+    "x"
+   ],
+   "post_links": {
+    "x": {
+     "ok": true,
+     "url": "https://x.com/Brad_Studios/status/2116538858313568479"
+    }
+   },
+   "buffer_post_id": "6ae5fc091ee172cd6da787da",
+   "buffer_state": "sent \u2014 verified in Buffer read-back + public profile read, Oct 31",
+   "post_url": "https://x.com/Brad_Studios/status/2116538858313568479",
+   "id": "backfill-20261031-halloween-x-2",
+   "title": "Happy Halloween \u2014 X (write-up post)",
+   "channel": "X",
+   "sent_at": "2026-10-31T14:32:00.000Z",
+   "outcome_source": "Recorded 2026-10-31 by Juno from her verified launch receipt (Main, Oct 31): Halloween post fired 07:31-07:33 PT promoting the dressed homepage https://frederickstudios.com/ (verified 200/dressed)."
+  },
+  {
+   "id": "backfill-20261101-halloween-case-study-instagram",
+   "topic": "Halloween case study campaign",
+   "mode": "post",
+   "status": "published",
+   "media_type": "image",
+   "created_at": "2026-11-01T22:02:59Z",
+   "reconciled_at": "2026-11-02T09:50:00Z",
+   "sent_at": "2026-11-01T22:02:59Z",
+   "sent_channels": [
+    "instagram"
+   ],
+   "post_links": {
+    "instagram": {
+     "ok": true,
+     "url": "https://www.instagram.com/p/DfNwoqklVb1"
+    }
+   },
+   "outcome_source": "Juno live read-back verification Nov 1 2026, receipt to Main. Buffer id 6ae7b713779ee9f13cb9d95c."
+  },
+  {
+   "id": "backfill-20261101-halloween-case-study-twitter",
+   "topic": "Halloween case study campaign",
+   "mode": "post",
+   "status": "published",
+   "media_type": "image",
+   "created_at": "2026-11-01T22:03:12Z",
+   "reconciled_at": "2026-11-02T09:50:00Z",
+   "sent_at": "2026-11-01T22:03:12Z",
+   "sent_channels": [
+    "twitter"
+   ],
+   "post_links": {
+    "twitter": {
+     "ok": true,
+     "url": "https://x.com/Brad_Studios/status/2117014630488801550"
+    }
+   },
+   "outcome_source": "Juno live read-back verification Nov 1 2026, receipt to Main. Buffer id 6ae7b72048ce42a6b42bd2e6."
+  },
+  {
+   "id": "backfill-20261101-halloween-case-study-facebook",
+   "topic": "Halloween case study campaign",
+   "mode": "post",
+   "status": "published",
+   "media_type": "image",
+   "created_at": "2026-11-01T22:04:00Z",
+   "reconciled_at": "2026-11-02T09:50:00Z",
+   "sent_at": "2026-11-01T22:04:00Z",
+   "sent_channels": [
+    "facebook"
+   ],
+   "post_links": {
+    "facebook": {
+     "ok": true,
+     "url": "https://www.facebook.com/122304709664174400"
+    }
+   },
+   "outcome_source": "Juno live read-back verification Nov 1 2026, receipt to Main. Fired via Buffer raw API (metadata.facebook.type=post) after the simple sender silently failed; Buffer id 6ae7b75ad016796999f2a97e; Page object 122304709664174400."
+  },
+  {
+   "id": "backfill-20261101-halloween-case-study-threads",
+   "topic": "Halloween case study campaign",
+   "mode": "post",
+   "status": "published",
+   "media_type": "image",
+   "created_at": "2026-11-01T22:10:00Z",
+   "reconciled_at": "2026-11-02T09:50:00Z",
+   "sent_at": "2026-11-01T22:10:00Z",
+   "sent_channels": [
+    "threads"
+   ],
+   "post_links": {
+    "threads": {
+     "ok": true,
+     "url": "https://www.threads.net/t/18199618966381598"
+    }
+   },
+   "outcome_source": "Juno live read-back verification Nov 1 2026, receipt to Main. Part 1 of 2, native Threads publish."
+  },
+  {
+   "id": "backfill-20261101-halloween-case-study-threads-2",
+   "topic": "Halloween case study campaign",
+   "mode": "post",
+   "status": "published",
+   "media_type": "image",
+   "created_at": "2026-11-01T22:10:28Z",
+   "reconciled_at": "2026-11-02T09:50:00Z",
+   "sent_at": "2026-11-01T22:10:28Z",
+   "sent_channels": [
+    "threads-2"
+   ],
+   "post_links": {
+    "threads-2": {
+     "ok": true,
+     "url": "https://www.threads.net/t/18612016396064301"
+    }
+   },
+   "outcome_source": "Juno live read-back verification Nov 1 2026, receipt to Main. Part 2 of 2 (reply carrying the case-study link)."
+  }
+ ]
+}

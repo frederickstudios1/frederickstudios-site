@@ -1,0 +1,291 @@
+{
+ "generated_at": "2026-11-02",
+ "lookback_days": 30,
+ "scope": "Frederick Studios accounts only \u2014 personal accounts are never queried or displayed.",
+ "buffer": {
+  "channels": {
+   "69dfe14d031bfa423c096f22": {
+    "service": "instagram",
+    "handle": "@frederickstudiosmedia",
+    "label": "Instagram",
+    "posts": 52,
+    "views": 2628,
+    "reach": 1852,
+    "reactions": 63,
+    "comments": 2,
+    "shares": 1,
+    "avg_eng_rate": 9.22
+   },
+   "69dfe318031bfa423c097cf0": {
+    "service": "tiktok",
+    "handle": "@frederick.studios",
+    "label": "TikTok",
+    "posts": 0,
+    "views": 0,
+    "reach": 0,
+    "reactions": 0,
+    "comments": 0,
+    "shares": 0,
+    "avg_eng_rate": 0.0
+   }
+  },
+  "top_posts": [
+   {
+    "id": "6acd870ac210c8c6dd42ef2d",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-13",
+    "snippet": "TONIGHT WE WENT LIVE.  Not soft-launched. Not live with a few known issues. Launched \u2014 our own website, built to the exact standard we sell,",
+    "has_caption": true,
+    "views": 15.0,
+    "reach": 11.0,
+    "reactions": 18.0,
+    "eng_rate": 163.64
+   },
+   {
+    "id": "6ad29e1987c49357709cbac4",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-20",
+    "snippet": "A hamburger made of solid gold, worth about $15,000. A real stunt. Real headlines.  And 48 hours later, everybody went back to buying lunch ",
+    "has_caption": true,
+    "views": 21.0,
+    "reach": 11.0,
+    "reactions": 11.0,
+    "eng_rate": 109.09
+   },
+   {
+    "id": "6acd87195229b40e868bbca0",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-22",
+    "snippet": "Forty minutes. That's how long she spent reading a document a machine wrote in nine seconds. It was fine at minute three.  Everyone asks wha",
+    "has_caption": true,
+    "views": 42.0,
+    "reach": 10.0,
+    "reactions": 3.0,
+    "eng_rate": 40.0
+   },
+   {
+    "id": "6acd87155229b40e868bbc53",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-15",
+    "snippet": "Pull up your business website on your phone. Not your computer. Your phone.  How long did it take to load? Could you read it without pinchin",
+    "has_caption": true,
+    "views": 40.0,
+    "reach": 13.0,
+    "reactions": 3.0,
+    "eng_rate": 30.77
+   },
+   {
+    "id": "6ae65fd26444a54d7691ad89",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-31",
+    "snippet": "Happy Halloween \ud83c\udf83",
+    "has_caption": true,
+    "views": 14.0,
+    "reach": 9.0,
+    "reactions": 2.0,
+    "eng_rate": 22.22
+   },
+   {
+    "id": "6ae4a3ed162c3a34c14fa261",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-30",
+    "snippet": "",
+    "has_caption": false,
+    "views": 6.0,
+    "reach": 6.0,
+    "reactions": 1.0,
+    "eng_rate": 16.67
+   },
+   {
+    "id": "6ae2614f61a8363a4948b7a2",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-28",
+    "snippet": "The oath this studio runs on.  Value for value. We never live for the sake of another \u2014 and we never ask another to live for us.  It's on th",
+    "has_caption": true,
+    "views": 35.0,
+    "reach": 16.0,
+    "reactions": 2.0,
+    "eng_rate": 12.5
+   },
+   {
+    "id": "6ae65fd26444a54d7691ad8b",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-31",
+    "snippet": "",
+    "has_caption": false,
+    "views": 13.0,
+    "reach": 8.0,
+    "reactions": 1.0,
+    "eng_rate": 12.5
+   },
+   {
+    "id": "6aca67a7ed92ed8fa5d55276",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-10",
+    "snippet": "1,776 miles. Let that number sit for a second.  Today our friend Jason Lennox finishes walking every one of them \u2014 around the entire state o",
+    "has_caption": true,
+    "views": 23.0,
+    "reach": 17.0,
+    "reactions": 2.0,
+    "eng_rate": 11.76
+   },
+   {
+    "id": "6ad29e1d52adf2bfae632333",
+    "channel": "Instagram",
+    "handle": "@frederickstudiosmedia",
+    "date": "2026-10-17",
+    "snippet": "Our first baby has its own address now.  Business Malls of America \u2014 the campus site we built for Business Development Associates \u2014 is live ",
+    "has_caption": true,
+    "views": 45.0,
+    "reach": 28.0,
+    "reactions": 3.0,
+    "eng_rate": 10.71
+   }
+  ],
+  "total_posts_30d": 52
+ },
+ "editorial": [
+  "All 52 recent posts went to Instagram (@frederickstudiosmedia) \u2014 the other studio channel is quiet. Consider balancing the mix.",
+  "Top performer: \u201cTONIGHT WE WENT LIVE.  Not soft-launched. Not live with a few known issues. Launched \u2014 our own website, built to the exact standard we sell,\u201d on Instagram (163.64% engagement, 15 views) \u2014 a follow-up or remix is the cheapest win on the board.",
+  "Cadence: 52 posts in 30 days (~12.1/week). Consistent output \u2014 keep it up."
+ ],
+ "api_budget": {
+  "requests_this_run": 7,
+  "monthly_estimate": 210,
+  "cap": 3000,
+  "note": "Shared 3,000 req/month pool: publishing (send-time only) + status + analytics."
+ },
+ "website": {
+  "status": "ok",
+  "generated_at": "2026-11-26T14:35:04Z",
+  "through": "2026-11-25",
+  "window": {
+   "start": "2026-11-19",
+   "end": "2026-11-25"
+  },
+  "users": 429.0,
+  "sessions": 466.0,
+  "views": 757.0,
+  "channels": {
+   "Direct": 431.0,
+   "Organic Search": 17.0,
+   "Organic Social": 11.0,
+   "Referral": 7.0,
+   "Unassigned": 1.0
+  },
+  "session_sources": {
+   "(direct)": 431.0,
+   "google": 17.0,
+   "l.threads.com": 4.0,
+   "ig": 3.0,
+   "l.meta.ai": 3.0,
+   "facebook.com": 2.0,
+   "reddit.com": 2.0,
+   "t.co": 2.0,
+   "(not set)": 1.0,
+   "m.facebook.com": 1.0,
+   "threads": 1.0
+  },
+  "top_pages": [
+   {
+    "path": "/",
+    "views": 366.0
+   },
+   {
+    "path": "/preview-demos/",
+    "views": 47.0
+   },
+   {
+    "path": "/work/",
+    "views": 25.0
+   },
+   {
+    "path": "/work/junipero-coffee/",
+    "views": 19.0
+   },
+   {
+    "path": "/preview-stripes/",
+    "views": 17.0
+   },
+   {
+    "path": "/articles/",
+    "views": 14.0
+   },
+   {
+    "path": "/work/booking-system/",
+    "views": 14.0
+   },
+   {
+    "path": "/preview-demos/work/blackline-tattoo/",
+    "views": 12.0
+   },
+   {
+    "path": "/work/ai-social-media-manager/",
+    "views": 12.0
+   },
+   {
+    "path": "/work/standard-station/",
+    "views": 10.0
+   }
+  ],
+  "note": "Website numbers through yesterday \u00b7 refreshed each morning",
+  "yesterday": {
+   "through": "2026-11-25",
+   "users": 36.0,
+   "sessions": 37.0,
+   "views": 54.0,
+   "channels": {
+    "Direct": 36.0,
+    "Organic Social": 1.0,
+    "Unassigned": 1.0
+   },
+   "top_pages": [
+    {
+     "path": "/",
+     "views": 42.0
+    },
+    {
+     "path": "/work/",
+     "views": 3.0
+    },
+    {
+     "path": "/work/business-malls-of-america/",
+     "views": 2.0
+    },
+    {
+     "path": "/work/standard-station/",
+     "views": 2.0
+    },
+    {
+     "path": "/articles/the-six-month-question/",
+     "views": 1.0
+    },
+    {
+     "path": "/services/",
+     "views": 1.0
+    },
+    {
+     "path": "/work/ai-social-media-manager/",
+     "views": 1.0
+    },
+    {
+     "path": "/work/booking-system/",
+     "views": 1.0
+    },
+    {
+     "path": "/work/control-center/",
+     "views": 1.0
+    }
+   ]
+  }
+ }
+}

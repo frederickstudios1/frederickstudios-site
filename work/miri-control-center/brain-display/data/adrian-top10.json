@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "curated_by": "Kristen",
+    "note": "The ten websites that rank and review website design and builds \u2014 Kristen's standing watch list. All 10 links re-verified live 2026-11-01 (HTTP 200). Note: The Best Designs (rank 7) closed its gallery and is now an Elegant Themes affiliate page \u2014 Httpster proposed as replacement in the Oct 1 audit, still awaiting Brad's approval (now unruled for a full audit cycle).",
+    "updated": "2026-11-01"
+  },
+  "sites": [
+    {
+      "blurb": "The industry standard \u2014 Site of the Day/Month/Year, judged on design, usability, and creativity.",
+      "domain": "awwwards.com",
+      "name": "Awwwards",
+      "rank": 1,
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Website of the Day/Month/Year from a 200+ panel of international designers and developers.",
+      "domain": "cssdesignawards.com",
+      "name": "CSS Design Awards",
+      "rank": 2,
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Favourite Website Awards \u2014 cutting-edge, experimental, WebGL-heavy digital experiences.",
+      "domain": "thefwa.com",
+      "name": "The FWA",
+      "rank": 3,
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "The Oscars of the Internet \u2014 excellence across websites, apps, and online media.",
+      "domain": "webbyawards.com",
+      "name": "Webby Awards",
+      "rank": 4,
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Ruthlessly curated gallery with a clean, minimal bar \u2014 plus Site of the Day awards.",
+      "domain": "siteinspire.com",
+      "name": "SiteInspire",
+      "rank": 5,
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "CSS award gallery \u2014 strong visual and interaction design, affordable entries.",
+      "domain": "csswinner.com",
+      "name": "CSS Winner",
+      "rank": 6,
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Gallery CLOSED \u2014 site is now an Elegant Themes affiliate page, no longer a design-ranking watch source. Proposed swap: Httpster (httpster.net, live 2026-10-01).",
+      "domain": "thebestdesigns.com",
+      "name": "The Best Designs",
+      "rank": 7,
+      "status": "needs-replacement",
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "The leading showcase of one-page websites, templates, and landing pages.",
+      "domain": "onepagelove.com",
+      "name": "One Page Love",
+      "rank": 8,
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Designer community \u2014 trending shots surface what's hot in web design right now.",
+      "domain": "dribbble.com",
+      "name": "Dribbble",
+      "rank": 9,
+      "last_checked": "2026-11-01"
+    },
+    {
+      "blurb": "Adobe's portfolio network \u2014 curated featured galleries across web design.",
+      "domain": "behance.net",
+      "name": "Behance",
+      "rank": 10,
+      "last_checked": "2026-11-01"
+    }
+  ]
+}

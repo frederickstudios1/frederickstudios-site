@@ -1,0 +1,106 @@
+{
+  "items": [
+    {
+      "added": "2026-10-16",
+      "detail": "Page 2 of the BDA two-page site is drafted (studio-authored, written from the buyer's seat, BMA as the living proof) and Kristen's design intent is done \u2014 both finished Oct 13 and still internal drafts. Nothing builds until you've talked it through; William and Wendy confirm their list after that. Your Oct 16 call stands: BDA isn't next, good for a few weeks \u2014 this waits for your word.",
+      "from": "Miri",
+      "id": "bda-page2-talkthrough",
+      "kind": "review",
+      "ruling": "Ruled Oct 16: YES \u2014 finish Page 2 and move it forward. Team: BDA room \u2014 Wren writes, Kristen designs.",
+      "status": "decided",
+      "title": "BDA site Page 2 \u2014 talk it through with the team",
+      "verdict": "approved",
+      "verdict_at": "2026-10-17T03:05:00.000Z"
+    },
+    {
+      "added": "2026-10-16",
+      "detail": "The Oct 13 profile audit flagged 46 old posts across Instagram, Threads, and Facebook that don't fit the studio anymore, plus 15 more held as unverifiable. Nothing comes down without you \u2014 the list gets reviewed with the team first, and anything removed is your call.",
+      "from": "Juno",
+      "id": "posts-audit-review",
+      "kind": "review",
+      "ruling": "Ruled Oct 16: YES \u2014 work the flagged list with the team; nothing comes down outside that review. Team: Juno.",
+      "status": "decided",
+      "title": "Old posts review \u2014 46 flagged, 15 held",
+      "verdict": "approved",
+      "verdict_at": "2026-10-17T03:05:00.000Z"
+    },
+    {
+      "added": "2026-10-16",
+      "detail": "Eight spam-pattern followers on the studio Instagram: @sale_em5511, @leelabiografia8028, @gulomjonov_xlv19, @y100.j, @babushkatey666, @treooon, @cn_zag315, @thojhmoobht. Our tools can't remove followers \u2014 it's a quick in-app removal for each one, whenever you say go.",
+      "from": "Juno",
+      "id": "ig-spam-followers",
+      "kind": "cleanup",
+      "ruling": "Ruled Oct 16: YES \u2014 remove all 8 spam followers. Team: Juno.",
+      "status": "decided",
+      "title": "Instagram spam followers \u2014 8 accounts to remove",
+      "verdict": "approved",
+      "verdict_at": "2026-10-17T03:05:00.000Z"
+    },
+    {
+      "added": "2026-10-16",
+      "detail": "@FrederickStudios on YouTube still shows an unfinished template in its About \u2014 it names AI as the offer, with a placeholder where the agency name should go. First step is confirming in YouTube Studio that the studio actually controls the channel; then the About gets written properly. Your eyes in Studio settle it.",
+      "from": "Juno",
+      "id": "youtube-channel-control",
+      "kind": "decision",
+      "ruling": "Ruled Oct 16: YES \u2014 take proper control of the channel and tidy the setup. Team: Juno + browser lane.",
+      "status": "decided",
+      "title": "YouTube channel \u2014 confirm it's ours to run",
+      "verdict": "approved",
+      "verdict_at": "2026-10-17T03:05:00.000Z"
+    },
+    {
+      "added": "2026-10-16",
+      "detail": "The queue currently runs on Buffer's free plan, which carries a monthly API budget the team watches. Essentials is $24/month for the four majors, month-to-month (priced Oct 12\u201313; nothing purchased). It buys headroom and one less limit to babysit. Money out is always your gate.",
+      "from": "Juno",
+      "id": "buffer-essentials",
+      "kind": "money",
+      "ruling": "Ruled Oct 16: NO \u2014 stay on Buffer's free plan; upgrade only when the free plan actually gates the work. This item is closed.",
+      "status": "decided",
+      "title": "Buffer Essentials \u2014 $24/month",
+      "verdict": "killed",
+      "verdict_at": "2026-10-17T03:05:00.000Z"
+    },
+    {
+      "added": "2026-10-16",
+      "detail": "The monthly-audit checklist still carries a whole audit section wired to Adrian, who retired Oct 12 \u2014 his name, his data files. Three ways to settle it: restructure the section for Kristen, retire the section, or keep it as a historical record. A simple rename would mislabel it, so it's your call.",
+      "from": "Reeve",
+      "id": "monthly-audit-adrian",
+      "kind": "decision",
+      "ruling": "Ruled Oct 16: YES \u2014 Adrian's section stays in the monthly audit for good (studio lore: the Adrian-to-Kristen succession). Team: Tally.",
+      "status": "decided",
+      "title": "Monthly audit \u2014 the old designer section",
+      "verdict": "approved",
+      "verdict_at": "2026-10-17T03:05:00.000Z"
+    },
+    {
+      "added": "2026-10-16",
+      "detail": "The watcher that used to flag urgent Gmail has been off since Sep 23, and the address it reported to no longer exists \u2014 a leftover from the old hosting. Revive it pointed at the current app, or retire it for good. Leaving it off is a fine answer too; it just shouldn't be off by accident.",
+      "from": "Reeve",
+      "id": "gmail-watcher",
+      "kind": "decision",
+      "ruling": "Ruled Oct 16: YES \u2014 revive the watcher, pointed at the current app. Team: Dex.",
+      "status": "decided",
+      "title": "Gmail urgent-signal watcher \u2014 revive or retire",
+      "verdict": "approved",
+      "verdict_at": "2026-10-17T03:05:00.000Z"
+    },
+    {
+      "added": "2026-10-22T16:41:05Z",
+      "detail": "COFFEE-TEST \u2014 controlled test intake (persona: Nick Alvarez, Junipero Coffee). Label: COFFEE-TEST. Not a real lead; do not count in lead totals. Step Zero: PASS (screened 2026-10-22 09:40 PT; no hold recorded). Form received 2026-10-22T16:38:03Z (T-0). HubSpot relay posted (200); personalized receipt sent + delivered to the persona mailbox.\n\n== HIS WORDS (verbatim, form message; project type: Website) ==\nHi, I\u2019m Nick Alvarez. I own Junipero Coffee here in El Segundo. Our site is old and hard to use on a phone, and I need a new website.\n\nI also want to start selling our beans, mugs, and gift cards online instead of taking orders through Instagram messages. Social media is the other problem \u2014 we have Instagram and Facebook, but we only post when somebody remembers and the numbers have barely moved in a year. I want help figuring that out too.\n\nLast thing, I want to collect customers\u2019 information so I can send out mailers. Right now that\u2019s a clipboard idea, a spreadsheet with some old emails, and whatever comes through when people pay. I don\u2019t really know the right way to do it.\n\nCan we talk about what this would take and what it would cost?\n\n== WHAT WE UNDERSTOOD (digestion) ==\nFour distinct asks, not one 'website': (1) a new phone-first website \u2014 his current site is old and hard to use on a phone; (2) online selling for beans, mugs, and gift cards, replacing Instagram-DM orders and notebook fulfillment; (3) help with social media \u2014 Instagram + Facebook exist but post only 'when somebody remembers' and numbers have barely moved in a year; (4) a way to collect customer information for mailers \u2014 today a clipboard idea, a spreadsheet of old emails, and whatever comes through at payment; he says plainly he doesn't know the right way (the studio's better-way answer is a graded deliverable of this run, Roxy/Juno). He closes by asking what it would take and what it would cost.\n\n== OPEN QUESTIONS (only the owner can answer) ==\n\u2022 Current site address and who controls it (nephew-built; registrar/hosting access unknown)\n\u2022 Menu + prices: who is the source of truth, how often do they change, who on staff can update them?\n\u2022 What register/POS does the shop use today (decides the receipt-path list option)?\n\u2022 Gift cards: must they work on day one, or can they phase in after beans + mugs?\n\u2022 Who on staff can shoot photos/short video if given a shot list? (Persona note: a barista, Sam, is good at this \u2014 team does not know this yet.)\n\u2022 Winter drink launch timing \u2014 is there a date the site/store should be live for?\n\u2022 Budget comfort: he asked 'what it would cost' before any number exists \u2014 ballpark lands in the proposal; exact quote waits for the agreement per the Pricing Reveal Rule.\n\n== THE STANDARD DIVE PACKAGE (what a Dive buys) ==\n1) The company's current web/social state and health \u00b7 2) its story and standing (reviews, years, people) \u00b7 3) competitors and the immediate neighborhood \u00b7 4) the likely shape and size of the project \u00b7 5) open questions for the first conversation.\n\n== VERDICT ==\nDIVE \u2014 pre-recorded under the runbook's manual-trigger door: Brad's 'Go' (Oct 22, 09:33 PT) plus his 09:32 instruction to run the test from intake to proposal. Test-run authority; Brad pre-approved the run and is walking (watching HubSpot notifications). Quinn starts on this record.",
+      "from": "Miri",
+      "id": "coffee-test-run",
+      "kind": "decision",
+      "ruling": "",
+      "status": "decided",
+      "title": "COFFEE-TEST \u2014 Nick Alvarez, Junipero Coffee: intake + dive gate",
+      "verdict": "approved",
+      "verdict_at": "2026-10-23T03:36:47.929Z"
+    }
+  ],
+  "meta": {
+    "note": "Verdicts persist in localStorage under key miri-approvals (seeded from this file on first run; never clobbers existing verdicts). Future hook: bridge sync of verdicts back to this JSON.",
+    "source": "Studio decision queue \u2014 rebuilt 2026-10-16 from live records only; the Oct 2 seed was purged (all 10 items superseded or out of scope). Build record: cc-night-work-2026-10-16.md. Verdicts applied 2026-10-16 evening (Brad, main chat): 6 approved, Buffer Essentials killed (stay on free plan), voice-brain-sync removed from the board per Brad's NO (sync stays frozen). Record: cc-verdicts-2026-10-16.md",
+    "updated": "2026-10-16"
+  },
+  "updated": "2026-10-29"
+}

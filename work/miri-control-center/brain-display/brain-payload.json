@@ -1,0 +1,2325 @@
+{
+ "version": "studio-brain-payload/v1",
+ "schema": "studio-brain-payload/v1",
+ "sourceRun": "tree-seed-2026-11-20",
+ "generatedAt": "2026-11-20T14:16:00-08:00",
+ "areas": [
+  {
+   "id": "core",
+   "label": "Core",
+   "colorHex": "#F5B841",
+   "description": "Miri Control Center central entrance (Home) \u2014 links the five area anchors.",
+   "isCore": true
+  },
+  {
+   "id": "operations",
+   "label": "Operations",
+   "colorHex": "#FF7A00",
+   "description": "Daily rhythms, decision routing, treasury, hiring, team desks, systems & policy."
+  },
+  {
+   "id": "studio",
+   "label": "Studio",
+   "colorHex": "#F43F5E",
+   "description": "Creative production rooms across design, web builds, film, words, sound, and social."
+  },
+  {
+   "id": "client",
+   "label": "Client",
+   "colorHex": "#3B82F6",
+   "description": "Client relationships from prospects and proofs to Maya front desk and live portals."
+  },
+  {
+   "id": "chronicle",
+   "label": "Chronicle",
+   "colorHex": "#A855F7",
+   "description": "Editorial newsroom, pipeline articles, FS Chronicle publications, and Owatonna News."
+  },
+  {
+   "id": "ventures",
+   "label": "Ventures",
+   "colorHex": "#10B981",
+   "description": "Incubated products, shelf concepts, consulting library, book ghostwriter, and IP."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "core",
+   "label": "The Core",
+   "kind": "core",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "core.home",
+   "label": "Home \u2014 the Entrance",
+   "kind": "core",
+   "areaId": "core",
+   "spaceSlug": "miri-control-center",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "core.miri",
+   "label": "Miri",
+   "kind": "core",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "operations",
+   "label": "Operations",
+   "kind": "area",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.morning-brew",
+   "label": "The Morning Brew",
+   "kind": "room",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.morning-brew.todays-brief",
+   "label": "Today's brief",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.morning-brew.overnight-results",
+   "label": "The overnight results",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.morning-brew.reminders",
+   "label": "Reminders and the day's fixed points",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.decision-inbox",
+   "label": "The Decision Inbox",
+   "kind": "room",
+   "areaId": "operations",
+   "spaceSlug": "open-desk-decision-inbox",
+   "waitingCount": 31,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.decision-inbox.items-waiting",
+   "label": "Items waiting, each with its brief and evidence",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.decision-inbox.choices-of-record",
+   "label": "Choices he has recorded",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.decision-inbox.in-preparation",
+   "label": "Items the team is still preparing",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.money-desk",
+   "label": "The Money Desk",
+   "kind": "room",
+   "areaId": "operations",
+   "spaceSlug": "money-desk-tally",
+   "waitingCount": 6,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.money-desk.whats-due",
+   "label": "What's due and when",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.money-desk.money-in",
+   "label": "Money in \u2014 invoices and payments",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.money-desk.receipts-ledger",
+   "label": "The Receipts Ledger",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.money-desk.pay-order",
+   "label": "The pay order and the money hold",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.jobs-board",
+   "label": "The Jobs Board",
+   "kind": "room",
+   "areaId": "operations",
+   "spaceSlug": "jobs-board",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.jobs-board.running-queued",
+   "label": "Running and queued jobs",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.jobs-board.scheduled-work",
+   "label": "Scheduled work \u2014 crons and run records",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.jobs-board.waker-registry",
+   "label": "The waker and the job-state registry",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.team-desks",
+   "label": "Team & Desks",
+   "kind": "room",
+   "areaId": "operations",
+   "spaceSlug": "staff-space",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.team-desks.roster",
+   "label": "The roster of record",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.team-desks.desk-assignments",
+   "label": "Desk assignments and each desk's Space",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.team-desks.access-inventory",
+   "label": "The access inventory",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.team-desks.studio-links",
+   "label": "Studio Links \u2014 the utility shelf",
+   "kind": "detail",
+   "type": "synthesis",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.systems",
+   "label": "Systems & Infrastructure",
+   "kind": "room",
+   "areaId": "operations",
+   "spaceSlug": "systems-infrastructure",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.systems.vps-hosting",
+   "label": "The VPS, hosting, and site machinery",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.systems.backups",
+   "label": "Backups and restore proof \u2014 the restic chain",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.systems.workstation",
+   "label": "The workstation and the tailnet",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.systems.security",
+   "label": "Security \u2014 audits and the access register",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.systems.risk",
+   "label": "Risk \u2014 Reeve's register and the pre-deploy gate",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.policy-library",
+   "label": "The Policy Library",
+   "kind": "room",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.policy-library.the-core",
+   "label": "The Core (21 entries, permanent)",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.policy-library.the-policies",
+   "label": "The Policies (the companion volume)",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.policy-library.why-file",
+   "label": "The Why File",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ops.policy-library.kernel-review",
+   "label": "The Operating Kernel and the Daily Policy Review",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "operations",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio",
+   "label": "Studio",
+   "kind": "area",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.design",
+   "label": "Design",
+   "kind": "room",
+   "areaId": "studio",
+   "spaceSlug": "design-and-ux-kristen-and-vera",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.design.brand-kit",
+   "label": "The brand kit and the house look",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.design.rounds",
+   "label": "Design rounds in progress",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.design.gates",
+   "label": "The gates \u2014 Vera's and Maxine's passes",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.design.canva-bench",
+   "label": "The Canva bench and design references",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.web-builds",
+   "label": "Web Builds",
+   "kind": "room",
+   "areaId": "studio",
+   "spaceSlug": "builds-gage",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.web-builds.flagship",
+   "label": "The flagship site \u2014 frederickstudios.com",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.web-builds.client-builds",
+   "label": "Client builds in progress",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.web-builds.divi-bench",
+   "label": "The WordPress / Divi 5 bench",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.web-builds.previews",
+   "label": "Previews staged for Brad's eye",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.film-video",
+   "label": "Film & Video",
+   "kind": "room",
+   "areaId": "studio",
+   "spaceSlug": "video-lightroom",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.film-video.video-village",
+   "label": "The Video Village",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.film-video.productions",
+   "label": "Productions in progress",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.film-video.edit-bench",
+   "label": "The edit bench \u2014 Premiere, ComfyUI, FS Capture 2",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.film-video.technique-library",
+   "label": "The technique library",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.words",
+   "label": "Words",
+   "kind": "room",
+   "areaId": "studio",
+   "spaceSlug": "writing-desk-wren-and-quill",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.words.drafts",
+   "label": "Drafts in the pipeline, by stage",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.words.campaign-copy",
+   "label": "Campaign and sales copy in progress",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.words.alternate-lines",
+   "label": "The alternate-lines pool",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.words.speeches-scripts",
+   "label": "Speeches, scripts, and packets for Brad's voice",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.sound-voice-podcast",
+   "label": "Sound, Voice & Podcast",
+   "kind": "room",
+   "areaId": "studio",
+   "spaceSlug": "fader-podcast-station",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.sound-voice-podcast.podcast-station",
+   "label": "The podcast station",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.sound-voice-podcast.scores",
+   "label": "Scores and sound design in progress",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.sound-voice-podcast.voice-bench",
+   "label": "The voice bench \u2014 ElevenLabs, Miri and Maya voices",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.lightroom",
+   "label": "The Lightroom",
+   "kind": "room",
+   "areaId": "studio",
+   "spaceSlug": "fs-lightroom-connected-rebuild-rebuild-over-fs-media-gallery-2",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.lightroom.approval-queue",
+   "label": "The approval queue \u2014 what waits for his eye",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.lightroom.verdicts",
+   "label": "His verdicts, recorded as decisions",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.lightroom.generated-carry",
+   "label": "The generated items and the carry counts",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.social-publishing",
+   "label": "Social & Publishing",
+   "kind": "room",
+   "areaId": "studio",
+   "spaceSlug": "social-and-publishing-juno",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.social-publishing.buffer-queue",
+   "label": "The Buffer queue of record",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.social-publishing.channels",
+   "label": "The channels \u2014 presence and insights",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.social-publishing.campaigns-waiting",
+   "label": "Campaigns built and waiting",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "studio.social-publishing.client-social",
+   "label": "Client social work",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "studio",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client",
+   "label": "Client",
+   "kind": "area",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.prospects",
+   "label": "Prospects",
+   "kind": "room",
+   "areaId": "client",
+   "spaceSlug": "prospects-and-sales",
+   "waitingCount": 1,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.prospects.el-segundo-queue",
+   "label": "The El Segundo queue",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.prospects.fspot",
+   "label": "FSpot \u2014 who needs Brad now",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.prospects.walkin-packets",
+   "label": "Walk-in packets and QR rescue offers",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.prospects.research-briefs",
+   "label": "Prospect research briefs",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.demos-proof",
+   "label": "Demos & Proof",
+   "kind": "room",
+   "areaId": "client",
+   "spaceSlug": "client-demos",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.demos-proof.featured-demos",
+   "label": "Featured Demos \u2014 honestly labeled",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.demos-proof.real-work",
+   "label": "Real work, shown as real work \u2014 BMA",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.demos-proof.build-first",
+   "label": "Build-it-first demos \u2014 the barbershop bones",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.demos-proof.case-study-bank",
+   "label": "The case-study bank",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.live-clients",
+   "label": "Live Clients",
+   "kind": "room",
+   "areaId": "client",
+   "spaceSlug": "live-clients",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.live-clients.bda-family",
+   "label": "The BDA family \u2014 William and Wendy",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.live-clients.work-in-flight",
+   "label": "Client work in flight",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.live-clients.returning",
+   "label": "Returning clients and reapproaches",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.front-desk",
+   "label": "The Front Desk \u2014 Maya",
+   "kind": "room",
+   "areaId": "client",
+   "spaceSlug": "phone-center",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.front-desk.maya-live",
+   "label": "Maya live on the studio number",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.front-desk.maya-prompt",
+   "label": "Her prompt and her knowledge of the studio",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.front-desk.phone-center",
+   "label": "The Phone Center \u2014 the studio's numbers",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.portal",
+   "label": "The Client Portal",
+   "kind": "room",
+   "areaId": "client",
+   "spaceSlug": "client-portal",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.portal.portal-of-record",
+   "label": "The portal of record",
+   "kind": "detail",
+   "type": "synthesis",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.portal.login-packages",
+   "label": "Client login packages",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.portal.ask-the-studio",
+   "label": "Ask the Studio",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.portal.rescue-offers",
+   "label": "The rescue offers \u2014 GoDaddy and Square exits",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.agreements",
+   "label": "Agreements & Terms",
+   "kind": "room",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.agreements.master-agreement",
+   "label": "The BDA master agreement",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.agreements.client-terms",
+   "label": "Client terms and engagement shapes",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.agreements.pricing",
+   "label": "Pricing of record",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "client.agreements.signing-bench",
+   "label": "The signing bench",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "client",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle",
+   "label": "Chronicle",
+   "kind": "area",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.newsroom",
+   "label": "The Newsroom",
+   "kind": "room",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.newsroom.story-intake",
+   "label": "Story intake and the assignment board",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.newsroom.resource-register",
+   "label": "The resource register \u2014 verified sources",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.newsroom.collector",
+   "label": "The collector \u2014 news-feed pulls and the FS Reader",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.pipeline",
+   "label": "Articles in the Pipeline",
+   "kind": "room",
+   "areaId": "chronicle",
+   "spaceSlug": "articles-board",
+   "waitingCount": 14,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.pipeline.drafts-by-stage",
+   "label": "Drafts by stage",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.pipeline.approval-queue",
+   "label": "Brad's approval queue",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.pipeline.articles-board",
+   "label": "The articles board \u2014 the whole flow at a glance",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.published",
+   "label": "Published \u2014 FS Chronicle",
+   "kind": "room",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.published.current-issue",
+   "label": "The current issue and the live front page",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.published.archive",
+   "label": "The archive \u2014 every published piece",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.published.distribution",
+   "label": "Distribution \u2014 newsletter and launches",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.owatonna",
+   "label": "Owatonna News",
+   "kind": "room",
+   "areaId": "chronicle",
+   "spaceSlug": "owatonna-news",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.owatonna.agency",
+   "label": "The agency \u2014 the paper's state and plan",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.owatonna.chamber-ads",
+   "label": "Chamber and advertising",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "chronicle.owatonna.hometown-research",
+   "label": "Hometown research",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "chronicle",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures",
+   "label": "Ventures",
+   "kind": "area",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.shelf",
+   "label": "The Shelf",
+   "kind": "room",
+   "areaId": "ventures",
+   "spaceSlug": "the-shelf",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.shelf.shelf-cards",
+   "label": "The shelf cards \u2014 every parked project",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.shelf.idea-bank",
+   "label": "The idea bank",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.shelf.watches",
+   "label": "Watches \u2014 tracked, not built",
+   "kind": "detail",
+   "type": "rhythm",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.products",
+   "label": "Products in Build",
+   "kind": "room",
+   "areaId": "ventures",
+   "spaceSlug": "products-in-build",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.products.the-box",
+   "label": "The Box",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.products.break-glass",
+   "label": "The Break Glass panel",
+   "kind": "detail",
+   "type": "executive",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.products.lightroom-app",
+   "label": "The Lightroom app \u2014 the resellable application",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.products.living-website",
+   "label": "The Living Website and living software",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.products.civic-screen",
+   "label": "Civic and screen products",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.consulting",
+   "label": "Consulting & the Learning Library",
+   "kind": "room",
+   "areaId": "ventures",
+   "spaceSlug": "fs-learning-center",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.consulting.consulting-offer",
+   "label": "The consulting offer",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.consulting.learning-library",
+   "label": "The Learning Library",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.consulting.learning-center",
+   "label": "The FS Learning Center",
+   "kind": "detail",
+   "type": "sensory",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.book",
+   "label": "The Book & the Ghostwriter",
+   "kind": "room",
+   "areaId": "ventures",
+   "spaceSlug": "the-book-the-ghostwriter",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.book.brads-book",
+   "label": "Brad's book",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.book.ghostwriter",
+   "label": "The Ghostwriter",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.book.talk-track",
+   "label": "The AI-fear talk track",
+   "kind": "detail",
+   "type": "emotion",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.creative-properties",
+   "label": "Creative Properties",
+   "kind": "room",
+   "areaId": "ventures",
+   "spaceSlug": "creative-properties",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.creative-properties.crossroads",
+   "label": "Crossroads \u2014 the living comic",
+   "kind": "detail",
+   "type": "plasticity",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.creative-properties.comic-library",
+   "label": "The Frederick Studios comic library",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "ventures.creative-properties.john-galt",
+   "label": "The John Galt speech audiobook",
+   "kind": "detail",
+   "type": "memory",
+   "areaId": "ventures",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-20T14:16:00-08:00"
+  },
+  {
+   "id": "lobes.agency",
+   "label": "Frederick Studios \u2014 Agency Lobe",
+   "kind": "detail",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-24T08:18:00-08:00",
+   "type": "sensory"
+  },
+  {
+   "id": "lobes.consulting",
+   "label": "Brad Frederick Consulting \u2014 Consulting Lobe",
+   "kind": "detail",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-24T08:18:00-08:00"
+  },
+  {
+   "id": "lobes.research",
+   "label": "Research & Recommendation Lobe",
+   "kind": "detail",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-24T08:18:00-08:00"
+  },
+  {
+   "id": "lobes.research.tool-deep-dives",
+   "label": "Tool deep dives",
+   "kind": "detail",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-24T08:18:00-08:00"
+  },
+  {
+   "id": "lobes.research.design-sweep",
+   "label": "Design sweep \u2014 top sites monthly",
+   "kind": "detail",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-24T08:18:00-08:00"
+  },
+  {
+   "id": "lobes.research.ai-models-watch",
+   "label": "AI models watch",
+   "kind": "detail",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-24T08:18:00-08:00"
+  },
+  {
+   "id": "lobes.research.client-industry",
+   "label": "Client-industry research",
+   "kind": "detail",
+   "areaId": "core",
+   "spaceSlug": "",
+   "waitingCount": 0,
+   "lastActivityAt": "2026-11-24T08:18:00-08:00"
+  }
+ ],
+ "links": [
+  {
+   "from": "core",
+   "to": "core.home",
+   "kind": "tree"
+  },
+  {
+   "from": "core",
+   "to": "core.miri",
+   "kind": "tree"
+  },
+  {
+   "from": "core",
+   "to": "operations",
+   "kind": "tree"
+  },
+  {
+   "from": "operations",
+   "to": "ops.morning-brew",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.morning-brew",
+   "to": "ops.morning-brew.todays-brief",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.morning-brew",
+   "to": "ops.morning-brew.overnight-results",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.morning-brew",
+   "to": "ops.morning-brew.reminders",
+   "kind": "tree"
+  },
+  {
+   "from": "operations",
+   "to": "ops.decision-inbox",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.decision-inbox",
+   "to": "ops.decision-inbox.items-waiting",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.decision-inbox",
+   "to": "ops.decision-inbox.choices-of-record",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.decision-inbox",
+   "to": "ops.decision-inbox.in-preparation",
+   "kind": "tree"
+  },
+  {
+   "from": "operations",
+   "to": "ops.money-desk",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.money-desk",
+   "to": "ops.money-desk.whats-due",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.money-desk",
+   "to": "ops.money-desk.money-in",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.money-desk",
+   "to": "ops.money-desk.receipts-ledger",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.money-desk",
+   "to": "ops.money-desk.pay-order",
+   "kind": "tree"
+  },
+  {
+   "from": "operations",
+   "to": "ops.jobs-board",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.jobs-board",
+   "to": "ops.jobs-board.running-queued",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.jobs-board",
+   "to": "ops.jobs-board.scheduled-work",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.jobs-board",
+   "to": "ops.jobs-board.waker-registry",
+   "kind": "tree"
+  },
+  {
+   "from": "operations",
+   "to": "ops.team-desks",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.team-desks",
+   "to": "ops.team-desks.roster",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.team-desks",
+   "to": "ops.team-desks.desk-assignments",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.team-desks",
+   "to": "ops.team-desks.access-inventory",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.team-desks",
+   "to": "ops.team-desks.studio-links",
+   "kind": "tree"
+  },
+  {
+   "from": "operations",
+   "to": "ops.systems",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.systems",
+   "to": "ops.systems.vps-hosting",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.systems",
+   "to": "ops.systems.backups",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.systems",
+   "to": "ops.systems.workstation",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.systems",
+   "to": "ops.systems.security",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.systems",
+   "to": "ops.systems.risk",
+   "kind": "tree"
+  },
+  {
+   "from": "operations",
+   "to": "ops.policy-library",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.policy-library",
+   "to": "ops.policy-library.the-core",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.policy-library",
+   "to": "ops.policy-library.the-policies",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.policy-library",
+   "to": "ops.policy-library.why-file",
+   "kind": "tree"
+  },
+  {
+   "from": "ops.policy-library",
+   "to": "ops.policy-library.kernel-review",
+   "kind": "tree"
+  },
+  {
+   "from": "core",
+   "to": "studio",
+   "kind": "tree"
+  },
+  {
+   "from": "studio",
+   "to": "studio.design",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.design",
+   "to": "studio.design.brand-kit",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.design",
+   "to": "studio.design.rounds",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.design",
+   "to": "studio.design.gates",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.design",
+   "to": "studio.design.canva-bench",
+   "kind": "tree"
+  },
+  {
+   "from": "studio",
+   "to": "studio.web-builds",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.web-builds",
+   "to": "studio.web-builds.flagship",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.web-builds",
+   "to": "studio.web-builds.client-builds",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.web-builds",
+   "to": "studio.web-builds.divi-bench",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.web-builds",
+   "to": "studio.web-builds.previews",
+   "kind": "tree"
+  },
+  {
+   "from": "studio",
+   "to": "studio.film-video",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.film-video",
+   "to": "studio.film-video.video-village",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.film-video",
+   "to": "studio.film-video.productions",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.film-video",
+   "to": "studio.film-video.edit-bench",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.film-video",
+   "to": "studio.film-video.technique-library",
+   "kind": "tree"
+  },
+  {
+   "from": "studio",
+   "to": "studio.words",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.words",
+   "to": "studio.words.drafts",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.words",
+   "to": "studio.words.campaign-copy",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.words",
+   "to": "studio.words.alternate-lines",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.words",
+   "to": "studio.words.speeches-scripts",
+   "kind": "tree"
+  },
+  {
+   "from": "studio",
+   "to": "studio.sound-voice-podcast",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.sound-voice-podcast",
+   "to": "studio.sound-voice-podcast.podcast-station",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.sound-voice-podcast",
+   "to": "studio.sound-voice-podcast.scores",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.sound-voice-podcast",
+   "to": "studio.sound-voice-podcast.voice-bench",
+   "kind": "tree"
+  },
+  {
+   "from": "studio",
+   "to": "studio.lightroom",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.lightroom",
+   "to": "studio.lightroom.approval-queue",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.lightroom",
+   "to": "studio.lightroom.verdicts",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.lightroom",
+   "to": "studio.lightroom.generated-carry",
+   "kind": "tree"
+  },
+  {
+   "from": "studio",
+   "to": "studio.social-publishing",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.social-publishing",
+   "to": "studio.social-publishing.buffer-queue",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.social-publishing",
+   "to": "studio.social-publishing.channels",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.social-publishing",
+   "to": "studio.social-publishing.campaigns-waiting",
+   "kind": "tree"
+  },
+  {
+   "from": "studio.social-publishing",
+   "to": "studio.social-publishing.client-social",
+   "kind": "tree"
+  },
+  {
+   "from": "core",
+   "to": "client",
+   "kind": "tree"
+  },
+  {
+   "from": "client",
+   "to": "client.prospects",
+   "kind": "tree"
+  },
+  {
+   "from": "client.prospects",
+   "to": "client.prospects.el-segundo-queue",
+   "kind": "tree"
+  },
+  {
+   "from": "client.prospects",
+   "to": "client.prospects.fspot",
+   "kind": "tree"
+  },
+  {
+   "from": "client.prospects",
+   "to": "client.prospects.walkin-packets",
+   "kind": "tree"
+  },
+  {
+   "from": "client.prospects",
+   "to": "client.prospects.research-briefs",
+   "kind": "tree"
+  },
+  {
+   "from": "client",
+   "to": "client.demos-proof",
+   "kind": "tree"
+  },
+  {
+   "from": "client.demos-proof",
+   "to": "client.demos-proof.featured-demos",
+   "kind": "tree"
+  },
+  {
+   "from": "client.demos-proof",
+   "to": "client.demos-proof.real-work",
+   "kind": "tree"
+  },
+  {
+   "from": "client.demos-proof",
+   "to": "client.demos-proof.build-first",
+   "kind": "tree"
+  },
+  {
+   "from": "client.demos-proof",
+   "to": "client.demos-proof.case-study-bank",
+   "kind": "tree"
+  },
+  {
+   "from": "client",
+   "to": "client.live-clients",
+   "kind": "tree"
+  },
+  {
+   "from": "client.live-clients",
+   "to": "client.live-clients.bda-family",
+   "kind": "tree"
+  },
+  {
+   "from": "client.live-clients",
+   "to": "client.live-clients.work-in-flight",
+   "kind": "tree"
+  },
+  {
+   "from": "client.live-clients",
+   "to": "client.live-clients.returning",
+   "kind": "tree"
+  },
+  {
+   "from": "client",
+   "to": "client.front-desk",
+   "kind": "tree"
+  },
+  {
+   "from": "client.front-desk",
+   "to": "client.front-desk.maya-live",
+   "kind": "tree"
+  },
+  {
+   "from": "client.front-desk",
+   "to": "client.front-desk.maya-prompt",
+   "kind": "tree"
+  },
+  {
+   "from": "client.front-desk",
+   "to": "client.front-desk.phone-center",
+   "kind": "tree"
+  },
+  {
+   "from": "client",
+   "to": "client.portal",
+   "kind": "tree"
+  },
+  {
+   "from": "client.portal",
+   "to": "client.portal.portal-of-record",
+   "kind": "tree"
+  },
+  {
+   "from": "client.portal",
+   "to": "client.portal.login-packages",
+   "kind": "tree"
+  },
+  {
+   "from": "client.portal",
+   "to": "client.portal.ask-the-studio",
+   "kind": "tree"
+  },
+  {
+   "from": "client.portal",
+   "to": "client.portal.rescue-offers",
+   "kind": "tree"
+  },
+  {
+   "from": "client",
+   "to": "client.agreements",
+   "kind": "tree"
+  },
+  {
+   "from": "client.agreements",
+   "to": "client.agreements.master-agreement",
+   "kind": "tree"
+  },
+  {
+   "from": "client.agreements",
+   "to": "client.agreements.client-terms",
+   "kind": "tree"
+  },
+  {
+   "from": "client.agreements",
+   "to": "client.agreements.pricing",
+   "kind": "tree"
+  },
+  {
+   "from": "client.agreements",
+   "to": "client.agreements.signing-bench",
+   "kind": "tree"
+  },
+  {
+   "from": "core",
+   "to": "chronicle",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle",
+   "to": "chronicle.newsroom",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.newsroom",
+   "to": "chronicle.newsroom.story-intake",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.newsroom",
+   "to": "chronicle.newsroom.resource-register",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.newsroom",
+   "to": "chronicle.newsroom.collector",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle",
+   "to": "chronicle.pipeline",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.pipeline",
+   "to": "chronicle.pipeline.drafts-by-stage",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.pipeline",
+   "to": "chronicle.pipeline.approval-queue",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.pipeline",
+   "to": "chronicle.pipeline.articles-board",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle",
+   "to": "chronicle.published",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.published",
+   "to": "chronicle.published.current-issue",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.published",
+   "to": "chronicle.published.archive",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.published",
+   "to": "chronicle.published.distribution",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle",
+   "to": "chronicle.owatonna",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.owatonna",
+   "to": "chronicle.owatonna.agency",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.owatonna",
+   "to": "chronicle.owatonna.chamber-ads",
+   "kind": "tree"
+  },
+  {
+   "from": "chronicle.owatonna",
+   "to": "chronicle.owatonna.hometown-research",
+   "kind": "tree"
+  },
+  {
+   "from": "core",
+   "to": "ventures",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures",
+   "to": "ventures.shelf",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.shelf",
+   "to": "ventures.shelf.shelf-cards",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.shelf",
+   "to": "ventures.shelf.idea-bank",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.shelf",
+   "to": "ventures.shelf.watches",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures",
+   "to": "ventures.products",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.products",
+   "to": "ventures.products.the-box",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.products",
+   "to": "ventures.products.break-glass",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.products",
+   "to": "ventures.products.lightroom-app",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.products",
+   "to": "ventures.products.living-website",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.products",
+   "to": "ventures.products.civic-screen",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures",
+   "to": "ventures.consulting",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.consulting",
+   "to": "ventures.consulting.consulting-offer",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.consulting",
+   "to": "ventures.consulting.learning-library",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.consulting",
+   "to": "ventures.consulting.learning-center",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures",
+   "to": "ventures.book",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.book",
+   "to": "ventures.book.brads-book",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.book",
+   "to": "ventures.book.ghostwriter",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.book",
+   "to": "ventures.book.talk-track",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures",
+   "to": "ventures.creative-properties",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.creative-properties",
+   "to": "ventures.creative-properties.crossroads",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.creative-properties",
+   "to": "ventures.creative-properties.comic-library",
+   "kind": "tree"
+  },
+  {
+   "from": "ventures.creative-properties",
+   "to": "ventures.creative-properties.john-galt",
+   "kind": "tree"
+  },
+  {
+   "from": "client.live-clients",
+   "to": "studio.web-builds",
+   "kind": "cross"
+  },
+  {
+   "from": "client.demos-proof",
+   "to": "studio.social-publishing",
+   "kind": "cross"
+  },
+  {
+   "from": "client.front-desk",
+   "to": "studio.sound-voice-podcast",
+   "kind": "cross"
+  },
+  {
+   "from": "client.agreements",
+   "to": "ops.money-desk",
+   "kind": "cross"
+  },
+  {
+   "from": "client.prospects",
+   "to": "ops.money-desk",
+   "kind": "cross"
+  },
+  {
+   "from": "chronicle.pipeline",
+   "to": "studio.words",
+   "kind": "cross"
+  },
+  {
+   "from": "chronicle.published",
+   "to": "studio.social-publishing",
+   "kind": "cross"
+  },
+  {
+   "from": "studio.design",
+   "to": "studio.lightroom",
+   "kind": "cross"
+  },
+  {
+   "from": "studio.web-builds",
+   "to": "studio.lightroom",
+   "kind": "cross"
+  },
+  {
+   "from": "studio.film-video",
+   "to": "studio.lightroom",
+   "kind": "cross"
+  },
+  {
+   "from": "studio.lightroom",
+   "to": "ops.decision-inbox",
+   "kind": "cross"
+  },
+  {
+   "from": "ventures.products",
+   "to": "client.portal",
+   "kind": "cross"
+  },
+  {
+   "from": "ventures.creative-properties",
+   "to": "studio.film-video",
+   "kind": "cross"
+  },
+  {
+   "from": "ops.systems",
+   "to": "studio.web-builds",
+   "kind": "cross"
+  },
+  {
+   "from": "chronicle.owatonna",
+   "to": "ventures.shelf",
+   "kind": "cross"
+  },
+  {
+   "from": "core",
+   "to": "lobes.agency",
+   "kind": "tree"
+  },
+  {
+   "from": "core",
+   "to": "lobes.consulting",
+   "kind": "tree"
+  },
+  {
+   "from": "core",
+   "to": "lobes.research",
+   "kind": "tree"
+  },
+  {
+   "from": "lobes.agency",
+   "to": "operations",
+   "kind": "cross"
+  },
+  {
+   "from": "lobes.agency",
+   "to": "studio",
+   "kind": "cross"
+  },
+  {
+   "from": "lobes.agency",
+   "to": "client",
+   "kind": "cross"
+  },
+  {
+   "from": "lobes.agency",
+   "to": "chronicle",
+   "kind": "cross"
+  },
+  {
+   "from": "lobes.agency",
+   "to": "ventures",
+   "kind": "cross"
+  },
+  {
+   "from": "lobes.consulting",
+   "to": "ventures.consulting",
+   "kind": "cross"
+  },
+  {
+   "from": "lobes.research",
+   "to": "lobes.agency",
+   "kind": "cross"
+  },
+  {
+   "from": "lobes.research",
+   "to": "lobes.consulting",
+   "kind": "cross"
+  },
+  {
+   "from": "lobes.research",
+   "to": "lobes.research.tool-deep-dives",
+   "kind": "tree"
+  },
+  {
+   "from": "lobes.research",
+   "to": "lobes.research.design-sweep",
+   "kind": "tree"
+  },
+  {
+   "from": "lobes.research",
+   "to": "lobes.research.ai-models-watch",
+   "kind": "tree"
+  },
+  {
+   "from": "lobes.research",
+   "to": "lobes.research.client-industry",
+   "kind": "tree"
+  }
+ ],
+ "waitingSource": "brain-feed/waiting-map.json",
+ "waitingTotal": 52,
+ "waitingLeafSum": 52,
+ "waitingMapGeneratedAt": "2026-11-21T01:28:46.331277Z"
+}

@@ -1,0 +1,479 @@
+{
+  "generated_at": "2026-11-26T17:17:02Z",
+  "source": "dashboard carry (six desk payloads + brain payload + consulting store)",
+  "status": "ok",
+  "cadence": "carried, refreshed every 2 minutes",
+  "cross_check": {
+    "parts": {
+      "decisions": 31,
+      "money": 6,
+      "lightroom": 0,
+      "articles": 14,
+      "fspot_needs_now": 1
+    },
+    "parts_sum": 52,
+    "brain_waiting_total": 52,
+    "brain_waiting_leaf_sum": 52,
+    "agree": true
+  },
+  "decisions": {
+    "waiting_count": 31,
+    "waiting": [
+      {
+        "title": "Living Comic: first script packet \u2014 your morning review",
+        "bucket": "decide"
+      },
+      {
+        "title": "Social visual confidence proposal \u2014 your ruling",
+        "bucket": "decide"
+      },
+      {
+        "title": "Marlowe Ink demo: how to handle the demo deposit \u2014 your call",
+        "bucket": "decide"
+      },
+      {
+        "title": "Final Fix package \u2014 delivered; your walk-through call is the next step",
+        "bucket": "decide"
+      },
+      {
+        "title": "Shane promotion packet: Round 1 draft complete \u2014 your judgment first",
+        "bucket": "decide"
+      },
+      {
+        "title": "Jensen Huang \u2014 \u201cThe War Room\u201d published live; two campaign items remain",
+        "bucket": "decide"
+      },
+      {
+        "title": "Holes and walls list: 27 items awaiting your rulings",
+        "bucket": "decide"
+      },
+      {
+        "title": "Homepage hero fade: desktop review",
+        "bucket": "decide"
+      },
+      {
+        "title": "FS Chronicle: approved and parked \u2014 not started",
+        "bucket": "decide"
+      },
+      {
+        "title": "Chairman's note: text approval",
+        "bucket": "decide"
+      },
+      {
+        "title": "Juno tagging standard: your approval",
+        "bucket": "decide"
+      },
+      {
+        "title": "Agentic AI article: text approved \u2014 launch package awaiting your visual approval",
+        "bucket": "decide"
+      },
+      {
+        "title": "FS Media: copy phase verified complete \u2014 your remaining Lightroom calls",
+        "bucket": "decide"
+      },
+      {
+        "title": "Chronicle staging route fix: packet staged, parked with the Chronicle",
+        "bucket": "decide"
+      },
+      {
+        "title": "Password Game Plan: plan of record v1.0 \u2014 six rulings await you",
+        "bucket": "decide"
+      },
+      {
+        "title": "Maya: voice approval is your separate gate before any number swap",
+        "bucket": "hands"
+      },
+      {
+        "title": "Envato free files: download the 12 so Dex can home them",
+        "bucket": "hands"
+      },
+      {
+        "title": "Your morning desk list for Mon Nov 9 \u2014 evening update",
+        "bucket": "hands"
+      },
+      {
+        "title": "DirecTV boxes: overdue",
+        "bucket": "hands"
+      },
+      {
+        "title": "Creator Affiliate: two minutes in your Instagram app",
+        "bucket": "hands"
+      },
+      {
+        "title": "Eryn Richmond: domain report back needs your send",
+        "bucket": "hands"
+      },
+      {
+        "title": "Frederick Studios comic: your read gates more pages",
+        "bucket": "hands"
+      },
+      {
+        "title": "Thunderbird notifications: fix is written and waiting",
+        "bucket": "hands"
+      },
+      {
+        "title": "Instagram app: cancel the duplicate Zuckerberg/Wang post",
+        "bucket": "hands"
+      },
+      {
+        "title": "Ripley (Rip): your finishing pass in ElevenLabs",
+        "bucket": "hands"
+      },
+      {
+        "title": "Point reel: your recut, Sun Nov 8",
+        "bucket": "hands"
+      },
+      {
+        "title": "Kirsten one-on-one: today, Sun Nov 8",
+        "bucket": "hands"
+      },
+      {
+        "title": "Passkey: enrollment done \u2014 desktop setup held by your deferral",
+        "bucket": "hands"
+      },
+      {
+        "title": "Photo shoot: you are lead photographer",
+        "bucket": "hands"
+      },
+      {
+        "title": "Career PDF: your authoritative career source",
+        "bucket": "doc"
+      },
+      {
+        "title": "LinkedIn: email swap and Premium are your call",
+        "bucket": "doc"
+      }
+    ],
+    "breakdown": {
+      "decide": 15,
+      "hands": 14,
+      "doc": 2
+    },
+    "team_carried": 19,
+    "total_items": 123
+  },
+  "money": {
+    "waiting_count": 6,
+    "waiting": [
+      {
+        "title": "Hostinger hosting expires"
+      },
+      {
+        "title": "Parked Shopify store \u2014 close it"
+      },
+      {
+        "title": "Discord Nitro \u2014 cancel"
+      },
+      {
+        "title": "Retire Social Fix-It Space"
+      },
+      {
+        "title": "Remove Control Center 1.0 shell"
+      },
+      {
+        "title": "BDA master agreement \u2014 signed before new work"
+      }
+    ],
+    "due_this_week": {
+      "count": 0,
+      "total": 0.0,
+      "window": "2026-11-26..2026-12-02",
+      "items": []
+    }
+  },
+  "articles": {
+    "waiting_count": 14,
+    "waiting": [
+      {
+        "title": "The Agent Is Not a Chatbot: What an AI Agent Actually Does Inside a Small Business",
+        "short_title": "The Agent Is Not a Chatbot"
+      },
+      {
+        "title": "Back in the Pilot's Seat",
+        "short_title": "Back in the Pilot's Seat"
+      },
+      {
+        "title": "Katt Williams \u2014 Culture Piece",
+        "short_title": "Katt Williams \u2014 Culture Piece"
+      },
+      {
+        "title": "Junipero: The Coffee Shop Run",
+        "short_title": "Junipero"
+      },
+      {
+        "title": "A Little Bit Better Every Day",
+        "short_title": "A Little Bit Better Every Day"
+      },
+      {
+        "title": "Fear, Scale, and the Work",
+        "short_title": "Fear, Scale, and the Work"
+      },
+      {
+        "title": "Freedom and Guardrails",
+        "short_title": "Freedom and Guardrails"
+      },
+      {
+        "title": "The AI-fears series: three more pieces, held as a set",
+        "short_title": "The AI-fears series"
+      },
+      {
+        "title": "Best Practices Are the Floor",
+        "short_title": "Best Practices Are the Floor"
+      },
+      {
+        "title": "What Kind of CEO Am I?",
+        "short_title": "What Kind of CEO Am I?"
+      },
+      {
+        "title": "Things I Broke With AI (So You Don't Have To)",
+        "short_title": "Things I Broke With AI (So You Don't Have To)"
+      },
+      {
+        "title": "13 approved blog drafts (set)",
+        "short_title": "13 approved blog drafts (set)"
+      },
+      {
+        "title": "Testimony Night",
+        "short_title": "Testimony Night"
+      },
+      {
+        "title": "This Is Your Brain on Grandpa's Build",
+        "short_title": "This Is Your Brain on Grandpa's Build"
+      }
+    ],
+    "board_counts": {
+      "waiting": 14,
+      "approved": 0,
+      "denied": 0,
+      "held": 0,
+      "total": 14
+    }
+  },
+  "lightroom": {
+    "waiting_count": 0,
+    "waiting": [],
+    "decisions_count": 23,
+    "indexed_items": 282
+  },
+  "fspot": {
+    "counts": {
+      "needs_now": 1,
+      "in_their_court": 3,
+      "potentials": 1,
+      "legacy": 1,
+      "total": 6
+    },
+    "needs_now": [
+      {
+        "id": "keith-valley",
+        "name": "Keith Valley",
+        "business": "North Texas Auto Exchange (also Granbury Nissan)",
+        "why_now": "Simplified approach email sent and verified Nov 18, 2026; awaiting his reply.",
+        "tier": "needs_now",
+        "promoted_from_follow_up": false
+      }
+    ],
+    "in_their_court": [
+      {
+        "id": "joel-daily-balance",
+        "name": "Joel",
+        "business": "Daily Balance",
+        "status_note": "Packet with designs and final pricing sent; the $1,000 build plus $250/mo social deal awaits his response."
+      },
+      {
+        "id": "adrian-delivery-ventures",
+        "name": "Adrian",
+        "business": "Delivery Ventures",
+        "status_note": "$1,000 proposal and packet sent Nov 2, 2026; his packet is the template for free consultation packets. Ball in his court."
+      },
+      {
+        "id": "william-yarrow-bda",
+        "name": "William Yarrow",
+        "business": "BDA (Got Kids, Got Vets)",
+        "status_note": "Two sites, zero movement in over a month; no concern right now (Brad's words); record kept so nothing is lost."
+      }
+    ],
+    "potentials": [
+      {
+        "id": "mark-samaan-village-liquor",
+        "name": "Mark Samaan",
+        "business": "Village Liquor, 506 Center St, El Segundo",
+        "reason": "A liquor store with no front door of its own on the street the studio works.",
+        "value_estimate": 2000
+      }
+    ],
+    "legacy": [
+      {
+        "id": "barber-shop-elsegundo-legacy",
+        "name": "Barber shop (business name to be confirmed by Brad)",
+        "business": "Barber shop, El Segundo",
+        "status_note": "Attempted before the reset, went nowhere; Brad wants it brought back up for another call."
+      }
+    ],
+    "follow_ups_due": []
+  },
+  "jobs": {
+    "cards_count": 15,
+    "counts_since": "Nov 15, 2026",
+    "cards": [
+      "Morning Brew",
+      "Daily Policy Review",
+      "Morning Opener",
+      "Open Desk Refresh",
+      "Lead Watcher",
+      "Studio Pulse \u2014 Full Pull",
+      "Studio Pulse \u2014 Realtime",
+      "Juno Weekly Insights",
+      "Juno Monthly Deep Dive",
+      "Spaces Upkeep",
+      "Lightroom Archive Sweep",
+      "Nightly Backup",
+      "Envato Free Files",
+      "Twilio Balance Watch",
+      "Charm Preorder Watch"
+    ]
+  },
+  "brain": {
+    "nodes": 147,
+    "rooms": 29,
+    "waiting_total": 52,
+    "waiting_leaf_sum": 52,
+    "per_area_waiting": {
+      "operations": 37,
+      "studio": 0,
+      "client": 1,
+      "chronicle": 14,
+      "ventures": 0
+    }
+  },
+  "consulting": {
+    "active_oneoffs": 0,
+    "active_oneoffs_list": [],
+    "proposals_out": 1,
+    "proposals_out_list": [
+      {
+        "name": "Delivery Ventures \u2014 Adrian",
+        "note": "Packet ready; the ownership question goes to Adrian first."
+      }
+    ],
+    "tasks_open": 3,
+    "tasks_open_list": [
+      "Draw the free/paid boundary in client-showable words \u2014 owed inside the consulting project (Requirements \u00a75)",
+      "Set the shared-cost split between the lobes \u2014 owed (Decision 13)",
+      "Delivery Ventures: confirm whose business it legally is \u2014 Adrian, his boss, or a partnership"
+    ],
+    "retainers": 0,
+    "latest": "Delivery Ventures \u2014 packet ready; the ownership question goes to Adrian first."
+  },
+  "stalls": {
+    "count": 4,
+    "items": [
+      {
+        "title": "Articles in the Pipeline",
+        "where": "chronicle.pipeline",
+        "days": 5.8,
+        "note": "candidate nudge \u2014 routes to Miri first"
+      },
+      {
+        "title": "Prospects",
+        "where": "client.prospects",
+        "days": 5.8,
+        "note": "candidate nudge \u2014 routes to Miri first"
+      },
+      {
+        "title": "The Decision Inbox",
+        "where": "ops.decision-inbox",
+        "days": 5.8,
+        "note": "candidate nudge \u2014 routes to Miri first"
+      },
+      {
+        "title": "The Money Desk",
+        "where": "ops.money-desk",
+        "days": 5.8,
+        "note": "candidate nudge \u2014 routes to Miri first"
+      }
+    ]
+  },
+  "ventures": {
+    "counts": {
+      "idea": 4,
+      "promoted": 0,
+      "in_build": 5,
+      "done": 0,
+      "parked": 1,
+      "total": 10
+    },
+    "cards": [
+      {
+        "name": "The Box",
+        "phase": "in_build",
+        "last_touched": "2026-11-20",
+        "note": "Product card under Products in Build (payload detail node). Phase follows its room; not marked done \u2014 nothing is done without Brad (Requirements s4)."
+      },
+      {
+        "name": "The Break Glass panel",
+        "phase": "in_build",
+        "last_touched": "2026-11-20",
+        "note": "Product card under Products in Build (payload detail node)."
+      },
+      {
+        "name": "The Lightroom app \u2014 the resellable application",
+        "phase": "in_build",
+        "last_touched": "2026-11-20",
+        "note": "Product card under Products in Build (payload detail node) \u2014 the resellable Lightroom application."
+      },
+      {
+        "name": "The Living Website and living software",
+        "phase": "in_build",
+        "last_touched": "2026-11-20",
+        "note": "Product card under Products in Build (payload detail node) \u2014 living website / living software; M.I.R.i. OS is its flagship build."
+      },
+      {
+        "name": "Civic and screen products",
+        "phase": "in_build",
+        "last_touched": "2026-11-20",
+        "note": "Product card under Products in Build (payload detail node) \u2014 civic and screen products."
+      },
+      {
+        "name": "The shelf cards \u2014 every parked project",
+        "phase": "parked",
+        "last_touched": "2026-11-20",
+        "note": "Shelf card under The Shelf (payload detail node) \u2014 the parked-project shelf; phase parked per its label and room."
+      },
+      {
+        "name": "The idea bank",
+        "phase": "idea",
+        "last_touched": "2026-11-20",
+        "note": "Idea-bank card under The Shelf (payload detail node)."
+      },
+      {
+        "name": "Owatonna News",
+        "phase": "idea",
+        "last_touched": "2026-11-20",
+        "note": "Ventures per ruling P1 (Requirements s3): FS Chronicle is its template; held ready to build when Brad is settled in Owatonna. Payload node still sits in the Chronicle area \u2014 placement in the brain tree was not changed by this staging pass."
+      },
+      {
+        "name": "Post Dash",
+        "phase": "idea",
+        "last_touched": "2026-11-22",
+        "note": "Owatonna News contributor network (ruling P1): people sign up by area, go to a scene, bring back footage and information. Its own idea card, per the build task."
+      },
+      {
+        "name": "Digital Signage product",
+        "phase": "idea",
+        "last_touched": "2026-11-22",
+        "note": "Always-on digital sign product (Sugar Monkey pattern: digital sign + first website funneling socials and contacts). No payload node; seeded at the 2026-11-22 fallback date."
+      }
+    ]
+  },
+  "research": {
+    "candidates_waiting": 4,
+    "latest": "Lobe stood up Nov 24, 2026 \u2014 queue ranked, question-driven (Quinn)",
+    "streams": [
+      "Tool deep dives",
+      "Design sweep \u2014 top sites monthly",
+      "AI models watch",
+      "Client-industry research"
+    ]
+  }
+}

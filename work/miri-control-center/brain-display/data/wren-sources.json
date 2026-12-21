@@ -1,0 +1,1485 @@
+{
+  "meta": {
+    "built": "2026-09-27",
+    "method": "Live per-source verification (HTTP 200 + XML parse + freshness check), 2026-09-27. Social accounts probed once for unauthenticated reach; no accounts/keys/OAuth created.",
+    "counts": {
+      "rss": 49,
+      "skipped": 17,
+      "needs_brad": 19,
+      "manual": 3,
+      "fetch": 2
+    },
+    "note": "Ranking by Brad's signals (popularity, engagement, trending velocity, discussion) needs live engagement data \u2014 RSS/YouTube feeds give recency + source authority. Engagement/velocity ranking arrives with Wren's live runs. 2026-09-27: +1 (HubSpot Blog Marketing RSS) from the Helpful Resources AI-learning audit; other 9 list sites had no verifiable RSS (Anthropic publishes none; Coursera/LinkedIn/OpenAI Academy/Elements of AI/Grow with Google are feed-less; U.S. Chamber CO and SCORE feeds unverifiable).",
+    "total_sources": 90,
+    "audited": "2026-11-01",
+    "audit_note_2026_10_01": "2026-10-01 monthly audit: 49 rss + 2 fetch sources probed. ok=51 dead=0 stale=13. Dead-first-run: none. Skipped recheck: Owatonna People's Press (southernminn.com)=dead; Daily Breeze=ok; Los Angeles Times=ok; LAist=ok; KTLA 5=ok; ABC7 Los Angeles=ok.",
+    "audit_note_2026_11_01": "2026-11-01 monthly audit: 49 rss + 2 fetch sources probed. ok=51 reachable (HubSpot marketing feed verified HTTP 200 + valid RSS on retry after a truncated first read; it is one feed listed twice). Parsed fresh (last 7d, dated): 333 items across 41 sources. No-fresh (first-run stale, slow cadence, NOT dead): 3Blue1Brown, Ahrefs, Jesse Showalter \u2014 YouTube, Divi Space, Post Status. Fetch sources Codrops + Divi Life respond but yield no parseable items (expected for fetch method). Wordfence Intelligence responded but its feed did not parse this run \u2014 first occurrence; two consecutive dead runs required before skipped. Dead: none."
+  },
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "topic": "ai",
+      "url": "https://techcrunch.com",
+      "feed_url": "https://techcrunch.com/feed/",
+      "access_method": "rss",
+      "reputation": "Premier tech press; fast, widely cited, drives the AI news cycle. Leans toward startup narrative.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Startup-narrative lean; AI category feed also verified: https://techcrunch.com/category/artificial-intelligence/feed/ (same top stories 2026-09-27)."
+      },
+      "usability": "usable",
+      "reason": "Feed live 2026-09-27: 20 items, today's stories. Teaser excerpts only (desc ~35-110 chars) - good for discovery, full text on site."
+    },
+    {
+      "name": "The Verge",
+      "topic": "ai",
+      "url": "https://www.theverge.com",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "access_method": "rss",
+      "reputation": "Top-tier tech editorial; strong reporting and analysis on consumer AI, product launches, policy.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": null
+      },
+      "usability": "usable",
+      "reason": "Feed live 2026-09-27: 10 items incl. today's stories. Longer teasers (desc ~300-365 chars)."
+    },
+    {
+      "name": "Ars Technica",
+      "topic": "ai",
+      "url": "https://arstechnica.com",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "access_method": "rss",
+      "reputation": "High editorial bar; deep technical AI coverage, model evaluations, policy. Technically literate audience.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": null
+      },
+      "usability": "usable",
+      "reason": "Feed live 2026-09-27: 20 items, fresh today. Teasers (~75 chars) + long content field (~1900 chars)."
+    },
+    {
+      "name": "MIT Technology Review",
+      "topic": "ai",
+      "url": "https://www.technologyreview.com",
+      "feed_url": "https://www.technologyreview.com/feed/",
+      "access_method": "rss",
+      "reputation": "Elite editorial reputation on AI research, ethics, societal impact; long-form analysis.",
+      "flags": {
+        "paywall": true,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Metered paywall on site, but the RSS feed currently carries FULL article text (9k-14k chars per item)."
+      },
+      "usability": "usable",
+      "reason": "Feed live: 10 items, newest 2026-09-25. Full text in feed today; treat as discovery + headlines since paywall terms can change."
+    },
+    {
+      "name": "VentureBeat",
+      "topic": "ai",
+      "url": "https://venturebeat.com",
+      "feed_url": null,
+      "access_method": "skipped",
+      "reputation": "Strong enterprise/AI desk; respected by practitioners for enterprise AI and infrastructure news.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Known feed URL https://venturebeat.com/feed/ exists but could not be verified."
+      },
+      "usability": "skipped",
+      "reason": "HTTP 429 rate-limit on 2026-09-27 during verification; per policy stopped hitting it. Bot protection may block the aggregator too. Retry later with backoff, or drop."
+    },
+    {
+      "name": "Wired",
+      "topic": "ai",
+      "url": "https://www.wired.com",
+      "feed_url": "https://www.wired.com/feed/rss",
+      "access_method": "rss",
+      "reputation": "Prestige tech journalism; AI, culture, policy, big-tech accountability.",
+      "flags": {
+        "paywall": true,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Metered paywall; feed is teaser-only (desc ~90-125 chars). Good for discovery + links."
+      },
+      "usability": "usable",
+      "reason": "Feed live 2026-09-27: 50 items, today's stories. Teaser-only; usable for headline/link discovery."
+    },
+    {
+      "name": "IEEE Spectrum",
+      "topic": "ai",
+      "url": "https://spectrum.ieee.org",
+      "feed_url": "https://spectrum.ieee.org/rss",
+      "access_method": "rss",
+      "reputation": "Authoritative professional-engineering voice; engineering-level AI, robotics, research.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "IMPORTANT: use /rss (redirects to /feeds/feed.rss). The /feed URL returns an HTML error page, not XML."
+      },
+      "usability": "usable",
+      "reason": "Feed live 2026-09-27: 30 items, story published today. Substantive descriptions (1k-15k chars)."
+    },
+    {
+      "name": "Platformer",
+      "topic": "ai",
+      "url": "https://www.platformer.news",
+      "feed_url": "https://www.platformer.news/rss/",
+      "access_method": "rss",
+      "reputation": "Casey Newton's influential insider newsletter on AI platform power, creator economy, policy. Large engaged following.",
+      "flags": {
+        "paywall": true,
+        "vendor_bias": false,
+        "opinionated": true,
+        "note": "Freemium: much content paid. Opinionated insider voice - flag as analysis, not neutral news."
+      },
+      "usability": "usable",
+      "reason": "Feed live: 15 items, newest 2026-09-25. Free posts carry full text (~23k chars); paid posts are teaser stubs."
+    },
+    {
+      "name": "Simon Willison (independent)",
+      "topic": "ai",
+      "url": "https://simonwillison.net",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "access_method": "rss",
+      "reputation": "Deeply trusted independent AI commentator; careful, source-linked commentary on models and tooling.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Personal blog: AI posts mixed with photography/bird posts - filter by content, not just recency."
+      },
+      "usability": "usable",
+      "reason": "Atom feed live 2026-09-27: 30 items, posted 2026-09-26. Long descriptions (up to ~8k chars)."
+    },
+    {
+      "name": "404 Media (watchlist only)",
+      "topic": "ai",
+      "url": "https://www.404media.co",
+      "feed_url": null,
+      "access_method": "skipped",
+      "reputation": "Worker-owned; strong tech-accountability investigations.",
+      "flags": {
+        "paywall": true,
+        "vendor_bias": false,
+        "opinionated": true,
+        "note": "Adversarial editorial stance toward big tech - flag bias wherever used. Watchlist only per research brief."
+      },
+      "usability": "skipped",
+      "reason": "Watchlist-only per brief: do not add as a primary source. No public RSS readily found."
+    },
+    {
+      "name": "Marketing Brew",
+      "topic": "marketing",
+      "url": "https://www.marketingbrew.com",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "#1 marketing newsletter in 2026 roundups; daily B2B marketing briefing, huge practitioner reach (Morning Brew network).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Newsletter-first outlet. Only RSS found on site is their podcast feed (feeds.megaphone.fm/MOBI6308694014) - not articles."
+      },
+      "usability": "partial",
+      "reason": "No public article RSS after checking /rss, /rss.xml, /feed, /feed/ and homepage source. The daily briefing requires an email subscription - Brad's call whether to subscribe."
+    },
+    {
+      "name": "Marketing Dive",
+      "topic": "marketing",
+      "url": "https://www.marketingdive.com",
+      "feed_url": null,
+      "access_method": "skipped",
+      "reputation": "Well-known industry newsroom for marketing news, trends, campaigns. Owned by Informa (trade-media conglomerate).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Informa-owned (neutral trade coverage, corporate ownership flagged)."
+      },
+      "usability": "skipped",
+      "reason": "Homepage returns HTTP 403 (bot protection); no public feed found across two probe rounds (/feed, /rss, /rss.xml, /feeds). Hostile to unauthenticated automation."
+    },
+    {
+      "name": "Adweek",
+      "topic": "marketing",
+      "url": "https://www.adweek.com",
+      "feed_url": "https://www.adweek.com/feed/",
+      "access_method": "rss",
+      "reputation": "Industry paper of record for advertising/marketing and brand news.",
+      "flags": {
+        "paywall": true,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Much content behind Adweek+ paywall; feed is teaser-only. robots.txt Disallow:/ lines are scoped to named scraper-bot UAs only (Googlebot allowed) - standard WP feed fetch works fine."
+      },
+      "usability": "usable",
+      "reason": "Feed live: 10 items, newest 2026-09-25 (2 days). Short teasers (65-200 chars) - discovery + links."
+    },
+    {
+      "name": "Social Media Today",
+      "topic": "marketing",
+      "url": "https://www.socialmediatoday.com",
+      "feed_url": null,
+      "access_method": "skipped",
+      "reputation": "Respected specialist newsroom for social media marketing news and platform updates. Informa-owned.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Informa-owned."
+      },
+      "usability": "skipped",
+      "reason": "Homepage returns HTTP 403 (bot protection, same Informa stack as Marketing Dive); no public feed found. Hostile to unauthenticated automation."
+    },
+    {
+      "name": "Search Engine Land",
+      "topic": "marketing",
+      "url": "https://www.searchengineland.com",
+      "feed_url": null,
+      "access_method": "skipped",
+      "reputation": "Practitioner bible for search marketing (SEO/PPC). High-value source for an agency audience.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Regrettable loss - this is the top SEO source. Worth revisiting via their newsletter signup (needs Brad) or a sanctioned API."
+      },
+      "usability": "skipped",
+      "reason": "Homepage returns HTTP 403 (bot protection, ~2KB body); no feed at /feed, /feed/, /rss, /rss.xml. Hostile to unauthenticated automation."
+    },
+    {
+      "name": "Social Media Examiner",
+      "topic": "marketing",
+      "url": "https://www.socialmediaexaminer.com",
+      "feed_url": "https://www.socialmediaexaminer.com/feed/",
+      "access_method": "rss",
+      "reputation": "Long-running authority on social media marketing strategy and how-tos; strong conference/community.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": null
+      },
+      "usability": "usable",
+      "reason": "Feed live: 25 items, newest 2026-09-24. Substantive descriptions (600-1500 chars) - near-full summaries."
+    },
+    {
+      "name": "Search Engine Journal",
+      "topic": "marketing",
+      "url": "https://www.searchenginejournal.com",
+      "feed_url": "https://www.searchenginejournal.com/feed/",
+      "access_method": "rss",
+      "reputation": "Widely read practitioner outlet for SEO news and analysis. Quality varies by contributor.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Contributor-quality variance - corroborate big claims."
+      },
+      "usability": "usable",
+      "reason": "Feed live 2026-09-27: 20 items, newest 2026-09-26. Teasers ~430 chars - good discovery feed."
+    },
+    {
+      "name": "HubSpot Blog",
+      "topic": "marketing",
+      "url": "https://blog.hubspot.com",
+      "feed_url": "https://blog.hubspot.com/marketing/rss.xml",
+      "access_method": "rss",
+      "reputation": "Excellent free research content on marketing strategy, research, trends. Commercial (HubSpot) - vendor bias.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": true,
+        "opinionated": false,
+        "note": "Vendor bias: HubSpot products get favorable framing. Feed is ~2.2MB/50 items - use a robust HTTP client (one proxy truncated the download during testing)."
+      },
+      "usability": "usable",
+      "reason": "Feed verified live: 50 items, newest 2026-09-23 (4 days). FULL article text in feed (8k-45k chars per item) - the richest marketing feed found."
+    },
+    {
+      "name": "Fireship",
+      "topic": "ai",
+      "url": "https://www.youtube.com/@Fireship",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2Xd-TjJByJyK2w1zNwY0zQ",
+      "access_method": "rss",
+      "reputation": "Fast, accurate 'code report'/AI news segments for developers; ~4.23M subs, enormous reach.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Matt Wolfe",
+      "topic": "ai",
+      "url": "https://www.youtube.com/@mreflow",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
+      "access_method": "rss",
+      "reputation": "Weekly AI news + tool demos (FutureTools); high velocity. Tool-affiliate flavor - verify claims.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": true,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Matthew Berman",
+      "topic": "ai",
+      "url": "https://www.youtube.com/@matthew_berman",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA",
+      "access_method": "rss",
+      "reputation": "Model releases and AI news coverage; strong niche audience (~623K).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "DeepLearning.AI",
+      "topic": "ai",
+      "url": "https://www.youtube.com/@DeepLearningAI",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcIXc5mJsHVYTZR1maL5l9w",
+      "access_method": "rss",
+      "reputation": "Andrew Ng's channel - courses and expert talks; authoritative education (~500K).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "3Blue1Brown",
+      "topic": "ai",
+      "url": "https://www.youtube.com/@3blue1brown",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1_uAIS3r8Vu6JjXWvastJg",
+      "access_method": "rss",
+      "reputation": "Best-in-class neural-net intuition via math visualizations (8M+ subs).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Lex Fridman",
+      "topic": "ai",
+      "url": "https://www.youtube.com/@lexfridman",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJIfeSCssxSC_Dhc5s7woww",
+      "access_method": "rss",
+      "reputation": "Long-form interviews with leading AI researchers; primary-source insight (3.5M+).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Google Search Central",
+      "topic": "marketing",
+      "url": "https://www.youtube.com/@GoogleSearchCentral",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVhDYDVo3AqyMIKtMLSrcEg",
+      "access_method": "rss",
+      "reputation": "Official search/SEO guidance from Google; primary source (~757K).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": true,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Ahrefs",
+      "topic": "marketing",
+      "url": "https://www.youtube.com/@AhrefsCom",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWquNQV8Y0_defMKnGKrFOQ",
+      "access_method": "rss",
+      "reputation": "Deep SEO tutorials and data studies; top engagement. Vendor (Ahrefs tool).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": true,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Brian Dean (Backlinko)",
+      "topic": "marketing",
+      "url": "https://www.youtube.com/@BrianDean",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCx7J37QuXsGL7QG6SMIpqKg",
+      "access_method": "rss",
+      "reputation": "SEO/marketing education with rigorous case studies; top engagement.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Semrush",
+      "topic": "marketing",
+      "url": "https://www.youtube.com/@semrush",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1I8fcAdjxy-YgChuzUIUPw",
+      "access_method": "rss",
+      "reputation": "SEO/content marketing education. Vendor (Semrush tool).",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": true,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Neil Patel",
+      "topic": "marketing",
+      "url": "https://www.youtube.com/@neilpatel",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl-Zrl0QhF66lu1aGXaTbfw",
+      "access_method": "rss",
+      "reputation": "Broad marketing tactics, huge reach. Heavy self-promotion - verify claims.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Channel ID verified live 2026-09-27 via handle page; videos.xml feed returns 200."
+      },
+      "usability": "usable",
+      "reason": "Official YouTube channel RSS feed verified working today."
+    },
+    {
+      "name": "Andrej Karpathy (@karpathy)",
+      "topic": "ai",
+      "url": "https://x.com/karpathy",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "Most trusted public researcher signal; technical depth. Handle corroborated.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Yann LeCun (@ylecun)",
+      "topic": "ai",
+      "url": "https://x.com/ylecun",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "Extremely active on AI research debate. Opinionated/combative at times - flag tone.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Andrew Ng",
+      "topic": "ai",
+      "url": "https://www.linkedin.com/in/andrewyng",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "Research-to-industry translation, education leadership. Handle not individually verified this pass.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X / LinkedIn. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Demis Hassabis",
+      "topic": "ai",
+      "url": "https://x.com/demishassabis",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "DeepMind research direction. Corporate-source bias (Google DeepMind). Handle not individually verified this pass.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X / LinkedIn. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Simon Willison",
+      "topic": "ai",
+      "url": "https://x.com/simonw",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "Careful, source-linked commentary on models and tooling. Handle not individually verified this pass.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Fei-Fei Li",
+      "topic": "ai",
+      "url": "https://www.linkedin.com/in/feifeili",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "Vision research pioneer, policy voice. Handle not individually verified this pass.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X / LinkedIn. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Gary Vaynerchuk (@garyvee)",
+      "topic": "marketing",
+      "url": "https://x.com/garyvee",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "Ranked #1 marketing expert in 2026 study; enormous reach. Hustle-culture framing - flag.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X / Instagram / LinkedIn. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Neil Patel (@neilpatel)",
+      "topic": "marketing",
+      "url": "https://x.com/neilpatel",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "Top-ranked expert; SEO/growth content at scale. Heavy self-promotion - verify claims.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X / LinkedIn / Instagram. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Rand Fishkin (@randfish)",
+      "topic": "marketing",
+      "url": "https://x.com/randfish",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "SEO and audience-research authority (SparkToro); independent voice.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: X / LinkedIn. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Dharmesh Shah",
+      "topic": "marketing",
+      "url": "https://www.linkedin.com/in/dharmesh",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "HubSpot co-founder (700K+ followers); inbound marketing and startup insight. Vendor bias.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: LinkedIn. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "name": "Jay Baer",
+      "topic": "marketing",
+      "url": "https://www.instagram.com/jaybaer",
+      "feed_url": null,
+      "access_method": "needs_brad",
+      "reputation": "Social and content strategy veteran (Convince & Convert); active multi-platform.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": false,
+        "opinionated": false,
+        "note": "Platform: Instagram / X / TikTok / LinkedIn. No unauthenticated scraping - login wall verified (X serves login interstitial to logged-out fetches)."
+      },
+      "usability": "skipped",
+      "reason": "Needs authenticated API (X API is paid tiers) or official account access. No accounts, keys, or OAuth created per task scope - needs Brad."
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.smashingmagazine.com/feed/",
+      "flags": {
+        "note": "40 items in feed; newest item 2026-09-16. Fully open, no paywall on articles.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Smashing Magazine",
+      "reason": "HTTP 200, valid XML, 40 items, fresh (newest 2026-09-16). Gold-standard practitioner publication; feed officially documented.",
+      "reputation": "Gold-standard web design/dev publication; conferences and books add authority. Brad's report ranked it #2 overall.",
+      "topic": "design",
+      "url": "https://www.smashingmagazine.com",
+      "usability": "usable"
+    },
+    {
+      "access_method": "manual",
+      "feed_url": null,
+      "flags": {
+        "note": "robots.txt Disallow: /feed for all agents; /rss/ URL is a user-profile page, not a feed. Judged Sites of the Day, updated daily.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Awwwards",
+      "reason": "No public feed or API. robots.txt explicitly disallows /feed. Showcase gallery = human-browsable curation; no clean automation path.",
+      "reputation": "Premier web-design awards/showcase; highest prestige among design galleries. Note aesthetic bias (avant-garde over accessibility).",
+      "topic": "design",
+      "url": "https://www.awwwards.com/websites/sites_of_the_day/",
+      "usability": "partial"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.nngroup.com/feed/rss/",
+      "flags": {
+        "note": "20 items; newest 2026-09-25. Research articles free; training/consulting is the paid business.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Nielsen Norman Group",
+      "reason": "HTTP 200, valid XML, 20 items, fresh (newest 2026-09-25). Evidence-based UX research authority.",
+      "reputation": "The UX research authority; cited across the industry. Brad's report ranked it #7 overall.",
+      "topic": "design",
+      "url": "https://www.nngroup.com",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://alistapart.com/main/feed/",
+      "flags": {
+        "note": "20 items but newest is 2026-06-30 \u2014 very low velocity. Evergreen essays, not news.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "A List Apart",
+      "reason": "HTTP 200, valid XML, but newest item is 2026-06-30 (3 months old). Usable as an evergreen essay archive; not a news signal.",
+      "reputation": "Foundational web-design publication; high editorial bar, historically influential on web standards.",
+      "topic": "design",
+      "url": "https://alistapart.com",
+      "usability": "partial"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://css-tricks.com/feed/",
+      "flags": {
+        "note": "15 items; newest 2026-08-31.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "CSS-Tricks",
+      "reason": "HTTP 200, valid XML, 15 items, fresh (newest 2026-08-31). Practitioner CSS/front-end tutorials.",
+      "reputation": "Beloved practitioner reference for CSS and front-end techniques; long-running community trust.",
+      "topic": "design",
+      "url": "https://css-tricks.com",
+      "usability": "usable"
+    },
+    {
+      "access_method": "fetch",
+      "feed_url": null,
+      "flags": {
+        "note": "Documented RSS URL now returns HTTP 410 Gone; no alternate link on homepage. Articles index page is polite-scrapable today (robots.txt permissive: only /cgi-bin/ and /wp-admin/ disallowed).",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Codrops",
+      "reason": "RSS is dead (410). Fallback: scrape the https://tympanus.net/codrops/ articles index \u2014 dated article URLs present, fresh posts Sep 24-26, 2026. Partial: no push feed, needs polling.",
+      "reputation": "Top inspiration source for experimental UI, animations, and creative front-end work; publishing since 2009.",
+      "topic": "design",
+      "url": "https://tympanus.net/codrops/",
+      "usability": "partial"
+    },
+    {
+      "access_method": "manual",
+      "feed_url": null,
+      "flags": {
+        "note": "Single polite request returned HTTP 429. No public feed found. Human-browsable gallery only; do not poll.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "SiteInspire",
+      "reason": "No feed found, and the site rate-limited (429) a single polite request. Manual curation only; automation-hostile.",
+      "reputation": "Long-running curated web-design gallery; respected showcase, lower velocity than Awwwards.",
+      "topic": "design",
+      "url": "https://www.siteinspire.com",
+      "usability": "partial"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://uxdesign.cc/feed",
+      "flags": {
+        "note": "Medium publication feed; 10 items; newest item today 2026-09-27. Quality varies by contributor.",
+        "opinionated": true,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "UX Collective",
+      "reason": "HTTP 200, valid XML (Medium standard), 10 items, very fresh (newest today 2026-09-27). Community UX articles and case studies.",
+      "reputation": "Large UX practitioner community on Medium; high velocity, quality varies by contributor.",
+      "topic": "design",
+      "url": "https://uxdesign.cc",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVyRiMvfUNMA1UPlDPzG5Ow",
+      "flags": {
+        "note": "15 videos in feed; newest 2026-09-18. Channel ID confirmed from the live @DesignCourse page.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "DesignCourse (Gary Simon) \u2014 YouTube",
+      "reason": "Channel ID verified from the live channel page; official YouTube RSS feed returns 200 with 15 fresh videos.",
+      "reputation": "~1.11M subs; one of the largest design channels; UI/UX and front-end tutorials.",
+      "topic": "design",
+      "url": "https://www.youtube.com/@DesignCourse",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7dywl5wDxTu1RM3eJ_h9Q",
+      "flags": {
+        "note": "15 videos; newest 2026-09-27. Channel ID confirmed from the live @FluxAcademy page.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Flux Academy \u2014 YouTube",
+      "reason": "Channel ID verified from the live channel page; official YouTube RSS feed returns 200 with 15 fresh videos.",
+      "reputation": "~816K subs (Ran Segall); web design, freelancing, and design-business content.",
+      "topic": "design",
+      "url": "https://www.youtube.com/@FluxAcademy",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-b3c7kxa5vU-bnmaROgvog",
+      "flags": {
+        "note": "15 videos; newest 2026-09-27. Channel ID confirmed from the live @TheFutur page.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "The Futur \u2014 YouTube",
+      "reason": "Channel ID verified from the live channel page; official YouTube RSS feed returns 200 with 15 fresh videos.",
+      "reputation": "Chris Do's design-business/branding/pricing channel; the professional-practice voice in design.",
+      "topic": "design",
+      "url": "https://www.youtube.com/@TheFutur",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvBGFeXbBrq3W9_0oNLJREQ",
+      "flags": {
+        "note": "15 videos; newest 2026-09-27. Channel ID confirmed from the live @JesseShowalter page.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Jesse Showalter \u2014 YouTube",
+      "reason": "Channel ID verified from the live channel page; official YouTube RSS feed returns 200 with 15 fresh videos.",
+      "reputation": "Web design + development workflow tutorials; respected practitioner educator.",
+      "topic": "design",
+      "url": "https://www.youtube.com/@JesseShowalter",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2oCugzU6W8-h95W7eBTUEg",
+      "flags": {
+        "note": "15 videos; newest 2026-09-22. Channel ID confirmed via nngroup.com's own outbound link list. (The @NNGUX handle 404s; the real channel URL is youtube.com/channel/UC2oCugzU6W8-h95W7eBTUEg.)",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "NN/g \u2014 YouTube",
+      "reason": "Channel ID verified via NN/g's own site links; official YouTube RSS feed returns 200 with 15 fresh videos.",
+      "reputation": "Research-backed UX videos from the UX authority itself.",
+      "topic": "design",
+      "url": "https://www.youtube.com/channel/UC2oCugzU6W8-h95W7eBTUEg",
+      "usability": "usable"
+    },
+    {
+      "access_method": "needs_brad",
+      "feed_url": null,
+      "flags": {
+        "note": "x.com/awwwards returns HTTP 200 to anonymous requests but serves a login-walled shell \u2014 no post content retrievable without an account.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "@awwwards (X)",
+      "reason": "Public profile exists but content requires login. Needs Brad to connect an X account or approve API access.",
+      "reputation": "Highest-velocity design showcase feed; massive designer following.",
+      "topic": "design",
+      "url": "https://x.com/awwwards",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "needs_brad",
+      "feed_url": null,
+      "flags": {
+        "note": "instagram.com/awwwards/ returns HTTP 200 but the page contains login-redirect markers \u2014 no post content without login.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "@awwwards (Instagram)",
+      "reason": "Profile page reachable but content login-walled. Needs Brad's Instagram connection.",
+      "reputation": "Huge design showcase account; daily inspiration posts.",
+      "topic": "design",
+      "url": "https://www.instagram.com/awwwards/",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "needs_brad",
+      "feed_url": null,
+      "flags": {
+        "note": "No unauthenticated access path checked cleanly; all Meta/IG surfaces are login-walled.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "@dribbble (Instagram/X)",
+      "reason": "Largest design-community inspiration feed, but both platforms require login for content. Needs Brad's connected accounts.",
+      "reputation": "Largest design-community inspiration feed.",
+      "topic": "design",
+      "url": "https://www.instagram.com/dribbble/",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "needs_brad",
+      "feed_url": null,
+      "flags": {
+        "note": "No unauthenticated access path; X and LinkedIn both gate content behind login.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "@smashingmag (X/LinkedIn)",
+      "reason": "Article and conference distribution, but X/LinkedIn require login for content. Needs Brad's connected accounts.",
+      "reputation": "Smashing Magazine's article and conference insight distribution.",
+      "topic": "design",
+      "url": "https://x.com/smashingmag",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "needs_brad",
+      "feed_url": null,
+      "flags": {
+        "note": "No unauthenticated access path; Instagram/LinkedIn gate content behind login.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Chris Do / The Futur (Instagram/LinkedIn)",
+      "reason": "Design business and brand strategy voice, but content requires login. Needs Brad's connected accounts.",
+      "reputation": "Chris Do's design-business and brand-strategy voice.",
+      "topic": "design",
+      "url": "https://www.instagram.com/thefuturishere/",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "needs_brad",
+      "feed_url": null,
+      "flags": {
+        "note": "linkedin.com/company/nielsen-norman-group returns HTTP 200 but serves login-redirect markers; X @NNgroup likewise gated.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Nielsen Norman Group (LinkedIn/X)",
+      "reason": "Research-backed UX guidance, but both platforms login-wall content. Needs Brad's connected accounts.",
+      "reputation": "The UX research authority's social distribution.",
+      "topic": "design",
+      "url": "https://www.linkedin.com/company/nielsen-norman-group",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.elegantthemes.com/blog/feed/",
+      "flags": {
+        "note": "10 items; newest today 2026-09-27. Vendor-owned: product news is promotional, but tutorials are authoritative.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": true
+      },
+      "name": "Elegant Themes Blog",
+      "reason": "HTTP 200, valid XML, 10 items, fresh (newest today 2026-09-27). Primary source for Divi 5 releases and AI Agents coverage.",
+      "reputation": "Official Divi/WordPress news from Elegant Themes; Divi 5 in active development with frequent 2026 releases. Vendor-owned \u2014 promotional.",
+      "topic": "divi",
+      "url": "https://www.elegantthemes.com/blog/",
+      "usability": "usable"
+    },
+    {
+      "access_method": "skipped",
+      "feed_url": null,
+      "flags": {
+        "note": "www.reddit.com/r/divi/.rss returns HTTP 403; old.reddit.com/r/divi/.rss redirects to a login page. Reddit now requires authentication for RSS.",
+        "opinionated": true,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "r/divi",
+      "reason": "Unauthenticated RSS no longer works \u2014 403 on www, forced login on old.reddit. Would need Reddit OAuth app (Brad decision). Skipped per hard rule.",
+      "reputation": "Active Divi subreddit; practitioners and vendors participate; high troubleshooting velocity.",
+      "topic": "divi",
+      "url": "https://www.reddit.com/r/divi",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://divi.space/feed/",
+      "flags": {
+        "note": "10 items but newest is 2026-07-16 (2.5 months stale); items link to wpzone.co/blog \u2014 the brand appears merged into WP Zone. Commercial vendor.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": true
+      },
+      "name": "Divi Space",
+      "reason": "HTTP 200, valid XML, but stale (newest 2026-07-16) and the site appears merged into WP Zone. Partial: keep for archive value, not news.",
+      "reputation": "Established Divi ecosystem vendor (plugins, child themes, layouts, tutorials). Commercial.",
+      "topic": "divi",
+      "url": "https://divi.space",
+      "usability": "partial"
+    },
+    {
+      "access_method": "skipped",
+      "feed_url": null,
+      "flags": {
+        "note": "Both /feed/ and the homepage return HTTP 403 to a standard browser UA (Cloudflare bot protection). No polite path in.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Josh Hall",
+      "reason": "Site blocks all bot traffic (403 even on homepage). Hostile to automation \u2014 skipped per Brad's hard rule. Brad can subscribe to his newsletter/courses manually.",
+      "reputation": "Respected independent Divi & WordPress educator; tutorials and courses.",
+      "topic": "divi",
+      "url": "https://joshhall.co",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "fetch",
+      "feed_url": null,
+      "flags": {
+        "note": "RSS endpoint returns HTTP 410 Gone. WordPress REST API https://divilife.com/wp-json/wp/v2/posts works today (freshest post 2026-09-22) \u2014 but a JSON API can be restricted at any time, so treat as fragile. Commercial vendor (sells Divi products).",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": true
+      },
+      "name": "Divi Life",
+      "reason": "No RSS (410), but the public WP REST API /wp-json/wp/v2/posts returns posts with dates \u2014 a real working retrieval method, verified fresh (2026-09-22).",
+      "reputation": "Divi tutorials and products by Tim Strifler; known third-party Divi educator/vendor.",
+      "topic": "divi",
+      "url": "https://divilife.com",
+      "usability": "partial"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.peeayecreative.com/feed/",
+      "flags": {
+        "note": "10 items; newest 2026-09-22. Commercial vendor (sells Divi plugins/layouts) \u2014 tutorials are solid, product posts are promotional.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": true
+      },
+      "name": "Pee-Aye Creative",
+      "reason": "HTTP 200, valid XML, 10 items, fresh (newest 2026-09-22). Active third-party Divi specialist with Divi 5 content.",
+      "reputation": "Active third-party Divi specialist; plugins, layouts, tutorials. Commercial.",
+      "topic": "divi",
+      "url": "https://peeayecreative.com",
+      "usability": "usable"
+    },
+    {
+      "access_method": "needs_brad",
+      "feed_url": null,
+      "flags": {
+        "note": "facebook.com/groups/DiviThemeUsers returned HTTP 400 to an anonymous request \u2014 no public content surface. Joining requires a Facebook account and group approval.",
+        "opinionated": true,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "Official Divi Facebook Group",
+      "reason": "75,000+ members, largest Divi community, but zero anonymous access (400, login wall). Needs Brad to join with his Facebook account and approve Wren's monitoring approach.",
+      "reputation": "Largest Divi discussion community (75k+ members); high Q&A and showcase velocity. User-generated \u2014 verify advice.",
+      "topic": "divi",
+      "url": "https://www.facebook.com/groups/DiviThemeUsers",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuasRuWliU48RwnKXf9GesA",
+      "flags": {
+        "note": "15 videos; newest 2026-09-27. Channel ID confirmed from the live @elegantthemes page. Vendor-owned.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": true
+      },
+      "name": "Elegant Themes \u2014 YouTube",
+      "reason": "Channel ID verified from the live channel page; official YouTube RSS feed returns 200 with 15 fresh videos.",
+      "reputation": "Official Divi tutorials and Divi 5 walkthroughs; authoritative how-tos. Vendor-owned.",
+      "topic": "divi",
+      "url": "https://www.youtube.com/@elegantthemes",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://wordpress.org/news/feed/",
+      "flags": {
+        "note": "10 items; newest 2026-09-22 (WordPress 7.1.2 security release). Institutional (Automattic-adjacent) perspective.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "WordPress.org News",
+      "reason": "HTTP 200, valid XML, 10 items, fresh (newest 2026-09-22). Canonical primary source for core releases and security updates.",
+      "reputation": "Official WordPress project news; the canonical source for core/security announcements.",
+      "topic": "wordpress",
+      "url": "https://wordpress.org/news/",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://wptavern.com/feed/",
+      "flags": {
+        "note": "30 items; newest 2026-09-23. Current feed is podcast-episode heavy. Ownership/editorial-independence questions have surfaced during the Automattic/WP Engine dispute \u2014 treat as one voice among several.",
+        "opinionated": true,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "WP Tavern",
+      "reason": "HTTP 200, valid XML, 30 items, fresh (newest 2026-09-23). Long-running ecosystem newsroom; feed active.",
+      "reputation": "Long-running WordPress community newsroom (news, releases, acquisitions). Editorial-independence questions noted.",
+      "topic": "wordpress",
+      "url": "https://wptavern.com",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.wordfence.com/blog/feed/",
+      "flags": {
+        "note": "10 items; newest 2026-09-25 (weekly vulnerability report). Commercial security vendor \u2014 sells Wordfence; fastest CVE signal in the WP world.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": true
+      },
+      "name": "Wordfence Intelligence",
+      "reason": "HTTP 200, valid XML, 10 items, fresh (newest 2026-09-25). Fastest WP security signal (plugin/theme CVE write-ups, weekly vuln reports).",
+      "reputation": "Wordfence threat-research blog; the fastest WordPress vulnerability disclosure signal. Commercial vendor.",
+      "topic": "wordpress",
+      "url": "https://www.wordfence.com/blog/",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.wpbeginner.com/feed/",
+      "flags": {
+        "note": "Only 3 items in feed; newest 2026-09-16. Owned by Awesome Motive (OptinMonster, WPForms) \u2014 commercial bias in plugin recommendations.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": true
+      },
+      "name": "WPBeginner",
+      "reason": "HTTP 200, valid XML, fresh (newest 2026-09-16). Largest WP tutorial site; daily publishing pace.",
+      "reputation": "Largest WordPress tutorial/review site ('Wikipedia for WordPress'). Commercial: Awesome Motive-owned.",
+      "topic": "wordpress",
+      "url": "https://www.wpbeginner.com",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://www.therepository.email/feed",
+      "flags": {
+        "note": "10 items; newest 2026-09-25. Independent weekly reporting by Rae Morey; sponsored by Kinsta + MailPoet (disclosed). NOTE: the /rss.xml guess 404s \u2014 the working URL is /feed.",
+        "opinionated": true,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "The Repository",
+      "reason": "HTTP 200, valid XML at /feed (after 301), 10 items, fresh (newest 2026-09-25). Strong independent WP reporting, ~320 issues.",
+      "reputation": "Independent weekly WordPress reporting (Rae Morey, ex-journalist); covers the Automattic/WP Engine dispute closely. Sponsored by Kinsta + MailPoet (disclosed).",
+      "topic": "wordpress",
+      "url": "https://www.therepository.email",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://poststatus.com/feed/",
+      "flags": {
+        "note": "10 items but newest is 2026-07-24 \u2014 stale. Membership community; publishing may have moved behind the membership wall.",
+        "opinionated": false,
+        "paywall": true,
+        "vendor_bias": false
+      },
+      "name": "Post Status",
+      "reason": "HTTP 200, valid XML, but stale (newest 2026-07-24). Partial: archive value; verify current publishing location before relying.",
+      "reputation": "Professional WordPress community news and analysis; trusted by agencies/developers.",
+      "topic": "wordpress",
+      "url": "https://poststatus.com",
+      "usability": "partial"
+    },
+    {
+      "access_method": "rss",
+      "feed_url": "https://patchstack.com/feed/",
+      "flags": {
+        "note": "20 items; newest 2026-09-25. Commercial security vendor \u2014 strong CVE coverage, promotional framing on own products.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": true
+      },
+      "name": "Patchstack",
+      "reason": "HTTP 200, valid XML, 20 items, fresh (newest 2026-09-25). Strong vulnerability database and security research.",
+      "reputation": "WordPress vulnerability database and security research; cited alongside Wordfence on major 2026 CVEs. Commercial.",
+      "topic": "wordpress",
+      "url": "https://patchstack.com",
+      "usability": "usable"
+    },
+    {
+      "access_method": "skipped",
+      "feed_url": null,
+      "flags": {
+        "note": "Homepage and /feed/ both return HTTP 403 to a standard browser UA (Cloudflare bot protection). Independent curator newsletter.",
+        "opinionated": false,
+        "paywall": false,
+        "vendor_bias": false
+      },
+      "name": "The WP Weekly",
+      "reason": "Site blocks all bot traffic (403). Hostile to automation \u2014 skipped per Brad's hard rule. Newsletter subscription is the only path (Brad decision).",
+      "reputation": "Weekly curated newsletter for WP professionals by Davinder Singh Kainth (issue #307 current).",
+      "topic": "wordpress",
+      "url": "https://thewpweekly.com",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "Feed is real and verified (HTTP 200, application/rss+xml, 50 items), but the category mixes Southern Minnesota Scene and other regional-paper content, not cleanly Owatonna-only.",
+      "feed_url": "https://www.southernminn.com/search/?f=rss&t=article&c=owatonna_peoples_press&l=50&s=start_time&sd=desc",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://www.southernminn.com/owatonna_peoples_press/",
+      "name": "Owatonna People's Press (southernminn.com)",
+      "newsletter_url": null,
+      "notes": "SKIPPED: robots.txt explicitly blocks ~26 AI user agents including GPTBot, ChatGPT-User, ClaudeBot, Claude-Web, anthropic-ai, CCBot, PerplexityBot, Google-Extended, and Applebot-Extended. Hostile to AI-driven retrieval under Brad's rule. Kept feed_url only as verified evidence.",
+      "social_alternates": [],
+      "topic": "owatonna",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "rss",
+      "feed_note": "Real Drupal feed, HTTP 200, valid RSS, 10 items; newest entries dated 2026-09-23. robots.txt is a standard Drupal file with no AI-bot blocks.",
+      "feed_url": "https://steelecountytimes.com/rss.xml",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://steelecountytimes.com/",
+      "name": "Steele County Times",
+      "newsletter_url": null,
+      "notes": "Subscription page at /subscribe-0 (print/digital subscription, not a free newsletter). Best clean Owatonna daily feed found.",
+      "social_alternates": [
+        {
+          "status": "needs_brad",
+          "type": "facebook",
+          "url": "https://www.facebook.com/SteeleCountyTimes/"
+        },
+        {
+          "handle": "@JohnnieP_SCT",
+          "status": "needs_brad",
+          "type": "x"
+        }
+      ],
+      "topic": "owatonna",
+      "usability": "usable"
+    },
+    {
+      "access_method": "rss",
+      "feed_note": "Homepage declares feed; HTTP 200 XML, 32 items, newest 2026-09-27. Contains substantial syndicated / non-Owatonna regional content, so treat as regional rather than Owatonna-specific. robots.txt permits article/feed access with ordinary admin/search restrictions.",
+      "feed_url": "https://krforadio.com/feed/",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://krforadio.com/",
+      "name": "KRFO AM 1390",
+      "newsletter_url": "https://krforadio.com/newsletter",
+      "notes": "Newsletter signup page exists (no account created to inspect it). Feed is fresh and usable but regional in scope.",
+      "social_alternates": [
+        {
+          "handle": "@KRFOAM1390",
+          "status": "needs_brad",
+          "type": "x"
+        },
+        {
+          "status": "needs_brad",
+          "type": "facebook",
+          "url": "https://www.facebook.com/krforadio"
+        }
+      ],
+      "topic": "owatonna",
+      "usability": "partial"
+    },
+    {
+      "access_method": "rss",
+      "feed_note": "Old domains (kowzfm.com, krue92.com, thefanowatonna.com) all redirect to kowzmedia.com station pages, which all declare the same shared parent feed. Feed is HTTP 200 RSS, 10 items, newest 2026-09-21, but content is mostly weekly 'Dirt Show' posts \u2014 not a station-specific local-news stream.",
+      "feed_url": "https://kowzmedia.com/feed/",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://kowzmedia.com/",
+      "name": "KOWZ / KRUE / KFOW (KOWZ Media)",
+      "newsletter_url": null,
+      "notes": "Recorded as one combined source since the three stations share a single feed. Sparse and not breaking-news; manual checks of the station pages supplement it.",
+      "social_alternates": [
+        {
+          "status": "needs_brad",
+          "type": "facebook",
+          "url": "https://www.facebook.com/KOWZFM/"
+        }
+      ],
+      "topic": "owatonna",
+      "usability": "partial"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "No RSS: homepage declares no feed link and all standard feed paths (/feed/, /rss, /rss.xml, /atom.xml, /rss2.xml, /tncms/rss/) return 404.",
+      "feed_url": null,
+      "feed_verified": null,
+      "homepage": "https://www.keyc.com/",
+      "name": "KEYC (Mankato, Gray Media)",
+      "newsletter_url": null,
+      "notes": "SKIPPED: robots.txt explicitly blocks 13 AI/crawler user agents site-wide (GPTBot, ChatGPT-User, Google-Extended, CCBot, Amazonbot, anthropic-ai, Bytespider, ClaudeBot, Claude-Web, FacebookBot, omgili, PerplexityBot). Arc Publishing news sitemaps exist but are off-limits under Brad's rule.",
+      "social_alternates": [],
+      "topic": "owatonna",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "No RSS: same as KEYC \u2014 no head-declared feed, all standard feed paths return 404.",
+      "feed_url": null,
+      "feed_verified": null,
+      "homepage": "https://www.kttc.com/",
+      "name": "KTTC (Rochester, Gray Media)",
+      "newsletter_url": null,
+      "notes": "SKIPPED: identical Gray Media robots policy as KEYC \u2014 13 AI user agents blocked site-wide. News sitemaps exist but are off-limits under Brad's rule.",
+      "social_alternates": [],
+      "topic": "owatonna",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "manual",
+      "feed_note": "No RSS: dated Drupal-like site returns the homepage HTML with HTTP 200 for every tested feed path, robots.txt, and sitemap.xml. No <link rel=alternate> in head. No verified newsletter or social alternate.",
+      "feed_url": null,
+      "feed_verified": null,
+      "homepage": "http://www.elsegundoherald.org/",
+      "name": "El Segundo Herald",
+      "newsletter_url": null,
+      "notes": "Manual checking only \u2014 the site behaves as a catch-all archive with no automation path. Most directly El-Segundo-specific outlet, but thin and stale.",
+      "social_alternates": [],
+      "topic": "losangeles",
+      "usability": "partial"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "Homepage declares /feed/ but the feed returns HTTP 403 with an empty body (bot protection). Sitemap index works and exposes daily sitemaps, but is off-limits under Brad's rule.",
+      "feed_url": "https://www.dailybreeze.com/feed/",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://www.dailybreeze.com/",
+      "name": "Daily Breeze",
+      "newsletter_url": null,
+      "notes": "SKIPPED: robots.txt explicitly prohibits (1) text and data mining and (2) use of content for retrieval augmented generation, grounding, training, or development of ML/AI systems, plus blocks many AI bots. Site is metered/paywalled. Kept feed_url only as verified evidence.",
+      "social_alternates": [
+        {
+          "handle": "@DailyBreezeNews",
+          "status": "needs_brad",
+          "type": "x"
+        }
+      ],
+      "topic": "losangeles",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "tbrnews.com now 301-redirects to https://www.dailybreeze.com/the-beach-reporter/ \u2014 the paper has been folded into the Daily Breeze site as a category. The category feed (dailybreeze.com/the-beach-reporter/feed/) inherits Daily Breeze's bot protection and anti-AI policy.",
+      "feed_url": null,
+      "feed_verified": null,
+      "homepage": "https://tbrnews.com/",
+      "name": "The Beach Reporter",
+      "newsletter_url": null,
+      "notes": "SKIPPED: same MediaNewsGroup policy as Daily Breeze. Do not treat as an independent source going forward.",
+      "social_alternates": [],
+      "topic": "losangeles",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "Feeds technically excellent: /index.rss verified (HTTP 200, 95 items) and local feed /local/rss2.0.xml verified (HTTP 200, 19 items, newest 2026-09-27). Headlines/summaries retrievable; full articles behind a metered paywall.",
+      "feed_url": "https://www.latimes.com/local/rss2.0.xml",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://www.latimes.com/",
+      "name": "Los Angeles Times",
+      "newsletter_url": "https://membership.latimes.com/newsletters/",
+      "notes": "SKIPPED: robots.txt explicitly blocks GPTBot, ClaudeBot, Diffbot, and ImagesiftBot site-wide (Disallow: /). Hostile to AI-driven retrieval under Brad's rule. Kept feed_url only as verified evidence. Newsletters exist but signup needs Brad's choice.",
+      "social_alternates": [
+        {
+          "handle": "@latimes",
+          "status": "needs_brad",
+          "type": "x"
+        },
+        {
+          "status": "needs_brad",
+          "type": "facebook",
+          "url": "https://www.facebook.com/latimes"
+        },
+        {
+          "handle": "@latimes",
+          "status": "needs_brad",
+          "type": "instagram"
+        }
+      ],
+      "topic": "losangeles",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "Atom feed verified: HTTP 200, application/atom+xml, 33 fresh entries. Publishes feed and news sitemaps.",
+      "feed_url": "https://laist.com/index.atom",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://laist.com/",
+      "name": "LAist",
+      "newsletter_url": "https://laist.com/newsletters",
+      "notes": "SKIPPED: robots.txt explicitly blocks GPTBot, ChatGPT-User, and CCBot. Hostile to AI-driven retrieval under Brad's rule. Kept feed_url only as verified evidence.",
+      "social_alternates": [
+        {
+          "handle": "@laistofficial",
+          "status": "needs_brad",
+          "type": "facebook"
+        },
+        {
+          "handle": "@laistofficial",
+          "status": "needs_brad",
+          "type": "instagram"
+        }
+      ],
+      "topic": "losangeles",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "Feed verified: HTTP 200 RSS, 19 fresh items, newest 2026-09-27. Working sitemap and news sitemap.",
+      "feed_url": "https://ktla.com/feed/",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://ktla.com/",
+      "name": "KTLA 5",
+      "newsletter_url": null,
+      "notes": "SKIPPED: robots.txt explicitly blocks GPTBot, PerplexityBot, and other AI agents. Hostile to AI-driven retrieval under Brad's rule. Kept feed_url only as verified evidence.",
+      "social_alternates": [
+        {
+          "handle": "@KTLA",
+          "status": "needs_brad",
+          "type": "x"
+        }
+      ],
+      "topic": "losangeles",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "skipped",
+      "feed_note": "Feed verified: HTTP 200 XML, 20 items with fresh 2026-09-27 dates. Homepage declares it via <link rel=alternate>. Working sitemap (news/web/video/images).",
+      "feed_url": "https://abc7.com/feed/",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://abc7.com/",
+      "name": "ABC7 Los Angeles",
+      "newsletter_url": null,
+      "notes": "SKIPPED: robots.txt explicitly blocks anthropic-ai, ChatGPT-User, CCBot, Applebot-Extended, and others. Hostile to AI-driven retrieval under Brad's rule. Kept feed_url only as verified evidence.",
+      "social_alternates": [],
+      "topic": "losangeles",
+      "usability": "skipped"
+    },
+    {
+      "access_method": "rss",
+      "feed_note": "Feed verified: HTTP 200, application/rss+xml, 75 items, newest 2026-09-27. robots.txt is permissive (User-agent: * Allow: /, only /api/, /alco/, /wpc, /search disallowed) with no AI-bot blocks. Sitemap index works.",
+      "feed_url": "https://easyreadernews.com/feed/",
+      "feed_verified": "2026-09-27",
+      "homepage": "https://easyreadernews.com/",
+      "name": "Easy Reader News",
+      "newsletter_url": null,
+      "notes": "Best clean South Bay / El Segundo-area feed. No newsletter or social links found on homepage. Only LA-market outlet fully usable under Brad's rule.",
+      "social_alternates": [],
+      "topic": "losangeles",
+      "usability": "usable"
+    },
+    {
+      "name": "HubSpot Blog (Marketing)",
+      "topic": "marketing",
+      "url": "https://blog.hubspot.com/marketing",
+      "feed_url": "https://blog.hubspot.com/marketing/rss.xml",
+      "access_method": "rss",
+      "reputation": "HubSpot's official marketing blog \u2014 4.5M+ monthly readers; strong on AI-in-marketing how-tos (AEO, prompting, campaign AI). Vendor-tinted toward HubSpot products but genuinely educational.",
+      "flags": {
+        "paywall": false,
+        "vendor_bias": true,
+        "opinionated": false,
+        "note": "Vendor bias: HubSpot product CTAs embedded in posts; content itself is reputable and widely cited."
+      },
+      "usability": "usable",
+      "reason": "Feed live 2026-09-27: full RSS 2.0, fresh items (newest 2026-09-23, AEO checker guide). Added as the verified feed from the Helpful Resources AI-learning list (Brad, 2026-09-27). Pairs with Wren's 'HubSpot Academy: AI for Marketers' list entry."
+    }
+  ]
+}

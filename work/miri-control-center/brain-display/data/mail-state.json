@@ -1,0 +1,18 @@
+{
+ "flip": {
+  "date": "2026-11-02",
+  "mx_live": true,
+  "status": "done",
+  "summary": "MX/SPF/DKIM/DMARC verified live on the VPS; mailbox content copied and verified; one-shot intake torn down; temporary master login removed."
+ },
+ "mailboxes": {
+  "brad@frederickstudios.com": {
+   "messages": 121
+  },
+  "info@frederickstudios.com": {
+   "messages": 24
+  }
+ },
+ "source": "mail_state.py \u2014 live doveadm + public DNS read",
+ "updated": "2026-11-02"
+}

@@ -1,0 +1,73 @@
+{
+ "deadlines": [
+  {
+   "date": "2026-11-21",
+   "id": "kvm-renew",
+   "note": "The studio VPS renews Nov 21, 2026 (Sloane's date, governs — supersedes the stale Oct 21 line). Separate clock: Hostinger hosting expires Dec 7, account kill Jan 1, 2027.",
+   "owner": "Sloane",
+   "title": "VPS (KVM) renewal"
+  },
+  {
+   "date": "daily",
+   "id": "brew",
+   "note": "",
+   "owner": "Miri",
+   "title": "Morning Brew"
+  },
+  {
+   "date": "daily 11:44 PM",
+   "id": "doku",
+   "note": "",
+   "owner": "Doku Crew",
+   "title": "Doku Crew nightly"
+  },
+  {
+   "date": "2026-11-12",
+   "id": "dmarc-step-up",
+   "owner": "Brad",
+   "title": "DMARC step-up checkpoint",
+   "note": "Brad's Oct 29 sequence: if the DMARC aggregate reports are clean, DMARC moves to p=quarantine and SPF tightens to -all. Any unknown legitimate sender stops it — no edits, report to main."
+  },
+  {
+   "date": "2026-12-01",
+   "id": "hostinger-exit-readiness",
+   "owner": "Sloane",
+   "title": "Hostinger exit — readiness target",
+   "note": "Studio mail FLIPPED Nov 2 — MX/SPF/DKIM/DMARC live on the VPS, both mailboxes' content copied and verified, intake torn down, flip closed. Remaining Hostinger clock: hosting expires Dec 7; account kill date Jan 1, 2027."
+  }
+ ],
+ "meta": {
+  "note": "Deadlines are tracked here; spend and invoicing stay with Sloane.",
+  "source": "Studio operations log",
+  "updated": "2026-11-02"
+ },
+ "runbooks": [
+  {
+   "id": "rb-deploy",
+   "steps": [
+    "rsync -a --delete app/ vps-deploy:/opt/miri-app/",
+    "ssh vps-deploy 'chmod -R a+rX /opt/miri-app'",
+    "Live-fetch verify"
+   ],
+   "title": "App deploy"
+  },
+  {
+   "id": "rb-cache",
+   "steps": [
+    "LiteSpeed Purge All + CSS/JS purge in wp-admin",
+    "Hostinger hPanel CDN purge",
+    "Fresh logged-out verification"
+   ],
+   "title": "Site cache flush"
+  },
+  {
+   "id": "rb-monitor",
+   "steps": [
+    "Check ~/workspace/site-monitor/state/",
+    "UP wins from either vantage point",
+    "DOWN needs both, 2 runs in a row"
+   ],
+   "title": "Uptime monitor check"
+  }
+ ]
+}

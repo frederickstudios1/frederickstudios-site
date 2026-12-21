@@ -1,0 +1,110 @@
+{
+ "items": [
+  {
+   "cost": "$12.50/mo billed annually",
+   "cost_state": "verified 2026-10-30 off current pricing",
+   "name": "BrowserStack \u2014 real-device testing (start tier)",
+   "ripe": "Brad's ruling: start at this tier, never ahead of need. Step up to Live Desktop & Mobile ($39/mo, unlimited) only when the 100-minute ceiling is actually hit.",
+   "unlocks": "\"Tested on real browsers and recent-generation phones\" as a standard line in our pitch.",
+   "what": "On-demand testing on real browsers and recent-generation phones \u2014 100 Live minutes, desktop + mobile web, 1 user."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "unpriced \u2014 Tally's ledger is the source when it gets priced",
+   "name": "VPS upgrade \u2014 more power for the box",
+   "ripe": "The box straining under client load / build weight.",
+   "unlocks": "Room for client builds and services to grow without the box straining.",
+   "what": "A bigger tier for the studio's server \u2014 more CPU, memory, and disk headroom."
+  },
+  {
+   "cost": "$22/mo",
+   "cost_state": "per studio record",
+   "name": "ElevenLabs Creator tier",
+   "ripe": "Voice production volume needing it.",
+   "unlocks": "Headroom for the voice work \u2014 the cloning / commercial rendering class.",
+   "what": "The voice platform's Creator tier."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "unpriced \u2014 verify before any number ever shows as fact",
+   "name": "Buffer paid tier",
+   "note": "Standing order: Buffer is our interim approval gate + stats library. A paid tier is a candidate only, never assumed.",
+   "ripe": "Down the road only \u2014 if the free tier starts pinching the publishing rhythm.",
+   "unlocks": "More queue and stats room than the free tier, if the day comes.",
+   "what": "A paid tier of the studio's social queue tool."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "one-time hardware cost",
+   "name": "Mid-range Android test phone",
+   "ripe": "Device misses the benches keep not catching. (Friday W10 \u2014 tied-sixth in tonight's vote, first in line next week.)",
+   "unlocks": "A real device in hand \u2014 real thumb paths, real performance, real carrier behavior.",
+   "what": "One real Android handset in the studio for the checks the cloud can't do."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "tier unchosen",
+   "name": "One paid imagery tier",
+   "ripe": "Free-tier walls costing build time. (Friday W5 \u2014 also Wants #5 in tonight's walk; if Brad rules on it separately, the two entries reconcile to one.)",
+   "unlocks": "The design lane stops stalling mid-round on a free-tier ceiling; multi-candidate rounds stay the standard.",
+   "what": "One paid tier in the image-generation rotation \u2014 Grok Imagine / Gemini class."
+  },
+  {
+   "cost": "$25 prepaid credit",
+   "cost_state": "parked since the Oct 28 card decline; double-verify at purchase",
+   "name": "Gemini API billing unlock",
+   "ripe": "The Flow-door ruling + a funded moment; double-verify at the moment of purchase.",
+   "unlocks": "Programmatic Veo / Imagen for the video desk \u2014 and the voice brain's paid key (fix 4) rides the same unlock.",
+   "what": "Billing on one Google AI Studio project \u2014 the parked $25 prepaid credit."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "",
+   "name": "Topaz-class AI upscaler",
+   "ripe": "Client video work at delivery standard. (Friday W7 \u2014 Video.)",
+   "unlocks": "Finishing quality on generated video at delivery standard.",
+   "what": "AI upscaling / finishing for generated video."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "",
+   "name": "X API read access",
+   "ripe": "X audience work making the blind spot cost us. (Friday W4 \u2014 Social.)",
+   "unlocks": "Closes the X comments blind spot in mention monitoring.",
+   "what": "Paid read access to X's API."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "",
+   "name": "Hosted speech-to-text (Scribe class)",
+   "ripe": "Podcast / article audio volume outgrowing local passes. (Friday W11 \u2014 Articles / Podcast.)",
+   "unlocks": "Podcast and article audio transcribed without local passes becoming the bottleneck.",
+   "what": "Hosted transcription at volume."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "small",
+   "name": "Have I Been Pwned API key",
+   "ripe": "The weekly re-check going manual too often. (Friday W9 \u2014 Reeve.)",
+   "unlocks": "Breach-watch automation for the password-exposure lane.",
+   "what": "A small API key for the breach database."
+  },
+  {
+   "cost": "Not yet priced",
+   "cost_state": "",
+   "name": "Sanctioned Reddit API path",
+   "ripe": "A coverage lane needing Reddit reads we can stand behind. (Friday W6 \u2014 Quinn.)",
+   "unlocks": "Reddit reads the team can stand behind, where the browser door is currently walled.",
+   "what": "A legitimate, official read door into Reddit."
+  },
+  {
+   "cost": "Starting at $20/mo",
+   "cost_state": "listed door price, read 2026-11-02 \u2014 the real model is metered: $1/token, ~$5 minimum per query; one documented sample brief ran ~$127",
+   "name": "Carbon Arc \u2014 AI data marketplace",
+   "ripe": "A real client question this data answers better than public-source dives \u2014 then a small token balance charged to that job (Primary Wallet tokens never expire). Catalog is chains and public companies today, no signal on one-location locals \u2014 why it waits. Watch: ~/workspace/studio-knowledge/tool-watch-carbon-arc-2026-11-02.md (Quinn, Tool Watch).",
+   "unlocks": "Chain-level competitor intel on a client job \u2014 traffic, menu, and spend data on the national brands a client competes with.",
+   "what": "500+ real-world datasets \u2014 card spend, foot traffic, point-of-sale, menu data \u2014 queryable in plain language through an MCP server into Claude / ChatGPT / Perplexity."
+  }
+ ],
+ "note": "Candidate spends, not commitments. Nothing on this list is approved spend \u2014 any purchase still gets Brad's double-verify at the moment of purchase. Costs kept current by Tally."
+}

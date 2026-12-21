@@ -1,0 +1,58 @@
+{
+  "bridge": {
+    "auth": "header X-Bridge-Token must match /opt/miri-api/.token (same token as publish bridge)",
+    "base_path": "/api/mail-bridge",
+    "endpoints": {
+      "GET /health": "liveness -> {ok:true}",
+      "GET /inbox?limit=25": "latest messages -> [{uid, from, to, subject, date, snippet, seen}]",
+      "GET /message?uid=<n>": "full message -> {uid, from, to, subject, date, body_text, body_html?}",
+      "POST /mark-read": "{uid} -> mark seen",
+      "POST /send": "{to, subject, body_text, body_html?} -> sends FROM admin@frederickstudios.tech only; max 5 recipients; no bulk"
+    },
+    "send_policy": "Brad approves every draft in the console; the console POSTs /send only on his explicit publish action. Quill never auto-sends."
+  },
+  "dns": {
+    "dkim": {
+      "name": "miri1._domainkey",
+      "type": "TXT",
+      "value": "v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1zR07YqU4SqVjEN4y82Xf9YLqLB+rX5JxorYQcEGXVQoJVLNSCYHmFoFIMVpo2S6q0NyTP2pnZAvlC3Qp9R0iNzgSIv5AolkllBayuf1bTPP2He6Ftu5Nq7qc2iPM04yAiLxL85sTKQo0Q9qm4/KtUjswmMac2xy7gIAd4VH4rg7+d9l0OpBLmkNEY4ysNDMd65NypSxISFmorTquwNahcLSQL/WGDNkct1HNX34sgC916KhusZnQzqTkmp5gVmJSlWndmV4CgsiamGYmC3Ty0gEjwEEHmK/uEW559vOX/woewwFe4j0B6ffRNT1CzU1WfTdezmrH6vxZ9MeN6eBhwIDAQAB"
+    },
+    "dmarc": {
+      "name": "_dmarc",
+      "type": "TXT",
+      "value": "v=DMARC1; p=none; rua=mailto:admin@frederickstudios.tech"
+    },
+    "ptr_note": "Reverse DNS is srv1996344.hstgr.cloud (Hostinger default); HELO uses the same name so forward/reverse stay consistent.",
+    "spf": {
+      "name": "@",
+      "type": "TXT",
+      "value": "v=spf1 ip4:5.183.8.68 -all"
+    },
+    "zone": "frederickstudios.tech DNS is at Hostinger (dns-parking.com nameservers) \u2014 records below must be added in hPanel > DNS Zone Editor"
+  },
+  "mailbox": "admin@frederickstudios.tech",
+  "notes": "Mailbox lives on the Miri VPS. The static console NEVER talks IMAP/SMTP directly and NEVER holds the password \u2014 it talks to the mail bridge (same X-Bridge-Token auth pattern as the publish bridge). The bridge holds the mailbox credential server-side in /etc/quill-mail/credentials (mode 600).",
+  "owner": "Quill (Communication & Writing)",
+  "status": "live",
+  "transport": {
+    "imap": {
+      "host": "127.0.0.1",
+      "mechanism": "IMAP4rev1 PLAIN/LOGIN over loopback (Dovecot, localhost-only)",
+      "note": "Loopback-only. Used server-side by the mail bridge. Not exposed to the internet.",
+      "port": 143,
+      "username": "quill"
+    },
+    "inbound_mx": {
+      "delivers_to": "admin@frederickstudios.tech -> local user 'quill' (Maildir ~/Maildir)",
+      "mx": "10 frederickstudios.tech."
+    },
+    "smtp": {
+      "from_address": "admin@frederickstudios.tech",
+      "host": "127.0.0.1",
+      "mechanism": "SMTP submission, STARTTLS required, SASL PLAIN/LOGIN via Dovecot",
+      "note": "Loopback-only, authenticated. Port 25 is public for inbound MX delivery only; relay is closed (permit_mynetworks + permit_sasl_authenticated, reject_unauth_destination).",
+      "port": 587,
+      "username": "quill"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-11-02T19:01:15.911185+00:00",
+ "source": "articles/views.json (GA4) + live titles",
+ "articles": [
+  {
+   "slug": "what-actually-matters",
+   "title": "What Actually Matters on a Small Business Website",
+   "url": "https://frederickstudios.com/articles/what-actually-matters/",
+   "published": "2026-10-12",
+   "views": 10
+  },
+  {
+   "slug": "203-decisions-in-one-day",
+   "title": "203 Decisions in One Day",
+   "url": "https://frederickstudios.com/articles/203-decisions-in-one-day/",
+   "published": "2026-10-31",
+   "views": 5
+  },
+  {
+   "slug": "the-people-who-cant-let-go",
+   "title": "The People Who Can't Let Go, and the People Who Let Go Too Easily",
+   "url": "https://frederickstudios.com/articles/the-people-who-cant-let-go/",
+   "published": "2026-10-12",
+   "views": 4
+  },
+  {
+   "slug": "the-gimmick-trap",
+   "title": "The Gimmick Trap",
+   "url": "https://frederickstudios.com/articles/the-gimmick-trap/",
+   "published": "2026-10-12",
+   "views": 2
+  },
+  {
+   "slug": "tonight-we-went-live",
+   "title": "Tonight We Went Live",
+   "url": "https://frederickstudios.com/articles/tonight-we-went-live/",
+   "published": "2026-10-12",
+   "views": 1
+  },
+  {
+   "slug": "the-installed-conscience",
+   "title": "The Installed Conscience",
+   "url": "https://frederickstudios.com/articles/the-installed-conscience/",
+   "published": "2026-10-28",
+   "views": 0
+  },
+  {
+   "slug": "the-coffee-shop-that-doesnt-exist",
+   "title": "The Coffee Shop That Doesn't Exist",
+   "url": "https://frederickstudios.com/articles/the-coffee-shop-that-doesnt-exist/",
+   "published": "2026-10-24",
+   "views": 0
+  }
+ ]
+}

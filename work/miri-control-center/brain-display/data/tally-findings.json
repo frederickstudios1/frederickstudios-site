@@ -1,0 +1,86 @@
+{
+  "findings": [
+    {
+      "area": "Budget",
+      "detail": "Current stack is $226.07/mo (Oct 26 reconciliation, re-verified Nov 1: 8 subscriptions sum to $226.07). All priced landing items together add $219.29/mo, for a combined $445.36/mo \u2014 over the $300 development-phase test budget if EVERYTHING lands. Landing items: Rely $35 (decision pending), Buffer Essentials $20, ElevenLabs Creator $22, Twilio $5.30, Discord Nitro $9.99 (ruled cancel), Shopify POS Pro $89 (Jan 24, 2027), Shopify Basic step-up $38 (Jan 25, 2027). Unpriced and NOT in the total: HubSpot, QuickBooks. Deferred and NOT in the total: SuperGrok revival $30, Muse Maximum +$80 (combined would reach ~$525.36).",
+      "id": "T-08",
+      "recommendation": "Brad rules which landing items actually land, and in what order. Nothing here is automatic \u2014 the over-cap figure only materializes if every item lands.",
+      "severity": "review",
+      "title": "HEADLINE: full landing projection $445.36/mo exceeds the $300 test budget"
+    },
+    {
+      "area": "Infrastructure",
+      "detail": "frederickstudios.com sits on $30/mo shared hosting while the KVM 2 VPS ($13.99) already hosts Miri services. Ledger: shared hosting paid through Dec 7, 2026; site migration to the VPS stages late November, so the ~$30/mo saving starts at cutover, not before. Oct 29 reboot walk: Hostinger shared hosting only is wiped on Brad's word, account kill date Jan 1, 2027, readiness Dec 1.",
+      "id": "T-02",
+      "potential_saving": 30.0,
+      "recommendation": "Proceed on the already-ruled path: migrate the site to the VPS in late November, then close shared hosting. Flagged for Brad, never auto-acted.",
+      "severity": "review",
+      "title": "$30/mo site hosting vs $13.99/mo VPS already running"
+    },
+    {
+      "area": "Design tools",
+      "detail": "Divi AI FAILED its Oct 6 pass/fail test; its keep-for-images vs cancel decision has been open since Oct 13, 2026 and was never ruled \u2014 now older than one audit cycle. Since then Brad's Oct 25 ruling took Divi out of the studio's default build (specialist cases only). Softest line in the current stack.",
+      "id": "T-09",
+      "potential_saving": 21.36,
+      "recommendation": "Brad rules keep-for-images or cancel. At $21.36/mo it is the largest single saving that needs no migration work.",
+      "severity": "review",
+      "title": "Divi AI $21.36/mo \u2014 failed its test, decision open since Oct 13"
+    },
+    {
+      "area": "Infrastructure",
+      "detail": "Backbone for all Miri services. It renewed 2026-10-21 and the actual renewal charge is still unverified \u2014 the ledger carries $13.99 until the invoice is read. Nov 2026 price check confirms public KVM 2 renewal at $14.99/mo (2-yr term; monthly reference $24.49; intro $8.79-8.99). Expect the true line to be ~$14.99, a ~$1/mo step-up, not the $24.49 reference.",
+      "id": "T-04",
+      "recommendation": "Keep. Read the actual renewal invoice and correct the ledger cost from evidence (cost field only).",
+      "severity": "keep",
+      "title": "Hostinger KVM 2 $13.99 \u2014 keep; renewal charge still unverified"
+    },
+    {
+      "area": "AI",
+      "detail": "Primary voice/analysis (Gemini) and primary build/operations agent (Muse). Nov 2026 price check: Google AI Pro holds at $19.99/mo; Meta Muse Power holds at $20/mo (Maximum $100/mo, deferred). A Muse free tier exists but is insufficient for always-on studio use. Core stack.",
+      "id": "T-05",
+      "recommendation": "Keep.",
+      "severity": "keep",
+      "title": "Gemini $20 + Muse $20 \u2014 keep"
+    },
+    {
+      "area": "AI",
+      "detail": "Nov 2026 price check: Google AI Plus is now firmly $4.99/mo (was quoted $5-8 in October). Caveat that changes the math: since Oct 9, 2026, AI Plus no longer includes Pro-model access in the Gemini app (Flash/Flash-Lite only); Pro requires AI Pro or Ultra. A downgrade saves ~$15/mo but trades away the Pro model the studio uses for analysis.",
+      "id": "T-07",
+      "potential_saving": 15.0,
+      "recommendation": "Evaluate actual Gemini usage: if Pro-model access is load-bearing, keep Pro. If most use is voice/light, Plus at $4.99 is a real option. Brad rules.",
+      "severity": "watch",
+      "title": "Google AI Plus $4.99/mo \u2014 cheaper tier firmed, but Pro access removed from it"
+    },
+    {
+      "area": "Trials",
+      "detail": "Subscription registry (verified Oct 30, watch note Nov 1): Meta One Advanced (Instagram) trial converts Tue Nov 3, 2026 at $49.99/mo via Google Play on Visa ending 4193. It is NOT in Tally's ledger (trials are not subscriptions). Brad ruled Oct 27/29: cancel \u2014 the Nov 2 cancel reminder is armed and matches his cancel-the-day-before rule for attention-class trials.",
+      "id": "T-10",
+      "recommendation": "No ledger action. Confirm the Nov 2 cancellation happened; if the $49.99 charge lands Nov 3, flag immediately.",
+      "severity": "watch",
+      "title": "Meta Verified trial converts Nov 3 at $49.99/mo \u2014 not in ledger, cancel ruled"
+    },
+    {
+      "area": "Connectivity",
+      "detail": "Rely Home Internet gateway has been on trial since Oct 19 at $0 today. Its keep-or-drop checkpoint was Sat Oct 31, 2026, 9 AM PT \u2014 that date has passed and no outcome is recorded in the ledger yet. If kept, ~$35/mo joins the stack (current total becomes ~$261.07/mo).",
+      "id": "T-11",
+      "recommendation": "Record Brad's keep-or-drop outcome in the ledger. If kept, add Rely at $35/mo as a subscription; if dropped, close the planned entry.",
+      "severity": "watch",
+      "title": "Rely Home Internet \u2014 Oct 31 keep-or-drop checkpoint passed, outcome unrecorded"
+    },
+    {
+      "area": "Connectivity",
+      "detail": "T-Mobile's first bill was $84.73 (Oct 2026, per Brad's app screenshot Oct 21) \u2014 well above the ~$45-50/mo phone-only rate quoted during the T-Mobile deep dive. Ledger flags it: first bill, steady-state monthly to be confirmed on the second bill. AutoPay is ON, scheduled Nov 9, 2026 on VISA **4193.",
+      "id": "T-12",
+      "recommendation": "Read the second (November) bill when it lands and confirm the steady-state figure; correct the ledger from that evidence.",
+      "severity": "watch",
+      "title": "T-Mobile $84.73 first bill \u2014 steady state unconfirmed, second bill due ~Nov 9"
+    }
+  ],
+  "max_potential_saving": 66.36,
+  "meta": {
+    "audit": "2026-11-01",
+    "auditor": "Tally (A1) \u2014 November monthly audit",
+    "rule": "Tally reports. Brad rules keep/cut \u2014 the agent never cancels, moves, or touches billing. Ever."
+  },
+  "total_monthly": 226.07
+}

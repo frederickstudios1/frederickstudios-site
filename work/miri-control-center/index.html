@@ -75,6 +75,17 @@
   box-shadow:0 24px 60px rgba(0,0,0,.4),var(--glow-rest)}
 .proj-figure{margin:46px auto;max-width:1020px;padding:0 24px}
 .proj-figure figcaption{margin-top:12px;font-size:16px;line-height:1.5;color:var(--muted);text-align:center}
+/* ---- Live Brain display (staged Dec 21, 2026, Brad's ruling): the hero
+   still is replaced by the actual M.I.R.i. OS interface, running in the
+   visitor's browser from the brain-display/ bundle beside this page.
+   Exploratory only: no backend, no login, no working actions. ---- */
+.brain-display-shell{position:relative;width:100%;aspect-ratio:16/10;
+  border:1px solid var(--glass-border);border-radius:var(--radius);
+  box-shadow:0 24px 60px rgba(0,0,0,.4),var(--glow-rest);overflow:hidden;background:#030712}
+.brain-display-shell iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.brain-display-note{margin-top:12px;font-size:16px;line-height:1.5;color:var(--muted);text-align:center}
+.brain-display-note a{color:var(--blue-4);font-weight:600}
+@media (max-width:760px){.brain-display-shell{aspect-ratio:3/4}}
 @media (max-width:760px){.proj-hero{padding-top:36px}.proj-hero-media{margin-top:28px}}
 </style>
 </head>
@@ -130,7 +141,10 @@
       <h1 class="proj-title">Miri Control Center</h1>
       <p class="proj-dek">The surface Frederick Studios runs on: every department gathered onto one desk, every decision that needs the owner in one inbox — and over all of it, a living 3D brain that maps the whole studio, so the owner can see the business instead of reading reports about it.</p>
       <figure class="proj-hero-media">
-        <img src="/work/assets/brain-volume.jpg" alt="The Studio Brain: the studio drawn as a glowing brain, its areas lit as gold anchors with signals traveling between them">
+        <div class="brain-display-shell">
+          <iframe src="/work/miri-control-center/brain-display/" title="M.I.R.i. OS — the Studio Brain, live display: drag to look around, tap a node to open its panel" loading="lazy" allow="fullscreen"></iframe>
+        </div>
+        <figcaption class="brain-display-note">This is the actual interface, running live in your browser — drag it around, tap a node, open the panels. A look inside the studio&rsquo;s operating system — sample data, shown as built. <a href="/work/miri-control-center/brain-display/">Open it full-screen &rarr;</a></figcaption>
       </figure>
     </header>
 
@@ -139,11 +153,6 @@
       <p>The Control Center is not a new idea at Frederick Studios. It is the original one. When Brad first started building his AI studio — version 0.5, before there was a team, a roster, or a name for any of this — the picture in his head was a Jarvis: a living second brain he could actually see, with the studio’s projects floating inside it, where he could dig into any project and touch things that move instead of reading static reports.</p>
       <p>Everything the studio has built since has been growing toward that sketch. The Control Center is the sketch, built — adjusted to the way this studio actually works, not a generic dashboard theme.</p>
     </div>
-
-    <figure class="proj-figure rv">
-      <img src="/work/assets/brain-hero.jpg" alt="The Studio Brain constellation: nodes for the studio’s areas and work, joined by lines of light with pulses traveling between them" loading="lazy">
-      <figcaption>The brain as it stands today: 120 nodes in six clusters, with signals traveling between them — each one a real connection in the studio.</figcaption>
-    </figure>
 
     <div class="article-body wrap-read">
       <h2>What it is</h2>
@@ -154,11 +163,6 @@
       <h2>Publishing, with a gate</h2>
       <p>Approved work flows out through the desk to where it belongs — the website, the social channels, the calendar — and the desk records what actually went out. Nothing ships, posts, or spends without the approval the work requires. A claim on this site is a claim with a receipt behind it; the Control Center is where most of those receipts are born.</p>
     </div>
-
-    <figure class="proj-figure rv">
-      <img src="/work/assets/brain-deep.jpg" alt="A close view of the brain’s lower network: clusters of lit nodes joined by gold threads, a breadcrumb trail across the studio" loading="lazy">
-      <figcaption>Follow the thread: every connection is a breadcrumb. A client leads to their website; the website leads to the work running on it — nothing in the brain is decoration.</figcaption>
-    </figure>
 
     <div class="article-body wrap-read">
       <h2>The brain</h2>

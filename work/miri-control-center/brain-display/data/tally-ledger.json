@@ -1,0 +1,216 @@
+{
+ "meta": {
+  "agent": "A1",
+  "budget_cap": 300,
+  "budget_note": "Brad 2026-09-27: expects $150-$200/mo as services grow; $300/mo is the development-phase test budget (reframed 2026-10-12 — not a hard cap; revenue decides expansion). Flag any projection over $300. UPDATED Nov 1, 2026 (Brad's word, posting the October statement reconciliation): current run-rate $345.30/mo all-in (10 lines) — Muse Maximum (+$80) and the statement-verified VPS+backups figure (+$16.50) moved it over the $300 test line; personal lines (T-Mobile $84.73, Prime $7.74, Xbox $14.99 = $107.46) are inside that figure; studio-only run-rate is $237.84/mo. Priced landing items still add $219.29/mo if everything lands (combined $564.59).",
+  "budget_target": [
+   150,
+   200
+  ],
+  "currency": "USD",
+  "name": "Tally",
+  "planned": [
+   {
+    "cost_delta": 35.0,
+    "detail": "DECISION PENDING — $0 today. Rely Home Internet gateway on trial (shipped Oct 19, 2026). Keep-or-drop checkpoint: Sat Oct 31, 2026, 9 AM PT. If kept, ~$35/mo joins T-Mobile as the home-internet half of Brad's ~$90/mo connectivity stack. Counted in the potential total.",
+    "in_potential_total": true,
+    "service": "Rely Home Internet (T-Mobile trial)"
+   },
+   {
+    "cost_delta": 20.0,
+    "detail": "ON THE ADD LIST (Brad's pacing doctrine, 2026-10-21: ElevenLabs + Buffer are the only two adds; 2026-10-25: both come back full force when money lands). Buffer is FREE today (3 channels: FB, IG, X). Essentials at 4 channels (FB, IG, X + Threads) = $20/mo at the $5/channel annual rate ($24/mo if billed monthly). Counted in the potential total at $20.",
+    "in_potential_total": true,
+    "service": "Buffer Essentials (4 channels)"
+   },
+   {
+    "cost_delta": 22.0,
+    "detail": "ON THE ADD LIST (see Buffer note). Re-subscribe to Creator $22/mo: unlocks the banked cloned voices and includes ~275 ConvAI minutes/mo. Also the phone system's voice engine — do NOT double-count with the Twilio line. Counted in the potential total.",
+    "in_potential_total": true,
+    "service": "ElevenLabs Creator (re-subscribe)"
+   },
+   {
+    "cost_delta": 5.3,
+    "detail": "Phone system upgrade (Twilio trial ends Sun Nov 22, 2026 — no card on file, no auto-charge; upgrade is Brad's money decision). Two numbers (ASK-BRAD 310-275-2723 + the 310-693-5978 test line) at $1.15/mo each = $2.30, plus ~$3/mo call usage at a normal ~300-min month. With ElevenLabs Creator above, the whole phone operation runs ~$30/mo all-in (Oct 26 full-force model). Counted in the potential total.",
+    "in_potential_total": true,
+    "service": "Twilio phone upgrade (2 numbers + usage)"
+   },
+   {
+    "cost_delta": 9.99,
+    "detail": "Trial converts automatically unless cancelled: first charge Sat Jan 23, 2027 at $9.99/mo + tax (Discord direct). Cancel in Discord User Settings > Subscriptions before Jan 23, 2027 to avoid. Counted in the potential total.",
+    "in_potential_total": true,
+    "service": "Discord Nitro (trial conversion)"
+   },
+   {
+    "cost_delta": 89.0,
+    "detail": "First real charge Sun Jan 24, 2027 at $89/mo. Cancel-or-keep decision due BEFORE Jan 24, 2027 (studio watch). Counted in the potential total.",
+    "in_potential_total": true,
+    "service": "Shopify POS Pro"
+   },
+   {
+    "cost_delta": 38.0,
+    "detail": "Shopify Basic promo ($1/mo, already in subscriptions below) ends Mon Jan 25, 2027 and steps up to ~$39/mo. This entry is the +$38 step-up only, so Basic is never double-counted. Counted in the potential total.",
+    "in_potential_total": true,
+    "service": "Shopify Basic step-up ($1 -> ~$39)"
+   },
+   {
+    "detail": "CRM subscription when busy. Price TBD — NOT in the potential total.",
+    "in_potential_total": false,
+    "service": "HubSpot"
+   },
+   {
+    "detail": "Possible accounting subscription. Price TBD — NOT in the potential total.",
+    "in_potential_total": false,
+    "service": "QuickBooks"
+   },
+   {
+    "cost_delta": 30.0,
+    "detail": "NOT on the add list. Grok was cut 2026-10-02 (see meta.removed); a revival would be SuperGrok at the full $30/mo standalone tier, not a +$15 upgrade. NOT in the potential total.",
+    "in_potential_total": false,
+    "service": "SuperGrok (xAI) revival"
+   },
+   {
+    "cost_delta": 80.0,
+    "detail": "Deferred by Brad (Oct 2026). Meta Muse Power $20 -> Maximum $100 would add +$80/mo. NOT in the potential total; if pulled on top of everything, the combined figure becomes ~$525.36/mo.",
+    "in_potential_total": false,
+    "service": "Meta Muse Maximum upgrade"
+   }
+  ],
+  "receivables_line": {
+   "governing_check": "WEEKLY, with Tally normal pass (Safeguard #2 — Brad, 2026-10-30): every accrued hour is either INVOICED or CARRIED BY NAME on this line. An unnamed accrual is a defect — surfaced in the receipt to main, never sat on.",
+   "total_active": 74.75,
+   "updated": "2026-10-30"
+  },
+  "removed": [
+   {
+    "cost": 15.0,
+    "detail": "Removed in the 2026-10-26 reconciliation. Brad decided to cut Grok 2026-10-02 (not earning its keep); already excluded from Tally's 2026-10-12 reconciliation. The stale ledger file kept carrying it at $15/mo until this update.",
+    "service": "Grok (xAI)"
+   },
+   {
+    "cost": 15.0,
+    "detail": "Removed in the 2026-10-26 reconciliation. Starter subscription cancelled at Brad's order 2026-10-16, ended Oct 21, 2026 (billed rate on the account page was $6/mo; ledger carried $15). Account is now pay-as-you-go, $0 owing — nothing is being paid today. Re-subscribe path is the Creator $22/mo planned entry above.",
+    "service": "ElevenLabs (main subscription)"
+   },
+   {
+    "cost": 20.0,
+    "detail": "Was a planned/watch entry, never a ledger subscription. Cancelled 2026-10-10; not being paid. Removed from planned in the 2026-10-26 reconciliation.",
+    "service": "Claude Pro"
+   }
+  ],
+  "source": "Reconciled by Tally 2026-10-26 from: the 2026-10-12 Tally reconciliation ($146.34 stack), the 2026-10-21 T-Mobile first-bill entry, the Shopify verification (2026-10-23), the ElevenLabs cancellation record (2026-10-16/21), and ~/workspace/subscription-watch/registry.md. Approved by Brad 2026-10-26.",
+  "title": "Cost Hunter",
+  "total_monthly_combined": 564.59,
+  "total_monthly_current": 345.3,
+  "total_monthly_potential": 219.29,
+  "updated": "2026-11-01"
+ },
+ "one_offs": [
+  {
+   "amount": 4.67,
+   "date": "2026-10-16",
+   "detail": "UNIDENTIFIED — Google *Muse charge on Muse Maximum's activation day. Not a tier price ($20/$100); descriptor differs slightly from the $107.38 Maximum charge. Best reading: a small same-day charge at activation (proration or one-off). Logged on Brad's word, Nov 1, 2026. PENDING NOVEMBER: if it recurs, it becomes a named recurring line; if not, it closes as a one-off.",
+   "service": "Google Muse (unidentified)"
+  },
+  {
+   "amount": 1.41,
+   "date": "2026-10-14",
+   "detail": "UNIDENTIFIED — small Hostinger.Com charge, descriptor gives nothing more. One-off size; flagged at the Oct 2026 statement reconciliation, not chased.",
+   "service": "Hostinger (unidentified)"
+  }
+ ],
+ "receivables": [
+  {
+   "amount": 74.75,
+   "carried_by_name": true,
+   "client": "Business Development Associates (BDA)",
+   "components": [
+    {
+     "amount": 63.75,
+     "item": "Kristen design — 4.25h Oct 13, 2026 @ $15/hr (three brand directions, finish passes, imagery pass)"
+    },
+    {
+     "amount": 11.0,
+     "item": "Cash App instant-withdrawal fee — Invoice #005 collection (Brad order, 2026-10-16)"
+    }
+   ],
+   "detail": "ACTIVE RECEIVABLE — Brad's ruling, 2026-10-30 (via Sloane, Operations). Documented unbilled total from the next-invoice accrual log: Kristen's 4.25h Oct 13, 2026 design work, $63.75 @ $15/hr, + the $11.00 Cash App instant-withdrawal fee from Invoice #005's collection = $74.75. Owed from pre-pause work; collectible when BDA re-engages; future BDA charges accrue on top. Client ON HOLD: no invoice sent, nothing due until re-engagement, no contact. Source of truth: ~/workspace/goals/october-1-invoice-to-business-development-associates/next-invoice-accrual-log.md (totals also in files/bda-transition-ledger-2026-10-17.md). Receivables are tracked here for the money-in picture only — they are NOT part of the subscription spend totals.",
+   "hours": 4.25,
+   "invoiced": false,
+   "status": "active — on-hold client, no invoice sent, nothing due until re-engagement"
+  }
+ ],
+ "subscriptions": [
+  {
+   "category": "AI",
+   "cost": 20.0,
+   "cycle": "monthly",
+   "detail": "Primary AI: Sulafat voice everywhere, analysis, curation. HELD (Brad's word, Nov 1, 2026): the $20 line stays, but it did NOT appear on the Oct 2026 Wells Fargo statement — billing-source check pending (different payment method/account, or not charged this period). Not declared dead; do not remove until the check lands.",
+   "service": "Gemini"
+  },
+  {
+   "category": "AI",
+   "cost": 100.0,
+   "cycle": "monthly",
+   "detail": "MAXIMUM tier — activated by Brad Oct 16, 2026 (3B tokens/week class). STATEMENT-VERIFIED Oct 2026: Google Muse posted $107.38 (auth Oct 17) = $100 + $7.38 tax/fees, Google billing. Supersedes the Power $20 line on Brad's word, posted Nov 1, 2026.",
+   "service": "Meta Muse"
+  },
+  {
+   "category": "Infrastructure",
+   "cost": 30.0,
+   "cycle": "monthly",
+   "detail": "Shared hosting for the studio site, PREPAID through Dec 7, 2026 — correctly absent from the Oct 2026 statement (no October cash); this line is the monthly equivalent. Site migration to the VPS stages late November (the ~$30/mo saving starts at cutover, not before).",
+   "service": "Website hosting (frederickstudios.com)"
+  },
+  {
+   "category": "Infrastructure",
+   "cost": 30.49,
+   "cycle": "monthly",
+   "detail": "STATEMENT-VERIFIED Oct 2026: ONE combined Hostinger charge of $30.49 posted (auth Oct 17) = VPS renewal + daily backups (the Oct 17 settled structure, ~$25 + ~$6). Supersedes the old KVM-only $13.99 figure; the feared $24.49 standalone step-up did not materialize. Posted on Brad's word, Nov 1, 2026. An additional unidentified $1.41 Hostinger charge (auth Oct 14) is logged in one_offs.",
+   "service": "Hostinger VPS + daily backups"
+  },
+  {
+   "category": "Design tools",
+   "cost": 21.36,
+   "cycle": "monthly",
+   "detail": "FLAG: Divi AI FAILED its Oct 6 pass/fail test; its keep-for-images vs cancel decision has been open since Oct 13, 2026 and was never ruled. Last verified in Tally's 2026-10-12 reconciliation. Softest line in the current stack, especially with Divi out of the studio's default build (2026-10-25 ruling).",
+   "service": "Divi AI"
+  },
+  {
+   "category": "Design tools",
+   "cost": 34.99,
+   "cycle": "monthly",
+   "detail": "Last verified in Tally's 2026-10-12 reconciliation; no cancellation on record since.",
+   "service": "Adobe"
+  },
+  {
+   "category": "Connectivity",
+   "cost": 84.73,
+   "cycle": "monthly",
+   "detail": "FIRST bill (Oct 2026), per Brad's screenshot of the T-Mobile app 2026-10-21: $84.73 total — Plans $84.73, Equipment $0.00. AutoPay ON; AutoPay scheduled Nov 9, 2026 on VISA **4193. Plan: Essentials 2.0 55+ (3G-speed hotspot, 50 GB premium data). FLAG: first bill — steady-state monthly to be confirmed on the second bill; the quoted phone-only rate was ~$45-50/mo.",
+   "service": "T-Mobile"
+  },
+  {
+   "category": "Commerce",
+   "cost": 1.0,
+   "cycle": "monthly",
+   "detail": "Shopify Basic PROMO price, verified 2026-10-23 (store svvbtz-55.myshopify.com). $1/mo until Jan 25, 2027, then steps up to ~$39/mo — the +$38 step-up is a planned entry above. POS Pro is separate (planned, $89 from Jan 24, 2027).",
+   "service": "Shopify Basic"
+  },
+  {
+   "category": "Entertainment",
+   "cost": 7.74,
+   "cycle": "monthly",
+   "detail": "Amazon Prime — STATEMENT-VERIFIED Oct 2026 (auth Oct 1). Below the standard $14.99; statement does not say why. Brad's music stack (Amazon Music + audiobooks) runs on Prime. Added as a named personal recurring line on Brad's word, Nov 1, 2026.",
+   "scope": "Personal",
+   "service": "Amazon Prime"
+  },
+  {
+   "category": "Entertainment",
+   "cost": 14.99,
+   "cycle": "monthly",
+   "detail": "Microsoft Xbox recurring (Game Pass class) — STATEMENT-VERIFIED Oct 2026 (auth Oct 10). Personal line, unknown to the registry until the statement reconciliation. Added on Brad's word, Nov 1, 2026.",
+   "scope": "Personal",
+   "service": "Microsoft Xbox"
+  }
+ ]
+}
