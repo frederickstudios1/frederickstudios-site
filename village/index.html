@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Village Liquor — Frederick Studios</title>
+<meta name="description" content="A pitch packet Frederick Studios put together for Village Liquor, El Segundo — what we'd fix, what we'd build, and proof we can do it.">
+<meta name="robots" content="noindex, nofollow">
+<style>
+  :root{
+    --navy:#0a1c36; --navy2:#060f22; --ink:#f3eee4; --dim:#b9c4d4;
+    --gold:#c9a24b; --gold-d:#a98734; --card:#0e2247;
+    --line:rgba(201,162,75,.35);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);
+    color:var(--ink);
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55; min-height:100vh;
+  }
+  .wrap{max-width:600px; margin:0 auto; padding:28px 20px 44px;}
+  .brand{
+    display:flex; align-items:center; gap:10px;
+    font-size:13px; letter-spacing:.22em; text-transform:uppercase; color:var(--dim);
+  }
+  .brand .mark{
+    width:30px; height:30px; border-radius:8px; flex:0 0 auto;
+    background:linear-gradient(135deg,var(--gold),var(--gold-d));
+    display:flex; align-items:center; justify-content:center;
+    color:#0a1c36; font-weight:800; font-size:13px; letter-spacing:0;
+  }
+  .brand b{color:var(--ink); font-weight:700;}
+  h1{
+    font-family:Georgia,"Times New Roman",serif; font-weight:700;
+    font-size:42px; line-height:1.12; margin:30px 0 8px; color:#fff;
+  }
+  h1 .gold{color:var(--gold);}
+  .sub{font-size:18px; color:var(--dim); margin-bottom:24px;}
+  .heroimg{
+    width:100%; height:auto; display:block; border-radius:16px;
+    border:1px solid var(--line);
+  }
+  .ready{
+    border-left:4px solid var(--gold); padding:6px 0 6px 16px; margin:26px 0 4px;
+    font-size:20px; line-height:1.5; color:#fff;
+  }
+  .ready b{color:var(--gold);}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:22px 20px; margin:18px 0;
+  }
+  .card h2{
+    font-size:15px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--gold); margin-bottom:10px; font-weight:700;
+  }
+  .card p{font-size:17px; margin-bottom:12px;}
+  .card p:last-child{margin-bottom:0;}
+  .cardimg{
+    width:100%; height:auto; display:block; border-radius:12px;
+    border:1px solid var(--line); margin:6px 0 16px;
+  }
+  .noticed{margin:4px 0;}
+  .noticed li{
+    list-style:none; padding:13px 0; border-top:1px solid rgba(185,196,212,.16);
+    font-size:17px;
+  }
+  .noticed li:first-child{border-top:none; padding-top:2px;}
+  .noticed li b{color:#fff; display:block; font-size:19px; margin-bottom:3px;}
+  .noticed li span{color:var(--dim); font-size:16px;}
+  .idea{margin:6px 0 4px;}
+  .idea li{
+    list-style:none; padding:12px 0; border-top:1px solid rgba(185,196,212,.16);
+    font-size:17px;
+  }
+  .idea li:first-child{border-top:none; padding-top:2px;}
+  .idea li b{color:#fff; display:block; font-size:19px; margin-bottom:2px;}
+  .idea li span{color:var(--dim); font-size:16px;}
+  .mocks figure{margin:0 0 22px;}
+  .mocks figure:last-child{margin-bottom:4px;}
+  .mocks img{
+    width:100%; height:auto; display:block; border-radius:14px;
+    border:1px solid var(--line);
+  }
+  .mocks figcaption{font-size:16px; color:var(--dim); margin-top:10px;}
+  .mocks figcaption b{
+    color:var(--gold); text-transform:uppercase; letter-spacing:.14em; font-size:14px;
+    display:block; margin-bottom:3px;
+  }
+  .mocks figcaption .sample{color:var(--ink); font-style:italic;}
+  .reelwrap{max-width:330px; margin:22px auto 4px;}
+  .reelwrap video{
+    width:100%; height:auto; display:block; border-radius:14px;
+    border:1px solid var(--line); background:#000;
+  }
+  .reelwrap figcaption{font-size:16px; color:var(--dim); margin-top:10px;}
+  .reelwrap figcaption b{
+    color:var(--gold); text-transform:uppercase; letter-spacing:.14em; font-size:14px;
+    display:block; margin-bottom:3px;
+  }
+  .reelwrap figcaption .sample{color:var(--ink); font-style:italic;}
+  .btn{
+    display:block; text-align:center; text-decoration:none;
+    background:linear-gradient(135deg,var(--gold),var(--gold-d)); color:#0a1c36;
+    font-weight:800; font-size:18px; padding:16px 18px; border-radius:12px; margin:14px 0 8px;
+  }
+  .btn.ghost{
+    background:transparent; border:1px solid var(--line); color:var(--ink); font-weight:600;
+  }
+  .honest{
+    border-left:3px solid var(--gold); padding:2px 0 2px 14px; margin:14px 0 4px;
+    color:var(--ink); font-size:16px;
+  }
+  .callrow{
+    display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  }
+  .callrow .who{font-size:17px;}
+  .callrow .who b{display:block; font-size:19px; color:#fff;}
+  .callbtn{
+    text-decoration:none; color:#0a1c36; background:var(--gold);
+    font-weight:800; font-size:17px; padding:12px 18px; border-radius:999px; white-space:nowrap;
+  }
+  form{margin-top:6px;}
+  label{display:block; font-size:15px; color:var(--dim); margin:14px 0 6px; letter-spacing:.04em;}
+  input,textarea{
+    width:100%; background:#081426; border:1px solid var(--line); border-radius:10px;
+    color:var(--ink); font-size:17px; padding:13px 14px; font-family:inherit;
+  }
+  input:focus,textarea:focus{outline:2px solid var(--gold); outline-offset:1px;}
+  textarea{resize:vertical; min-height:74px;}
+  .hp{position:absolute; left:-9999px; top:-9999px; height:0; overflow:hidden;}
+  button[type=submit]{
+    width:100%; margin-top:18px; border:none; cursor:pointer;
+    background:linear-gradient(135deg,var(--gold),var(--gold-d)); color:#0a1c36;
+    font-weight:800; font-size:18px; padding:15px; border-radius:12px;
+  }
+  .formnote{font-size:15px; color:var(--dim); margin-top:10px; text-align:center;}
+  #formmsg{display:none; margin-top:14px; font-size:16px; padding:12px 14px; border-radius:10px;}
+  #formmsg.ok{display:block; background:rgba(201,162,75,.12); border:1px solid var(--line); color:var(--ink);}
+  #formmsg.err{display:block; background:rgba(232,163,61,.12); border:1px solid rgba(232,163,61,.4); color:var(--ink);}
+  footer{
+    margin-top:30px; text-align:center; color:var(--dim); font-size:15px; line-height:1.7;
+  }
+  footer .rule{width:44px; height:2px; background:var(--gold); margin:0 auto 14px; border-radius:2px;}
+  @media print{
+    body{-webkit-print-color-adjust:exact; print-color-adjust:exact;}
+    .wrap{max-width:100%; padding:8px 4px;}
+    .heroimg{max-height:6.2in; object-fit:cover;}
+    .cardimg{max-height:5in; object-fit:cover;}
+    .mocks img{max-height:6.2in; object-fit:cover;}
+    .card, .mocks figure, .reelwrap{break-inside:avoid;}
+  }
+  @media (min-width:960px){
+    .wrap{max-width:1060px;}
+    .heroimg{max-height:540px; object-fit:cover;}
+    .mocks{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+    .mocks figure{margin:0;}
+    h1{font-size:54px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand"><span class="mark">FS</span><span><b>Frederick Studios</b> · El Segundo</span></div>
+
+  <h1>Put together for<br><span class="gold">Village Liquor</span></h1>
+  <p class="sub">Mark — this is a pitch, plain and simple. Here's what we'd do for your store, and the proof we can do it.</p>
+
+  <img class="heroimg" src="img/hero.jpg" alt="Warm liquor-store shelves lined with bottles under Edison bulbs" fetchpriority="high">
+
+  <p class="ready">We're ready <b>right now</b> — in the middle of the holidays — to jump in. Two things: <b>get a site up with the store attached</b>, and <b>get your social media set up</b>. Before the season gets away.</p>
+
+  <div class="card">
+    <h2>What we noticed</h2>
+    <ul class="noticed">
+      <li><b>Your web address works for other stores</b><span>Type in villageliquor.com — the address your Google and Yelp listings point to — and you land on a page that says the domain is for sale. The ads on it send your customers to other liquor stores.</span></li>
+      <li><b>Your hours argue with each other</b><span>One listing opens you at 7:30, another at 8:00. Friday's close is 10 PM in one place, 11 in another. In December, that's a customer going down the street.</span></li>
+      <li><b>Your posts look like everyone's</b><span>You posted a promotion the other day — you clearly see the value in showing up. But the graphic is the same generated look every other shop in town is posting. No message. Nothing that's yours.</span></li>
+    </ul>
+    <p>None of that's a gotcha. It's the list we'd fix first.</p>
+  </div>
+
+  <div class="card">
+    <h2>First — a site up, with the store attached</h2>
+    <img class="cardimg" src="img/shelf.jpg" alt="Polished wooden liquor shelves stocked with bottles" loading="lazy">
+    <p>Not your whole store online. Just the two shelves that earn their keep:</p>
+    <ul class="idea">
+      <li><b>Clearance</b><span>The inventory you want to move gets a page of its own — in front of people, not just whoever walks past the shelf.</span></li>
+      <li><b>The pearls</b><span>The rare and allocated bottles people drive across town for. Your special-order regulars are already a list waiting to happen — the ones who hear first when something special lands.</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Second — your social, set up</h2>
+    <p>Set up and run in your store's voice — posts that look like Village Liquor, not like a template. These are concepts, mocked up to show you the idea. Not real posts. Yours would start from your shelves, your bottles, your name on them.</p>
+    <div class="mocks">
+      <figure>
+        <img src="img/post-holiday.jpg" alt="Concept social post: liquor shelves under Edison bulbs, headline The Holiday Shelf" loading="lazy">
+        <figcaption><b>Concept — holiday feature</b><span class="sample">&ldquo;The holiday shelf is stocked — the good bottles are up front. Village Liquor, 506 Center St.&rdquo;</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/post-pearls.jpg" alt="Concept social post: premium bottles on wooden shelves, headline The Pearls" loading="lazy">
+        <figcaption><b>Concept — the pearls</b><span class="sample">&ldquo;Just landed, and there aren't many. Our regulars hear first — that's the list to be on.&rdquo;</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/post-clearance.jpg" alt="Concept social post: stocked shelves, headline Clearance Shelf" loading="lazy">
+        <figcaption><b>Concept — clearance shelf</b><span class="sample">&ldquo;The clearance shelf just got refilled. Good bottles, better prices, while they last.&rdquo;</span></figcaption>
+      </figure>
+    </div>
+    <figure class="reelwrap">
+      <video controls muted loop playsinline preload="metadata" poster="img/reel-poster.jpg" src="img/reel-concept.mp4"></video>
+      <figcaption><b>Concept — in motion</b><span class="sample">A short reel in this shape is part of the setup. This sample is an animated card we already produced to show the motion — yours would be built from your shelves and your season.</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="card">
+    <h2>Proof, not promises</h2>
+    <p>Don't take our word for any of it — walk a working store we built. Junipero is a complete website with a store attached, built here in the studio. Start at the front door, the way a customer would, then step into the store: add a few things to the cart, look at the gift cards, walk it through checkout.</p>
+    <a class="btn" href="https://frederickstudios-standby.netlify.app/work/junipero-coffee/">Open the full demo site</a>
+    <a class="btn ghost" href="https://frederickstudios-standby.netlify.app/work/junipero-coffee/">Go straight to the demo store</a>
+    <p class="honest"><strong>Honest note:</strong> Junipero is our demonstration site, built in-house so owners can see the whole thing — website and store together — before spending a dime. It isn't a paying client's site, and nothing on this page is a design for your store. The demo shop's cart stops at the payment step on purpose — it's a walk-through, not a live register; no payment is ever taken.</p>
+  </div>
+
+  <div class="card">
+    <h2>How we work</h2>
+    <p>You don't hand us your store and hope. You guide the build from the beginning — the first designs are there to get your brain started, and we shape it together from there. That's how every Frederick Studios site gets built.</p>
+  </div>
+
+  <div class="card">
+    <div class="callrow">
+      <div class="who"><b>Brad Frederick</b>Frederick Studios · El Segundo</div>
+      <a class="callbtn" href="tel:+13106935978">(310) 693-5978</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Want us to reach out?</h2>
+    <p>Drop your name and a phone number or email, and we'll take it from there. No pressure, no list, no sales machine — it just lands with the studio.</p>
+    <form id="vlform" novalidate>
+      <label for="f-name">Your name</label>
+      <input id="f-name" name="name" type="text" autocomplete="name" required>
+      <label for="f-contact">Phone or email</label>
+      <input id="f-contact" name="contact" type="text" autocomplete="tel" required>
+      <label for="f-note">Anything we should know? <span style="letter-spacing:0">(optional)</span></label>
+      <textarea id="f-note" name="note"></textarea>
+      <div class="hp" aria-hidden="true">
+        <label>Homepage<input id="f-homepage" name="homepage" type="text" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <button type="submit" id="f-send">Send it to the studio</button>
+      <div id="formmsg" role="status"></div>
+      <p class="formnote">Goes straight to Frederick Studios. That's the whole journey.</p>
+    </form>
+  </div>
+
+  <footer>
+    <div class="rule"></div>
+    Frederick Studios · El Segundo, California<br>
+    frederickstudios.com · (310) 693-5978
+  </footer>
+
+</div>
+<script>
+/* ---- Visitor journey capture (same tracker as the live packet page):
+   session-scoped page sequence in sessionStorage, attached to the form
+   submission as its exact journey. Paths and times only. */
+(function () {
+  var KEY = "fsj1";
+  function load() {
+    try {
+      var raw = sessionStorage.getItem(KEY);
+      if (raw) return JSON.parse(raw);
+    } catch (e) {}
+    return null;
+  }
+  function save(j) {
+    try { sessionStorage.setItem(KEY, JSON.stringify(j)); } catch (e) {}
+  }
+  function deviceKind() {
+    var ua = navigator.userAgent || "";
+    if (/iPad|Tablet|PlayBook|Silk/i.test(ua) || (/Android/i.test(ua) && !/Mobile/i.test(ua))) return "tablet";
+    if (/Mobi|iPhone|iPod|Android|webOS|BlackBerry/i.test(ua)) return "mobile";
+    return "desktop";
+  }
+  function gaClientId() {
+    try {
+      var m = document.cookie.match(/(?:^|;\s*)_ga=GA\d\.\d\.(\d+\.\d+)/);
+      return m ? m[1] : "";
+    } catch (e) { return ""; }
+  }
+  var now = Date.now();
+  var j = load();
+  if (!j || !j.start) {
+    j = {
+      v: 1,
+      start: now,
+      landing: window.location.pathname + window.location.search,
+      referrer: document.referrer || "",
+      pages: []
+    };
+  }
+  var path = window.location.pathname;
+  var last = j.pages.length ? j.pages[j.pages.length - 1] : null;
+  if (!last || last.p !== path) {
+    j.pages.push({ p: path, t: Math.max(0, Math.round((now - j.start) / 1000)) });
+    if (j.pages.length > 50) j.pages = j.pages.slice(j.pages.length - 50);
+  }
+  save(j);
+  window.FSJourney = {
+    payload: function () {
+      var cur = load() || j;
+      var utm = {};
+      try {
+        var q = new URLSearchParams((cur.landing.split("?")[1] || ""));
+        ["source", "medium", "campaign"].forEach(function (k) {
+          var v = q.get("utm_" + k);
+          if (v) utm[k] = v.slice(0, 100);
+        });
+      } catch (e) {}
+      var out = {
+        started_at: new Date(cur.start).toISOString(),
+        landing: cur.landing,
+        referrer: cur.referrer || "",
+        pages: cur.pages,
+        duration_s: Math.max(0, Math.round((Date.now() - cur.start) / 1000)),
+        device: deviceKind()
+      };
+      if (Object.keys(utm).length) out.utm = utm;
+      var cid = gaClientId();
+      if (cid) out.ga_client_id = cid;
+      return out;
+    }
+  };
+})();
+</script>
+<script>
+(function(){
+  var form = document.getElementById('vlform');
+  var msg = document.getElementById('formmsg');
+  var btn = document.getElementById('f-send');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var contact = document.getElementById('f-contact').value.trim();
+    var note = document.getElementById('f-note').value.trim();
+    var homepage = document.getElementById('f-homepage').value;
+    if(!name || !contact){
+      msg.className = 'err';
+      msg.textContent = 'Just need your name and a phone or email so we can reach you.';
+      return;
+    }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    var payload = {name: name, contact: contact, note: note, homepage: homepage};
+    try { if (window.FSJourney) payload.journey = window.FSJourney.payload(); } catch (e) {}
+    fetch('/village/api/contact', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(payload)
+    }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok && j.ok}; }); })
+      .then(function(res){
+        if(res.ok){
+          form.reset();
+          msg.className = 'ok';
+          msg.textContent = 'Got it — thank you. It\'s with the studio now, and we\'ll be in touch.';
+        } else { throw new Error('send failed'); }
+      })
+      .catch(function(){
+        msg.className = 'err';
+        msg.textContent = 'That didn\'t go through — please call or text Brad at (310) 693-5978 and we\'ll take care of it.';
+      })
+      .finally(function(){ btn.disabled = false; btn.textContent = 'Send it to the studio'; });
+  });
+})();
+</script>
+</body>
+</html>
